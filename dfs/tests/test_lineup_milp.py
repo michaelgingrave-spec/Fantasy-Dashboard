@@ -108,7 +108,7 @@ def test_dst_may_not_face_the_qb_but_can_face_others(pool):
         assert dst["opp"] != qb["team"]
 
 
-def test_portfolio_uniqueness_exposure_locks_excludes(pool):
+def test_portfolio_uniqueness_exposure_locks_excludes(pool, solver):
     rng = np.random.default_rng(5)
     obj = lambda k: pool["proj"].to_numpy() * (1 + rng.uniform(-0.3, 0.3, len(pool)))
     locked, banned = pool[pool["pos"] == "QB"]["dk_id"].iloc[0], pool[pool["pos"] == "QB"]["dk_id"].iloc[1]
@@ -123,8 +123,22 @@ def test_portfolio_uniqueness_exposure_locks_excludes(pool):
     assert counts.max() <= 5                                                    # exposure cap 50% of 10
 
 
-def test_impossible_rules_return_no_lineup(pool):
+def test_price_caps_hold_on_both_solvers(pool, solver):
+    """max_dst_salary and max_qb_salary are variable bounds: the PuLP path once dropped them (and every lock, exclude and exposure cap) because it declared the variables Binary."""
+    sets = solve_portfolio(PoolModel(pool, Rules(max_dst_salary=2800, max_qb_salary=6500)), pool["proj"].to_numpy(), n=3, min_uniques=2)
+    assert len(sets) == 3
+    for ix in sets:
+        lu = lineup_frame(pool, ix)
+        assert lu[lu["pos"] == "DST"]["salary"].iloc[0] <= 2800 and lu[lu["pos"] == "QB"]["salary"].iloc[0] <= 6500
+
+
+def test_impossible_rules_return_no_lineup(pool, solver):
     assert solve_portfolio(PoolModel(pool, Rules(min_salary=60000)), pool["proj"].to_numpy(), n=3) == []
+
+
+def test_a_player_locked_and_excluded_gives_no_lineup(pool, solver):
+    qb = pool[pool["pos"] == "QB"]["dk_id"].iloc[0]
+    assert solve_portfolio(PoolModel(pool, Rules()), pool["proj"].to_numpy(), n=3, locks=[qb], excludes=[qb]) == []
 
 
 def test_ownership_rules(pool):

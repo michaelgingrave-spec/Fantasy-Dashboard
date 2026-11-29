@@ -40,7 +40,7 @@ def slate():
     return make_slate()
 
 
-def test_default_rules_hold_for_every_lineup(slate):
+def test_default_rules_hold_for_every_lineup(slate, solver):
     cfg = MMConfig(n_lineups=12, seed=11)
     lineups = build_portfolio(slate, cfg)
     assert len(lineups) == 12
@@ -73,13 +73,31 @@ def test_profile_matches_the_lineup(slate):
     assert pr["own_sum"] == pytest.approx(slate.set_index("dk_id").loc[p["dk_id"].astype(str), "own_pct"].sum())
 
 
-def test_locks_excludes_and_loosened_rules(slate):
+def test_locks_excludes_and_loosened_rules(slate, solver):
     qbs = slate[slate["pos"] == "QB"]["dk_id"].tolist()
     lineups = build_portfolio(slate, MMConfig(n_lineups=5, seed=4, qb_stack=0, bring_back=0, max_from_team=9, dst_vs="any", locks=[qbs[0]], excludes=[qbs[1]], max_exposure=1.0))
     assert len(lineups) == 5
     for lu in lineups:
         ids = set(lu.players["dk_id"])
         assert qbs[0] in ids and qbs[1] not in ids
+
+
+def test_locks_hold_under_the_default_rules(slate, solver):
+    """The screen's own defaults (QB + 2 stack, bring-back, exposure cap) with two locks from one team: every lineup holds both, and the exposure cap still binds everyone else."""
+    qb = slate[slate["pos"] == "QB"].iloc[0]
+    mates = slate[(slate["team"] == qb["team"]) & slate["pos"].isin(["WR", "TE"])]["dk_id"].iloc[:2].tolist()
+    lineups = build_portfolio(slate, MMConfig(n_lineups=10, seed=3, locks=mates))
+    assert len(lineups) >= 4
+    for lu in lineups:
+        assert set(mates) <= set(lu.players["dk_id"])
+    counts = pd.Series([d for lu in lineups for d in lu.players["dk_id"] if d not in mates]).value_counts()
+    assert counts.max() <= int(np.ceil(0.4 * 10))
+
+
+def test_a_player_locked_and_excluded_is_reported(slate):
+    pid = slate[slate["pos"] == "QB"]["dk_id"].iloc[0]
+    with pytest.raises(OptimizerError, match="Locked and excluded"):
+        build_portfolio(slate, MMConfig(n_lineups=2, locks=[pid], excludes=[pid]))
 
 
 def test_portfolio_summary(slate):
@@ -108,7 +126,7 @@ def test_errors(slate):
         build_portfolio(slate, MMConfig(n_lineups=1, min_salary=70000))
 
 
-def test_players_marked_not_playable_are_left_out_unless_locked(slate):
+def test_players_marked_not_playable_are_left_out_unless_locked(slate, solver):
     out_qb = slate[slate["pos"] == "QB"]["dk_id"].iloc[0]
     s = slate.assign(playable=slate["dk_id"] != out_qb)
     lineups = build_portfolio(s, MMConfig(n_lineups=6, seed=7, max_exposure=1.0))

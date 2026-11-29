@@ -12,6 +12,18 @@ if str(ROOT) not in sys.path:
 FIX = Path(__file__).parent / "fixtures"
 
 
+@pytest.fixture(params=["highs", "pulp"])
+def solver(request, monkeypatch):
+    """The two solvers behind the lineup builders: HiGHS through SciPy when it is installed, and CBC through PuLP, which is all the deployed app has (no SciPy in
+    requirements.txt). A test that takes this fixture runs once on each."""
+    from dfs import lineup_milp
+    if request.param == "highs":
+        pytest.importorskip("scipy")
+    else:
+        monkeypatch.setattr(lineup_milp, "HAVE_SCIPY", False)
+    return request.param
+
+
 @pytest.fixture
 def getcontests_json():
     return json.loads((FIX / "getcontests.json").read_text())

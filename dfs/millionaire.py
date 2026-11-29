@@ -75,6 +75,9 @@ def build_portfolio(slate: pd.DataFrame, cfg: MMConfig | None = None) -> list[Li
     if slate.empty:
         raise OptimizerError("Slate is empty.")
     pool = _prepare(slate, cfg)
+    clash = pool.loc[pool["dk_id"].astype(str).isin(set(map(str, cfg.locks)) & set(map(str, cfg.excludes))), "name"].tolist()
+    if clash:
+        raise OptimizerError(f"Locked and excluded at the same time: {', '.join(clash)}.")
     base = (pool["proj"] + float(np.clip(cfg.lean, 0.0, 1.0)) * (pool["ceiling"] - pool["proj"])).to_numpy(dtype=float)
     rng = np.random.default_rng(cfg.seed)
     jit = float(np.clip(cfg.jitter, 0.0, 0.9))

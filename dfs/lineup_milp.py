@@ -260,7 +260,9 @@ class PoolModel:
     def _solve_pulp(self, c, lb, ub, extra):
         import pulp
         prob = pulp.LpProblem("lineup", pulp.LpMaximize)
-        x = [pulp.LpVariable(f"x{j}", lowBound=float(lb[j]), upBound=float(ub[j]), cat="Binary") for j in range(self.n_vars)]
+        # cat="Integer" with 0/1 bounds, not "Binary": PuLP resets a Binary variable's bounds to 0..1 whatever is passed, which silently dropped every lock, exclude and
+        # exposure cap on this path (the deployed app has no SciPy, so it always solves here).
+        x = [pulp.LpVariable(f"x{j}", lowBound=float(lb[j]), upBound=float(ub[j]), cat="Integer") for j in range(self.n_vars)]
         prob += pulp.lpSum(float(c[j]) * x[j] for j in range(self.n_players))
         for cols, vals, lo, hi in zip(self.rows.cols, self.rows.vals, self.rows.lo, self.rows.hi):
             expr = pulp.lpSum(float(v) * x[int(j)] for j, v in zip(cols, vals))
@@ -286,6 +288,8 @@ def solve_portfolio(model: PoolModel, objective, n: int = 1, min_uniques: int = 
     than `max_exposure` of the `n` lineups (locked players are exempt). Stops early when the rules leave no further lineup."""
     lock_ix = [int(np.flatnonzero(model.ids == str(d))[0]) for d in (locks or []) if str(d) in set(model.ids)]
     excl_ix = [int(np.flatnonzero(model.ids == str(d))[0]) for d in (excludes or []) if str(d) in set(model.ids)]
+    if set(lock_ix) & set(excl_ix):                       # a player both locked and excluded: no lineup can satisfy that (and CBC errors out on a 1..0 bound)
+        return []
     cap = max(1, math.ceil(max_exposure * n))
     counts = np.zeros(model.n_players, dtype=int)
     out: list[np.ndarray] = []

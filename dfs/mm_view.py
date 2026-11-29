@@ -269,6 +269,7 @@ def render(week: int, slate_df: pd.DataFrame, pick: str, pick_type: str) -> None
             with st.spinner("Solving…"):
                 st.session_state["mm_lineups"] = build_portfolio(slate, cfg)
             st.session_state["mm_slate"] = slate
+            st.session_state["mm_asked"] = n_lineups
         except OptimizerError as ex:
             st.session_state.pop("mm_lineups", None)
             st.error(str(ex))
@@ -280,6 +281,10 @@ def render(week: int, slate_df: pd.DataFrame, pick: str, pick_type: str) -> None
     s = portfolio_summary(lineups, shown_slate)
     st.success(f"{s['lineups']} lineups · {s['unique_players']} unique players · proj {s['proj_min']:.1f}–{s['proj_max']:.1f} (mean {s['proj_mean']:.1f}) · "
                f"{100 * s['with_stack']:.0f}% stacked · {100 * s['with_back']:.0f}% with a bring-back · {s['mean_teams']:.1f} teams / {s['mean_games']:.1f} games per lineup")
+    asked = int(st.session_state.get("mm_asked", len(lineups)))
+    if len(lineups) < asked:
+        st.warning(f"Only {len(lineups)} of the {asked} lineups you asked for could be built: after these, no further lineup fits the locks, the max exposure, the 'min players different' "
+                   "setting and the stacking rules together. Fewer locks, a higher max exposure or a lower 'min players different' leaves room for more.")
     st.caption("Each row is a whole lineup in DraftKings' roster order (the table scrolls sideways). Open Lineup detail below for every player's opponent, salary and projection.")
     st.dataframe(_lineup_table(lineups, shown_slate), hide_index=True, width="stretch")
     with st.expander("Lineup detail (every player's opponent, salary and projection)"):
