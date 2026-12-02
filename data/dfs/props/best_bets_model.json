@@ -1,0 +1,59 @@
+{
+ "version": 1,
+ "fitted": "2026-12-02 18:01 UTC",
+ "rule": {
+  "markets": [
+   "rec yds",
+   "receptions",
+   "rush yds"
+  ],
+  "side": "under",
+  "price_lo": -149,
+  "price_hi": -105,
+  "z_lo": -0.5,
+  "z_hi": 0.0,
+  "min_line": {
+   "rec yds": 16.0
+  },
+  "max_line": {
+   "rush yds": 50.5
+  }
+ },
+ "rule_text": "UNDER only, in receptions / receiving yards (lines 16+) / rushing yards (lines up to 50.5); DraftKings under price -149 to -105; and the app's projection (median) below DraftKings' line by 0 to 0.5 outcome SDs.",
+ "coef": {
+  "const": 0.05470173164828411,
+  "x_mkt": 0.9327762806245677,
+  "agree": 0.23012463558449,
+  "strong_under": -0.3961876199412479,
+  "m_rec": 0.003242816517929268,
+  "m_rush": 0.03106010915746773
+ },
+ "evidence": {
+  "rule": {
+   "n": 881,
+   "win": 60.04540295119183,
+   "lo": 56.774141782118384,
+   "hi": 63.22943851971191,
+   "roi": 11.100190666015376,
+   "med_price": -114
+  },
+  "rule_no_model": {
+   "2025": {
+    "n": 3388,
+    "win": 56.08028335301063,
+    "lo": 54.40316464670939,
+    "hi": 57.74362900072981,
+    "roi": 4.372443409296789,
+    "med_price": -113
+   },
+   "2026": {
+    "n": 1850,
+    "win": 56.97297297297297,
+    "lo": 54.704627718016,
+    "hi": 59.21241891638901,
+    "roi": 5.866756828765474,
+    "med_price": -113
+   }
+  }
+ }
+}

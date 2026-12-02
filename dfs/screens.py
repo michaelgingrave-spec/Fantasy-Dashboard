@@ -310,6 +310,12 @@ def render(screen: str) -> None:
         st.session_state.pop("dfs_lineups", None)
         st.rerun()
 
+    # Recommended Bets reads its own saved file (dfs.best_bets): no DraftKings slate or projections needed, so it renders before they load.
+    if screen == "Recommended Bets":
+        from dfs import best_bets_view
+        best_bets_view.render(week)
+        return
+
     nonce = st.session_state.setdefault("dfs_nonce", 0)
 
     # The slate-type / slate pickers only matter for screens that build lineups (Optimizer,
