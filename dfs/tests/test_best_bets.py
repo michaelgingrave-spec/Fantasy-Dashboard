@@ -74,6 +74,20 @@ def test_rule_skips_receptions_when_teammates_out_free_up_targets():
     assert BB.in_rule("rush yds", -120, -0.2, rule, line=40.5, vac_tgt=0.30)
 
 
+def test_big_underdogs_skip_the_projection_agreement_but_keep_the_rest():
+    rule = {**RULE, "dog_spread": -6.0, "max_vac_tgt": {"receptions": 0.08}}
+    assert not BB.in_rule("receptions", -120, 0.4, rule, line=3.5, spread_fav=-3.0)      # projection over the line, small underdog: out
+    assert BB.in_rule("receptions", -120, 0.4, rule, line=3.5, spread_fav=-6.0)          # 6-point underdog: in
+    assert BB.in_rule("receptions", -120, 0.4, rule, line=3.5, spread_fav=-9.5)
+    assert not BB.in_rule("receptions", -120, 0.4, rule, line=3.5, spread_fav=None)      # spread unknown: the projection must agree
+    assert not BB.in_rule("receptions", -120, None, rule, line=3.5, spread_fav=-9.5)     # still needs a projection on file
+    assert not BB.in_rule("receptions", -160, 0.4, rule, line=3.5, spread_fav=-9.5)      # still inside the price window
+    assert not BB.in_rule("receptions", -120, 0.4, rule, line=3.5, spread_fav=-9.5, vac_tgt=0.2)   # and the teammates-out limit
+    assert not BB.in_rule("receptions", -120, 0.4, {k: v for k, v in rule.items() if k != "dog_spread"}, line=3.5, spread_fav=-9.5)
+    coef = {**COEF, "big_dog": 0.22}
+    assert BB.p_under(0.53, 0.4, "receptions", coef, big_dog=True) > BB.p_under(0.53, 0.4, "receptions", coef)
+
+
 def test_probability_moves_with_the_price_and_the_projection():
     lo = BB.p_under(0.50, -0.2, "receptions", COEF)
     hi = BB.p_under(0.58, -0.2, "receptions", COEF)

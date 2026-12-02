@@ -1,6 +1,6 @@
 # Recommended Bets: the audit and the rule
 
-Built 2026-12-02 19:58 UTC by `python -m matchup_model.opp.best_bets_study`. Lines are DraftKings closing lines (FanDuel where DraftKings had none). Win rates carry 95% intervals; returns are at the actual DraftKings price of the side bet. Pushes and players who did not play are left out.
+Built 2026-12-02 20:28 UTC by `python -m matchup_model.opp.best_bets_study`. Lines are DraftKings closing lines (FanDuel where DraftKings had none). Win rates carry 95% intervals; returns are at the actual DraftKings price of the side bet. Pushes and players who did not play are left out.
 
 ## 1. The base rates
 
@@ -52,19 +52,28 @@ Receptions UNDERs in the price window, split by the share of the team's targets 
 - 2025: kept 61.5% of 646 [57.6, 65.1], +10.0% at the DK price (+8.8 pts over the price); skipped 57.7% of 272 [51.8, 63.4], +3.0% at the DK price (+4.9 pts)
 - 2026: kept 62.7% of 415 [57.9, 67.2], +12.1% at the DK price (+10.0 pts over the price); skipped 54.0% of 126 [45.3, 62.4], -4.4% at the DK price (+0.7 pts)
 
-- With the projection filter, 2026 weeks 6-12: 60.5% of 807 [57.1, 63.8], +12.3% at the DK price (without the line limits 58.8% of 978 [55.7, 61.8], +9.5% at the DK price; without the teammates-out limit 60.0% of 881 [56.8, 63.2], +11.1% at the DK price; the bets it skips 55.4% of 74 [44.1, 66.2], -2.3% at the DK price)
-  - v4 weeks 6-9: 61.7% of 329 [56.3, 66.8], +14.2% at the DK price; v5 weeks 10-12: 59.6% of 478 [55.2, 63.9], +11.0% at the DK price
-  - same price window where the projection disagrees: 54.3% of 868 [50.9, 57.6], +1.5% at the DK price
-  - week by week: wk6 62% (74); wk7 66% (89); wk8 53% (87); wk9 66% (79); wk10 61% (158); wk11 59% (142); wk12 58% (178)
-  - by market: rec yds 56.6% of 412 [51.7, 61.3], +7.0% at the DK price; receptions 65.5% of 229 [59.1, 71.4], +16.6% at the DK price; rush yds 63.3% of 166 [55.7, 70.2], +19.7% at the DK price
+### 4c. Big underdogs (added 2026-12-03)
+
+From a list of six game and role checks fixed before looking (QB change, own Questionable, opponent defenders out, prime time, wind and cold, the spread; 40 comparisons, `matchup_model/research/ds_projection_tests/rule_context_tests.py`), only the spread passed: UNDERs on players whose team is a 6+ point underdog beat their price by about 5-6 more points, in both seasons and all three markets (pooled +5.9 pts of P(under) [+2.1, +9.7]; dropping any one team leaves +3 to +7). Our projection gives these offenses catch-up passing volume they do not get, so the projection filter was throwing the best of them away. The override keeps the price window, line limits and teammates-out limit and only drops the projection-agreement condition. Fitted on all 2025 lines and scored on all 2026 lines, a big-underdog term improves log loss by -0.91 x1000 [-2.92, +1.06]: right direction, same coefficient both seasons (+0.225 / +0.217), not significant on all lines; the win rates on the bets themselves are below.
+
+- 2025, price-window UNDERs (no projection filter): big underdogs 60.9% of 586 [56.9, 64.8], +14.1% at the DK price; everyone else 54.8% of 2,530 [52.8, 56.7], +2.3% at the DK price
+- 2026, price-window UNDERs (no projection filter): big underdogs 61.2% of 338 [55.9, 66.3], +14.3% at the DK price; everyone else 56.2% of 1,386 [53.6, 58.8], +4.7% at the DK price
+
+- 2026 rule without the override 60.5% of 807 [57.1, 63.8], +12.3% at the DK price; the bets the override adds 63.9% of 169 [56.4, 70.8], +19.8% at the DK price
+
+- With the projection filter, 2026 weeks 6-12: 61.1% of 976 [58.0, 64.1], +13.6% at the DK price (without the line limits 59.3% of 1,222 [56.5, 62.0], +10.7% at the DK price; without the teammates-out limit 60.7% of 1,060 [57.7, 63.6], +12.5% at the DK price; the bets it skips 56.0% of 84 [45.3, 66.1], -1.0% at the DK price)
+  - v4 weeks 6-9: 62.5% of 443 [57.9, 66.9], +16.1% at the DK price; v5 weeks 10-12: 59.8% of 533 [55.6, 63.9], +11.5% at the DK price
+  - same price window where the projection disagrees: 51.9% of 699 [48.2, 55.6], -2.9% at the DK price
+  - week by week: wk6 63% (97); wk7 66% (101); wk8 54% (129); wk9 68% (116); wk10 62% (174); wk11 60% (164); wk12 58% (195)
+  - by market: rec yds 57.3% of 494 [52.9, 61.6], +8.4% at the DK price; receptions 66.5% of 263 [60.6, 72.0], +18.9% at the DK price; rush yds 63.0% of 219 [56.4, 69.1], +19.1% at the DK price
 
 The projection filter was chosen on 2026 itself (2025 has no logged projections), so it has no fully independent check yet: weeks 13+ are the forward test. The price part is checked across two seasons.
 
 ## 5. The win chance shown per bet
 
-P(under) = logistic(const + a*logit(DraftKings no-vig P(under)) + b*[projection agrees] + ...), fitted on the 2026 lines with the app's projection; leave-one-week-out log loss 0.68422. Coefficients: const +0.055, x_mkt +0.933, agree +0.230, strong_under -0.396, m_rec +0.003, m_rush +0.031.
+P(under) = logistic(const + a*logit(DraftKings no-vig P(under)) + b*[projection agrees] + ...), fitted on the 2026 lines with the app's projection; leave-one-week-out log loss 0.68427. Coefficients: const +0.013, x_mkt +0.920, agree +0.229, strong_under -0.398, m_rec +0.005, m_rush +0.033, big_dog +0.217.
 
-Rule bets by the leave-one-week-out probability: 55-58%: 60.1% of 459 [55.6, 64.5], +14.0% at the DK price (mean shown 57.0%); 58-61%: 58.7% of 276 [52.8, 64.3], +8.0% at the DK price (mean shown 59.1%); 61+%: 69.4% of 72 [58.0, 78.9], +18.2% at the DK price (mean shown 62.1%)
+Rule bets by the leave-one-week-out probability: <55%: 64.3% of 56 [51.2, 75.5], +22.9% at the DK price (mean shown 53.3%); 55-58%: 59.5% of 592 [55.5, 63.3], +12.2% at the DK price (mean shown 56.5%); 58-61%: 67.5% of 200 [60.7, 73.6], +22.8% at the DK price (mean shown 59.4%); 61+%: 57.0% of 128 [48.4, 65.3], +1.9% at the DK price (mean shown 63.0%)
 
 ## 6. Parlays
 

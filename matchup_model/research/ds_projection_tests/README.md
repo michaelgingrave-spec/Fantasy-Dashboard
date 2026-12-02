@@ -37,6 +37,30 @@ Trial count for this round: about 8 ideas, about 60 sub-tests, all on the same l
 interval, and it was found while comparing 3 markets. 2025 and 2026 point the same way, but treat 2026 weeks 13+
 as its forward test.
 
+## Round 2 (2026-12-03): game and role context inside the rule (`rule_context_tests.py`)
+
+The user said "continue to improve the model". Six checks were fixed before looking, with one acceptance bar: same direction in both
+seasons, the pooled 95% interval excludes 0, and at least 3 points of P(under). The checks were QB change, the player's own Questionable
+tag, opponent defenders out, prime time, wind and cold, and the spread, run by market for 40 comparisons. About one pass is expected by
+chance.
+
+| Check | Result |
+|---|---|
+| **Team a 6+ point underdog** | **Passes** for all three markets pooled (+5.9 pts [+2.1, +9.7]) and for rec yds alone (+7.7 [+2.4, +13.1]); same sign in every market and both seasons; dropping any one team leaves +3 to +7 pts; the spread effect survives a team-total control better than team total survives the spread. Price-window UNDERs with no projection filter: 2025 60.9% of 586 (+14.1%), 2026 61.2% of 338 (+14.3%), vs 54.8% / 56.2% for everyone else. In 2026 the projection filter had dropped 162 of these (projection at or over the line) that won 64.8% (+21.5%): our model gives underdog offenses catch-up volume they do not get. All lines, fitted on 2025 and scored on 2026: log loss -0.91 x1000 [-2.92, +1.06] (right direction, same coefficient both seasons, +0.225 / +0.217, not significant). |
+| Prime time | Passes for rush yds only (+6.4 [+0.8, +12.0]); pooled +2.6 [-1.1, +6.3]. A single-market pass among 40 looks: a lead, not shipped. |
+| QB change / new starter | No (pooled +1.7 [-3.8, +7.2]). |
+| Own Questionable | No (pooled -4.0 [-12.1, +4.1]). |
+| Opponent secondary / front out | No (front out for rush yds +12.9 [-0.6, +26.3] on 51 bets: watch). |
+| Wind 15+ / freezing | 2026 weather is not in the games file, so it can't be judged (2025 rec yds in wind: +16.7 vs +3.3 pts on 138 bets). |
+
+Shipped: **a big underdog does not need the projection to agree** (`RULE["dog_spread"] = -6`; the price window, line limits and
+teammates-out limit still apply), plus a `big_dog` term in the win-chance calibration (+0.217). 2026 rule: 61.1% of 976, +13.6%
+(was 60.5% of 807, +12.3%); the added bets 63.9% of 169, +19.8%; what the projection still screens out 51.9% of 699, -2.9%. By market,
+big-underdog UNDERs with no projection filter: rec yds 62.1% / 58.8%, receptions 63.5% / 67.1%, rush yds 57.1% / 60.0% (2025 / 2026).
+`dfs.best_bets` now also re-downloads games.csv before scoring (23% of these bets sit at 6-6.5 points, so a half-point move matters).
+Leads, not shipped: pick'em games (|spread| < 2.5) were the weakest bucket in both seasons (+2.9 / +0.9 pts); QB rushing UNDERs in the
+price window went 51.4% (2025) and 57.4% (2026).
+
 ## Re-running
 
 From this folder (`python <script>`; `neutral_share_test.py` takes the CSV path as its argument). `td_xtd_rows.py`

@@ -83,9 +83,15 @@ def load_model(path: Path = MODEL_PATH) -> dict:
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
+def is_big_dog(spread_fav: float | None, rule: dict) -> bool:
+    """The player's team is an underdog by at least -rule['dog_spread'] points (spread_fav < 0 = underdog; None = unknown = no)."""
+    return ("dog_spread" in rule and spread_fav is not None and spread_fav == spread_fav and float(spread_fav) <= rule["dog_spread"])
+
+
 def in_rule(market: str, under_price: float, z_model: float | None, rule: dict, line: float | None = None,
-            vac_tgt: float | None = None) -> bool:
-    """`vac_tgt`: the share of the team's targets that teammates listed Out / Doubtful take with them (None = unknown, treated as nobody out)."""
+            vac_tgt: float | None = None, spread_fav: float | None = None) -> bool:
+    """`vac_tgt`: the share of the team's targets that teammates listed Out / Doubtful take with them (None = unknown, treated as nobody out).
+    `spread_fav`: the player's team's point spread, positive = favored; a big underdog does not need the projection to agree (it still needs one)."""
     if market not in rule["markets"] or under_price is None or z_model is None or z_model != z_model:
         return False
     if line is not None:
@@ -96,17 +102,18 @@ def in_rule(market: str, under_price: float, z_model: float | None, rule: dict, 
     cap = rule.get("max_vac_tgt", {}).get(market)
     if cap is not None and vac_tgt is not None and vac_tgt == vac_tgt and float(vac_tgt) > cap:
         return False
-    return rule["price_lo"] <= float(under_price) <= rule["price_hi"] and rule["z_lo"] <= float(z_model) < rule["z_hi"]
+    agrees = rule["z_lo"] <= float(z_model) < rule["z_hi"] or is_big_dog(spread_fav, rule)
+    return rule["price_lo"] <= float(under_price) <= rule["price_hi"] and agrees
 
 
-def p_under(p_market: float, z_model: float | None, market: str, coef: dict) -> float:
-    """The calibrated chance the UNDER wins: the DraftKings no-vig probability, plus the UNDER tilt and the projection's agreement, as fitted
-    out of sample in the study."""
+def p_under(p_market: float, z_model: float | None, market: str, coef: dict, big_dog: bool = False) -> float:
+    """The calibrated chance the UNDER wins: the DraftKings no-vig probability, plus the UNDER tilt, the projection's agreement and the
+    big-underdog lift, as fitted in the study."""
     p = min(max(float(p_market), 0.02), 0.98)
     agree = 1.0 if (z_model is not None and z_model == z_model and -0.5 <= z_model < 0) else 0.0
     strong = 1.0 if (z_model is not None and z_model == z_model and z_model < -0.5) else 0.0
     s = (coef["const"] + coef["x_mkt"] * math.log(p / (1 - p)) + coef["agree"] * agree + coef["strong_under"] * strong
-         + coef["m_rec"] * (market == "receptions") + coef["m_rush"] * (market == "rush yds"))
+         + coef["m_rec"] * (market == "receptions") + coef["m_rush"] * (market == "rush yds") + coef.get("big_dog", 0.0) * float(big_dog))
     return 1 / (1 + math.exp(-s))
 
 
@@ -244,18 +251,22 @@ def _kickoff_et(commence: str) -> str:
 
 
 def refresh_injuries(season: int, say=print) -> bool:
-    """Re-download this season's nflverse injury report before scoring, so a pull made after Friday's report knows who is Out or Doubtful
-    (the teammates-out limit and the 'out:' context read it). Keeps the cached file if the download fails."""
+    """Re-download this season's nflverse injury report and the games file before scoring, so a pull made late in the week knows who is Out or
+    Doubtful (the teammates-out limit) and the current point spreads (the big-underdog override; spreads near the 6-point cut move during the
+    week). Keeps a cached file whenever its download fails."""
     from matchup_model.opp import data as D
-    dest = D.CACHE / f"injuries_{season}.parquet"
-    tmp = dest.with_suffix(".tmp")
-    ok = bool(D._download(f"{D._REL}/injuries/injuries_{season}.parquet", tmp))
-    if ok:
-        tmp.replace(dest)
-    elif tmp.exists():
-        tmp.unlink()
-    say(f"injury report {'refreshed' if ok else 'NOT refreshed, using the cached file'}: {dest.name}")
-    return ok
+    ok_all = True
+    for url, dest, label in ((f"{D._REL}/injuries/injuries_{season}.parquet", D.CACHE / f"injuries_{season}.parquet", "injury report"),
+                             (D._GAMES_URL, D.CACHE / "games.csv", "games and spreads")):
+        tmp = dest.with_suffix(dest.suffix + ".tmp")
+        ok = bool(D._download(url, tmp))
+        if ok:
+            tmp.replace(dest)
+        elif tmp.exists():
+            tmp.unlink()
+        ok_all &= ok
+        say(f"{label} {'refreshed' if ok else 'NOT refreshed, using the cached file'}: {dest.name}")
+    return ok_all
 
 
 def score(season: int, week: int, model: dict, say=print) -> tuple[list[dict], dict]:
@@ -296,16 +307,19 @@ def score(season: int, week: int, model: dict, say=print) -> tuple[list[dict], d
             sig = _sigma(MARKET_COMP[market], point)
             z = (float(our_med) - point) / sig if our_med is not None else None
             pm = no_vig_under(op, up)
-            p = p_under(pm, z, market, model["coef"])
             nk = normalize_name(player)
             team = ctx.player_team(nk, week, teams)
             opp = (next(iter(teams - {team})) if team in teams else None) if team else None
             c = ctx.features(nk, market, point, week, team, opp) if team else {}
+            sf = c.get("spread_fav")
+            dog = is_big_dog(sf, model["rule"])
+            p = p_under(pm, z, market, model["coef"], big_dog=dog)
             rows.append({"player": player, "team": team, "opp": opp, "game": game, "kickoff": _kickoff_et(e["commence_time"]), "commence": e["commence_time"],
                          "market": market, "side": "under", "line": point, "price": up, "over_price": op,
                          "fd_line": float(fd["point"]) if fd else None, "fd_under_price": int(fd["under_price"]) if fd else None,
                          "p_market": pm, "p_model": p, "ev": p * american_to_decimal(up) - 1, "our_proj": None if o is None else o.get("our proj"),
-                         "our_med": our_med, "z_model": z, "in_rule": in_rule(market, up, z, model["rule"], line=point, vac_tgt=c.get("vac_tgt")),
+                         "our_med": our_med, "z_model": z, "big_dog": dog,
+                         "in_rule": in_rule(market, up, z, model["rule"], line=point, vac_tgt=c.get("vac_tgt"), spread_fav=sf),
                          "ctx": _ctx_fields(c)})
     meta = {"lines_pulled_at": _fmt_ts(min(pulled)) if pulled else "?", "n_lines": len(rows), "n_games": len(files)}
     say(f"scored {len(rows)} DraftKings props from {len(files)} games; {sum(r['in_rule'] for r in rows)} clear the rule")
@@ -332,9 +346,11 @@ def _fmt_ts(iso: str) -> str:
 def why(r: dict) -> str:
     """The validated reasons (price and projection) and, separately marked, the context the user asked to see."""
     bits = [f"DK {r['price']:+d} (price says {100 * r['p_market']:.0f}% under)"]
+    c = r.get("ctx", {})
     if r.get("our_med") is not None:
         bits.append(f"our projection {float(r['our_med']):.1f} vs line {r['line']:g}")
-    c = r.get("ctx", {})
+    if r.get("big_dog"):
+        bits.append(f"{r.get('team') or 'his team'} a {abs(float(c['spread_fav'])):g}-pt underdog")
     ctx = []
     if "L3" in c:
         ctx.append(f"last 3 avg {c['L3']:.1f}" + (f", season {c['season_avg']:.1f}" if "season_avg" in c else ""))
