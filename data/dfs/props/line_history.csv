@@ -5464,3 +5464,577 @@ season,week,event,player,market,line,our proj,conf,z,edge,p(hit)%,p edge,book %,
 2026,11,Week 11 Monday,Austin Ekeler,receptions,1.5,1.7,—,-0.05,-0.1,51,-8.5,60,-6,UNDER,fanduel -172,2026-11-25T18:14:35,2.0,loss,0.81,1.5,-172.0,fanduel,0.0,5.0,1.4
 2026,11,Week 11 Monday,Drew Sample,receptions,1.5,1.6,—,-0.11,-0.2,53,-10.9,63,-11,UNDER,draftkings -197,2026-11-25T18:14:35,1.0,win,0.67,1.5,-197.0,draftkings,0.0,5.0,1.3
 2026,11,Week 11 Monday,Samaje Perine,receptions,1.5,1.6,—,-0.13,-0.2,53,-10.9,64,-14,UNDER,draftkings -215,2026-11-25T18:14:35,4.0,loss,0.93,1.5,-215.0,draftkings,0.0,5.0,1.3
+2026,12,Week 12 Wednesday,Matthew Stafford,pass TD,1.5,2.0,solid,0.39,0.5,59,17.2,42,31,OVER,fanduel +128,2026-12-02T12:37:31,0.0,loss,0.87,1.5,128.0,fanduel,0.0,5.0,2.0
+2026,12,Week 12 Wednesday,Kyren Williams,receptions,3.5,3.0,solid,-0.47,-0.9,61,10.8,50,-27,UNDER,draftkings -104,2026-12-02T12:37:31,4.0,loss,1.13,3.5,-104.0,draftkings,0.0,5.0,2.6
+2026,12,Week 12 Wednesday,Kyren Williams,rec yds,24.0,19.5,solid,-0.46,-11.3,61,10.6,50,-47,UNDER,draftkings -113,2026-12-02T12:37:31,19.0,win,1.13,24.5,-113.0,draftkings,1.0,5.0,12.7
+2026,12,Week 12 Wednesday,Blake Corum,receptions,2.0,1.8,solid,-0.3,-0.5,57,9.4,48,-25,UNDER,fanduel +152,2026-12-02T12:37:31,2.0,push,0.93,2.5,-163.0,draftkings,1.0,5.0,1.5
+2026,12,Week 12 Wednesday,Matthew Golden,receptions,5.5,5.4,solid,-0.33,-0.8,58,8.9,49,-15,UNDER,fanduel -106,2026-12-02T12:37:31,1.0,win,1.05,5.5,-106.0,fanduel,0.0,5.0,4.7
+2026,12,Week 12 Wednesday,Christian Watson,rec yds,73.0,68.5,solid,-0.36,-14.5,58,8.4,50,-20,UNDER,draftkings -112,2026-12-02T12:37:31,65.0,win,1.13,73.5,-113.0,fanduel,1.0,5.0,58.5
+2026,12,Week 12 Wednesday,Konata Mumpfield,rec yds,34.5,34.1,solid,-0.33,-9.1,58,7.6,50,-26,UNDER,draftkings -113,2026-12-02T12:37:31,69.0,loss,1.28,34.5,-113.0,draftkings,0.0,5.0,25.4
+2026,12,Week 12 Wednesday,Konata Mumpfield,receptions,2.5,2.4,lean,-0.24,-0.4,56,11.9,44,-17,UNDER,fanduel +118,2026-12-02T12:37:31,4.0,loss,1.28,2.5,118.0,fanduel,0.0,5.0,2.1
+2026,12,Week 12 Wednesday,Tucker Kraft,receptions,3.5,3.6,lean,-0.22,-0.4,55,11.6,44,-13,UNDER,draftkings +116,2026-12-02T12:37:31,3.0,win,1.14,3.5,116.0,draftkings,0.0,5.0,3.1
+2026,12,Week 12 Wednesday,Christian Watson,receptions,4.5,4.5,lean,-0.27,-0.6,56,10.7,46,-14,UNDER,fanduel +108,2026-12-02T12:37:31,4.0,win,1.13,4.5,108.0,fanduel,0.0,5.0,3.9
+2026,12,Week 12 Wednesday,Tucker Kraft,rec yds,36.5,37.8,lean,-0.3,-8.4,57,6.8,50,-23,UNDER,fanduel -113,2026-12-02T12:37:31,24.0,win,1.14,37.5,-114.0,draftkings,2.0,5.0,28.1
+2026,12,Week 12 Wednesday,Blake Corum,rec yds,14.0,12.3,lean,-0.28,-6.0,57,6.6,50,-43,UNDER,draftkings -113,2026-12-02T12:37:31,21.0,loss,0.93,14.5,-113.0,draftkings,1.0,5.0,8.0
+2026,12,Week 12 Wednesday,Matthew Golden,rec yds,74.5,75.3,lean,-0.25,-10.1,56,6.1,50,-14,UNDER,draftkings -110,2026-12-02T12:37:31,39.0,win,1.05,74.5,-110.0,draftkings,0.0,5.0,64.4
+2026,12,Week 12 Wednesday,Chris Brooks,rush yds,6.5,20.3,lean,0.49,9.6,55,4.9,50,147,OVER,draftkings -113,2026-12-02T12:37:31,4.0,loss,1.24,6.5,-113.0,draftkings,0.0,5.0,16.1
+2026,12,Week 12 Wednesday,Blake Corum,rush yds,59.5,49.1,lean,-0.45,-14.9,54,4.1,50,-25,UNDER,draftkings -111,2026-12-02T12:37:31,184.0,loss,0.93,60.5,-113.0,fanduel,2.0,5.0,44.6
+2026,12,Week 12 Wednesday,Tyler Higbee,rec yds,30.5,34.7,lean,-0.18,-4.6,54,3.8,50,-15,UNDER,fanduel -113,2026-12-02T12:37:31,14.0,win,1.19,30.5,-113.0,fanduel,0.0,5.0,25.9
+2026,12,Week 12 Wednesday,Jordan Love,pass TD,1.5,1.6,lean,-0.2,-0.2,55,3.0,52,-16,UNDER,draftkings -118,2026-12-02T12:37:31,1.0,win,0.86,1.5,-118.0,draftkings,0.0,5.0,1.3
+2026,12,Week 12 Wednesday,Tyler Higbee,receptions,3.5,3.4,lean,-0.29,-0.6,57,2.8,54,-17,UNDER,draftkings -133,2026-12-02T12:37:31,1.0,win,1.19,3.5,-133.0,draftkings,0.0,5.0,2.9
+2026,12,Week 12 Wednesday,Davis Allen,receptions,1.5,1.4,lean,-0.2,-0.3,55,2.8,52,-21,UNDER,draftkings -119,2026-12-02T12:37:31,2.0,loss,0.82,1.5,-119.0,draftkings,0.0,5.0,1.2
+2026,12,Week 12 Wednesday,Xavier Smith,receptions,0.5,0.9,lean,0.18,0.2,54,-1.7,56,48,OVER,draftkings -140,2026-12-02T12:37:31,1.0,win,0.63,0.5,-140.0,draftkings,0.0,5.0,0.7
+2026,12,Week 12 Wednesday,Chris Brooks,receptions,1.5,1.5,lean,-0.16,-0.2,54,-4.3,58,-17,UNDER,fanduel -148,2026-12-02T12:37:31,4.0,loss,1.24,1.5,-148.0,fanduel,0.0,5.0,1.2
+2026,12,Week 12 Wednesday,Matthew Stafford,rush yds,0.5,0.8,—,0.01,0.1,50,11.3,39,22,OVER,draftkings +145,2026-12-02T12:37:31,0.0,loss,0.87,0.5,145.0,draftkings,0.0,5.0,0.6
+2026,12,Week 12 Wednesday,Xavier Smith,rec yds,5.5,12.4,—,0.15,2.6,53,4.5,49,48,OVER,fanduel -102,2026-12-02T12:37:31,4.0,loss,0.63,4.5,-114.0,draftkings,2.0,5.0,8.1
+2026,12,Week 12 Wednesday,Matthew Stafford,pass yds,231.5,248.9,—,0.14,10.5,53,3.1,50,5,OVER,draftkings -113,2026-12-02T12:37:31,140.0,loss,0.87,230.5,-113.0,fanduel,2.0,5.0,242.0
+2026,12,Week 12 Wednesday,Kaleb Johnson,rush yds,31.5,33.3,—,-0.35,-9.2,52,2.0,50,-29,UNDER,draftkings -110,2026-12-02T12:37:31,13.0,win,1.17,31.5,-110.0,draftkings,0.0,5.0,22.3
+2026,12,Week 12 Wednesday,Tutu Atwell,rec yds,22.5,27.9,—,-0.07,-1.7,52,1.9,50,-8,UNDER,draftkings -110,2026-12-02T12:37:31,0.0,win,1.18,23.5,-113.0,fanduel,2.0,5.0,20.8
+2026,12,Week 12 Wednesday,Savion Williams,rec yds,15.5,23.3,—,0.09,1.9,52,1.8,50,12,OVER,fanduel -113,2026-12-02T12:37:31,3.0,loss,1.15,15.5,-113.0,fanduel,0.0,5.0,17.4
+2026,12,Week 12 Wednesday,Jordan Love,pass yds,266.0,278.2,—,0.06,4.5,51,1.5,50,2,OVER,draftkings -111,2026-12-02T12:37:31,198.0,loss,0.86,262.5,-113.0,fanduel,7.0,5.0,270.5
+2026,12,Week 12 Wednesday,Davis Allen,rec yds,10.5,14.6,—,-0.05,-0.9,51,1.5,50,-9,UNDER,draftkings -109,2026-12-02T12:37:31,14.0,loss,0.82,10.5,-109.0,draftkings,0.0,5.0,9.6
+2026,12,Week 12 Wednesday,MarShawn Lloyd,receptions,1.5,1.7,—,-0.07,-0.1,52,1.0,51,-7,UNDER,fanduel -106,2026-12-02T12:37:31,1.0,win,0.82,1.5,-106.0,fanduel,0.0,5.0,1.4
+2026,12,Week 12 Wednesday,Chris Brooks,rec yds,6.5,10.0,—,0.0,0.1,50,0.3,50,1,OVER,draftkings -110,2026-12-02T12:37:31,22.0,win,1.24,6.5,-110.0,draftkings,0.0,5.0,6.6
+2026,12,Week 12 Wednesday,Colby Parkinson,rec yds,18.5,24.9,—,0.0,0.0,50,0.2,50,0,OVER,draftkings -111,2026-12-02T12:37:31,-1.0,loss,1.15,18.5,-111.0,draftkings,0.0,5.0,18.5
+2026,12,Week 12 Wednesday,MarShawn Lloyd,rec yds,7.0,12.0,—,0.04,0.8,51,0.1,51,12,OVER,fanduel -113,2026-12-02T12:37:31,6.0,loss,0.82,6.5,-122.0,draftkings,1.0,5.0,7.8
+2026,12,Week 12 Wednesday,Kyren Williams,rush yds,49.5,52.3,—,-0.07,-2.1,50,0.0,50,-4,UNDER,draftkings -112,2026-12-02T12:37:31,46.0,win,1.13,49.5,-112.0,draftkings,0.0,5.0,47.4
+2026,12,Week 12 Wednesday,Jordan Love,rush yds,3.5,3.2,—,-0.05,-1.0,50,0.0,50,-28,UNDER,draftkings -112,2026-12-02T12:37:31,7.0,loss,0.86,3.5,-112.0,draftkings,0.0,5.0,2.5
+2026,12,Week 12 Wednesday,MarShawn Lloyd,rush yds,11.5,21.6,—,0.14,3.0,50,-0.1,50,26,OVER,draftkings -113,2026-12-02T12:37:31,10.0,loss,0.82,11.5,-113.0,draftkings,0.0,5.0,14.5
+2026,12,Week 12 Wednesday,Tutu Atwell,receptions,1.5,2.0,—,0.11,0.2,53,-2.7,55,11,OVER,draftkings -141,2026-12-02T12:37:31,0.0,loss,1.18,1.5,-141.0,draftkings,0.0,5.0,1.7
+2026,12,Week 12 Wednesday,Colby Parkinson,receptions,2.5,2.9,—,0.01,0.0,50,-3.7,54,0,OVER,draftkings -131,2026-12-02T12:37:31,2.0,loss,1.15,2.5,-131.0,draftkings,0.0,5.0,2.5
+2026,12,Week 12 Wednesday,Savion Williams,receptions,1.5,2.0,—,0.1,0.2,52,-6.8,59,11,OVER,draftkings -170,2026-12-02T12:37:31,1.0,loss,1.15,1.5,-170.0,draftkings,0.0,5.0,1.7
+2026,12,Week 12 Thursday,Amon-Ra St. Brown,receptions,7.0,6.1,strong,-0.59,-1.7,63,14.2,49,-24,UNDER,fanduel +118,2026-12-02T12:37:31,7.0,push,1.12,7.5,-145.0,draftkings,1.0,5.0,5.3
+2026,12,Week 12 Thursday,Jahmyr Gibbs,rec yds,36.5,27.9,strong,-0.55,-15.7,63,12.2,50,-43,UNDER,fanduel -113,2026-12-02T12:37:31,47.0,loss,0.93,37.5,-116.0,draftkings,2.0,5.0,20.8
+2026,12,Week 12 Thursday,Sam LaPorta,receptions,4.5,3.7,strong,-0.58,-1.3,63,10.3,53,-29,UNDER,draftkings -128,2026-12-02T12:37:31,4.0,win,1.16,4.5,-128.0,draftkings,0.0,5.0,3.2
+2026,12,Week 12 Thursday,Jahmyr Gibbs,receptions,4.5,3.8,strong,-0.54,-1.2,62,10.0,52,-27,UNDER,fanduel -122,2026-12-02T12:37:31,5.0,loss,0.93,4.5,-122.0,fanduel,0.0,5.0,3.3
+2026,12,Week 12 Thursday,Colston Loveland,receptions,5.5,4.7,strong,-0.58,-1.4,63,6.3,57,-26,UNDER,draftkings -152,2026-12-02T12:37:31,1.0,win,1.09,5.5,-152.0,draftkings,0.0,5.0,4.1
+2026,12,Week 12 Thursday,Kyle Monangai,receptions,0.5,1.4,strong,0.52,0.7,62,-1.4,63,137,OVER,fanduel -205,2026-12-02T12:37:31,1.0,win,0.82,0.5,-205.0,fanduel,0.0,5.0,1.2
+2026,12,Week 12 Thursday,Amon-Ra St. Brown,rec yds,82.5,74.1,solid,-0.44,-19.2,60,10.0,50,-23,UNDER,fanduel -113,2026-12-02T12:37:31,146.0,loss,1.12,82.5,-113.0,fanduel,0.0,5.0,63.3
+2026,12,Week 12 Thursday,Colston Loveland,rec yds,53.5,48.3,solid,-0.36,-12.3,58,8.5,50,-23,UNDER,draftkings -111,2026-12-02T12:37:31,5.0,win,1.09,53.5,-111.0,draftkings,0.0,5.0,41.2
+2026,12,Week 12 Thursday,Luther Burden III,rec yds,64.5,61.2,solid,-0.32,-12.2,58,7.8,50,-19,UNDER,draftkings -110,2026-12-02T12:37:31,44.0,win,1.13,64.5,-110.0,draftkings,0.0,5.0,52.3
+2026,12,Week 12 Thursday,Brock Wright,receptions,0.5,1.3,solid,0.47,0.6,61,-0.1,61,123,OVER,draftkings -179,2026-12-02T12:37:31,0.0,loss,0.78,0.5,-179.0,draftkings,0.0,5.0,1.1
+2026,12,Week 12 Thursday,Sione Vaki,receptions,0.5,1.1,solid,0.34,0.4,58,-0.9,59,90,OVER,draftkings -150,2026-12-02T12:37:31,2.0,win,0.86,0.5,-150.0,draftkings,0.0,5.0,0.9
+2026,12,Week 12 Thursday,Sam Roush,receptions,0.5,1.2,solid,0.41,0.5,60,-2.5,62,108,OVER,fanduel -192,2026-12-02T12:37:31,5.0,win,0.84,0.5,-192.0,fanduel,0.0,5.0,1.0
+2026,12,Week 12 Thursday,Zavion Thomas,receptions,1.5,1.2,solid,-0.32,-0.5,58,-4.0,62,-33,UNDER,draftkings -186,2026-12-02T12:37:31,0.0,win,0.69,1.5,-186.0,draftkings,0.0,5.0,1.0
+2026,12,Week 12 Thursday,Luther Burden III,receptions,4.5,4.8,lean,-0.16,-0.4,54,11.8,42,-8,UNDER,draftkings +124,2026-12-02T12:37:31,3.0,win,1.13,4.5,124.0,draftkings,0.0,5.0,4.1
+2026,12,Week 12 Thursday,Jameson Williams,receptions,3.5,3.5,lean,-0.25,-0.5,56,9.1,47,-14,UNDER,draftkings +104,2026-12-02T12:37:31,6.0,loss,1.06,3.5,104.0,draftkings,0.0,5.0,3.0
+2026,12,Week 12 Thursday,Sam LaPorta,rec yds,48.5,45.8,lean,-0.29,-9.4,57,6.6,50,-19,UNDER,fanduel -113,2026-12-02T12:37:31,44.0,win,1.16,48.5,-113.0,fanduel,0.0,5.0,39.1
+2026,12,Week 12 Thursday,D'Andre Swift,rec yds,16.0,14.6,lean,-0.3,-6.5,57,6.6,50,-40,UNDER,fanduel -113,2026-12-02T12:37:31,97.0,loss,0.89,16.5,-116.0,draftkings,1.0,5.0,9.5
+2026,12,Week 12 Thursday,Jameson Williams,rec yds,57.5,56.1,lean,-0.27,-9.6,56,6.5,50,-17,UNDER,draftkings -111,2026-12-02T12:37:31,68.0,loss,1.06,57.5,-111.0,draftkings,0.0,5.0,47.9
+2026,12,Week 12 Thursday,Jared Goff,pass yds,282.0,270.4,lean,-0.25,-19.1,56,6.0,50,-7,UNDER,draftkings -112,2026-12-02T12:37:31,313.0,loss,1.0,282.5,-112.0,draftkings,1.0,5.0,262.9
+2026,12,Week 12 Thursday,Caleb Williams,pass yds,264.0,254.6,lean,-0.22,-16.5,55,5.0,50,-6,UNDER,draftkings -113,2026-12-02T12:37:31,345.0,loss,1.1,264.5,-113.0,draftkings,1.0,5.0,247.5
+2026,12,Week 12 Thursday,Brock Wright,rec yds,5.5,13.6,lean,0.19,3.4,54,4.8,50,62,OVER,draftkings -109,2026-12-02T12:37:31,0.0,loss,0.78,5.5,-109.0,draftkings,0.0,5.0,8.9
+2026,12,Week 12 Thursday,Kyle Monangai,rec yds,4.0,10.2,lean,0.15,2.7,54,3.6,50,66,OVER,fanduel -106,2026-12-02T12:37:31,14.0,win,0.82,3.5,-119.0,draftkings,1.0,5.0,6.7
+2026,12,Week 12 Thursday,D'Andre Swift,receptions,2.5,2.3,lean,-0.28,-0.5,57,1.3,55,-20,UNDER,draftkings -133,2026-12-02T12:37:31,7.0,loss,0.89,2.5,-133.0,draftkings,0.0,5.0,2.0
+2026,12,Week 12 Thursday,Jared Goff,pass TD,2.5,2.1,lean,-0.28,-0.4,57,-7.9,64,-14,UNDER,draftkings -209,2026-12-02T12:37:31,1.0,win,1.0,2.5,-209.0,draftkings,0.0,5.0,2.1
+2026,12,Week 12 Thursday,Kalif Raymond,receptions,2.5,2.8,—,-0.05,-0.1,51,4.2,47,-4,UNDER,fanduel +100,2026-12-02T12:37:31,3.0,loss,1.14,2.5,100.0,fanduel,0.0,5.0,2.4
+2026,12,Week 12 Thursday,Kalif Raymond,rec yds,25.5,30.8,—,-0.11,-2.6,53,2.8,50,-10,UNDER,draftkings -109,2026-12-02T12:37:31,20.0,win,1.14,25.5,-109.0,draftkings,0.0,5.0,22.9
+2026,12,Week 12 Thursday,Caleb Williams,rush yds,22.5,17.2,—,-0.38,-8.9,52,2.7,50,-40,UNDER,draftkings -108,2026-12-02T12:37:31,15.0,win,1.1,22.5,-108.0,draftkings,0.0,5.0,13.6
+2026,12,Week 12 Thursday,Sam Roush,rec yds,7.0,13.3,—,0.09,1.7,52,2.6,50,25,OVER,draftkings -109,2026-12-02T12:37:31,31.0,win,0.84,6.5,-113.0,fanduel,1.0,5.0,8.7
+2026,12,Week 12 Thursday,Jared Goff,rush yds,1.0,4.2,—,0.13,2.3,50,2.5,47,235,OVER,fanduel +108,2026-12-02T12:37:31,10.0,win,1.0,0.5,-110.0,draftkings,1.0,5.0,3.3
+2026,12,Week 12 Thursday,Rome Odunze,rec yds,48.5,53.4,—,-0.09,-2.9,52,2.1,50,-6,UNDER,draftkings -112,2026-12-02T12:37:31,87.0,loss,1.1,48.5,-112.0,draftkings,0.0,5.0,45.6
+2026,12,Week 12 Thursday,Zavion Thomas,rec yds,11.5,15.0,—,-0.08,-1.7,52,1.8,50,-15,UNDER,fanduel -113,2026-12-02T12:37:31,0.0,win,0.69,11.5,-113.0,fanduel,0.0,5.0,9.8
+2026,12,Week 12 Thursday,Sione Vaki,rec yds,4.0,9.7,—,0.13,2.4,53,1.3,52,59,OVER,draftkings -116,2026-12-02T12:37:31,-4.0,loss,0.86,3.5,-128.0,fanduel,1.0,5.0,6.4
+2026,12,Week 12 Thursday,Jahmyr Gibbs,rush yds,95.0,89.1,—,-0.33,-14.3,51,1.2,50,-15,UNDER,draftkings -112,2026-12-02T12:37:31,205.0,loss,0.93,95.5,-112.0,draftkings,1.0,5.0,80.7
+2026,12,Week 12 Thursday,Kyle Monangai,rush yds,33.5,36.9,—,-0.33,-8.8,51,1.0,50,-26,UNDER,fanduel -113,2026-12-02T12:37:31,15.0,win,0.82,33.5,-113.0,fanduel,0.0,5.0,24.7
+2026,12,Week 12 Thursday,Isaac TeSlaa,rec yds,17.0,23.3,—,0.02,0.3,50,-0.0,50,2,OVER,fanduel -113,2026-12-02T12:37:31,0.0,loss,0.96,16.5,-113.0,fanduel,1.0,5.0,17.3
+2026,12,Week 12 Thursday,Caleb Williams,pass TD,2.0,2.0,—,-0.02,-0.0,51,-0.1,51,-2,UNDER,fanduel +158,2026-12-02T12:37:31,2.0,push,1.1,2.5,-220.0,draftkings,1.0,5.0,2.0
+2026,12,Week 12 Thursday,D'Andre Swift,rush yds,46.0,50.8,—,0.0,0.1,50,-0.2,50,0,OVER,fanduel -113,2026-12-02T12:37:31,65.0,win,0.89,45.5,-113.0,fanduel,1.0,5.0,46.1
+2026,12,Week 12 Thursday,Sione Vaki,rush yds,9.0,12.6,—,0.05,1.0,50,-0.2,50,11,OVER,fanduel -113,2026-12-02T12:37:31,19.0,win,0.86,8.5,-113.0,fanduel,1.0,5.0,10.0
+2026,12,Week 12 Thursday,Isaac TeSlaa,receptions,1.5,1.6,—,-0.11,-0.2,53,-3.2,56,-12,UNDER,fanduel -146,2026-12-02T12:37:31,0.0,win,0.96,1.5,-146.0,fanduel,0.0,5.0,1.3
+2026,12,Week 12 Thursday,Rome Odunze,receptions,3.5,3.9,—,-0.06,-0.1,51,-4.6,56,-4,UNDER,draftkings -143,2026-12-02T12:37:31,6.0,loss,1.1,3.5,-143.0,draftkings,0.0,5.0,3.4
+2026,12,Week 12 Thursday,Zach Ertz,rec yds,2.0,18.8,strong,0.61,10.3,64,17.9,46,515,OVER,fanduel +108,2026-12-02T12:37:31,0.0,loss,0.4,0.5,104.0,draftkings,3.0,5.0,12.3
+2026,12,Week 12 Thursday,Zach Ertz,receptions,0.5,1.7,strong,0.69,0.9,65,14.8,50,182,OVER,draftkings -110,2026-12-02T12:37:31,0.0,loss,0.4,0.5,-110.0,draftkings,0.0,5.0,1.4
+2026,12,Week 12 Thursday,Joe Milton,pass yds,202.0,242.9,solid,0.49,38.1,61,11.1,50,19,OVER,draftkings -113,2026-12-02T12:37:31,331.0,win,1.26,200.5,-113.0,fanduel,3.0,5.0,240.1
+2026,12,Week 12 Thursday,Dallas Goedert,rec yds,31.0,48.4,solid,0.39,10.3,59,8.9,50,33,OVER,fanduel -113,2026-12-02T12:37:31,9.0,loss,0.91,30.5,-113.0,fanduel,1.0,5.0,41.3
+2026,12,Week 12 Thursday,CeeDee Lamb,receptions,7.5,7.5,solid,-0.35,-1.0,58,2.7,55,-14,UNDER,draftkings -137,2026-12-02T12:37:31,7.0,win,1.05,7.5,-137.0,draftkings,0.0,5.0,6.5
+2026,12,Week 12 Thursday,George Pickens,receptions,5.5,5.2,solid,-0.39,-1.0,59,2.6,57,-18,UNDER,draftkings -149,2026-12-02T12:37:31,5.0,win,1.01,5.5,-149.0,draftkings,0.0,5.0,4.5
+2026,12,Week 12 Thursday,Luke Schoonmaker,receptions,0.5,1.1,solid,0.33,0.4,58,-1.4,59,87,OVER,fanduel -162,2026-12-02T12:37:31,0.0,loss,0.81,0.5,-162.0,fanduel,0.0,5.0,0.9
+2026,12,Week 12 Thursday,Joe Milton,pass TD,1.5,1.1,solid,-0.32,-0.4,57,-8.3,66,-25,UNDER,draftkings -215,2026-12-02T12:37:31,3.0,loss,1.26,1.5,-215.0,draftkings,0.0,5.0,1.1
+2026,12,Week 12 Thursday,Dak Prescott,pass TD,2.5,2.7,lean,0.19,0.2,54,15.0,39,10,OVER,fanduel +140,2026-12-02T12:37:31,2.0,loss,0.82,2.5,140.0,fanduel,0.0,5.0,2.7
+2026,12,Week 12 Thursday,KaVontae Turpin,rec yds,4.5,14.0,lean,0.26,4.7,56,6.9,49,104,OVER,fanduel -106,2026-12-02T12:37:31,31.0,win,0.9,4.5,-106.0,fanduel,0.0,5.0,9.2
+2026,12,Week 12 Thursday,DeVonta Smith,receptions,5.5,5.8,lean,-0.2,-0.5,55,6.1,49,-9,UNDER,fanduel -106,2026-12-02T12:37:31,11.0,loss,0.97,5.5,-106.0,fanduel,0.0,5.0,5.0
+2026,12,Week 12 Thursday,CeeDee Lamb,rec yds,90.5,93.8,lean,-0.22,-10.4,55,5.5,50,-11,UNDER,draftkings -110,2026-12-02T12:37:31,134.0,loss,1.05,91.5,-110.0,draftkings,2.0,5.0,80.1
+2026,12,Week 12 Thursday,Luke Schoonmaker,rec yds,4.0,11.2,lean,0.19,3.3,54,4.4,50,83,OVER,draftkings -111,2026-12-02T12:37:31,0.0,loss,0.81,3.5,-115.0,fanduel,1.0,5.0,7.3
+2026,12,Week 12 Thursday,Joe Milton,rush yds,32.5,30.7,lean,-0.45,-11.9,54,3.9,50,-37,UNDER,fanduel -113,2026-12-02T12:37:31,15.0,win,1.26,33.5,-114.0,draftkings,2.0,5.0,20.6
+2026,12,Week 12 Thursday,Ryan Flournoy,receptions,3.0,3.1,lean,-0.17,-0.3,54,3.5,50,-11,UNDER,draftkings +118,2026-12-02T12:37:31,0.0,win,0.87,3.5,-160.0,fanduel,1.0,5.0,2.7
+2026,12,Week 12 Thursday,KaVontae Turpin,receptions,0.5,0.9,lean,0.21,0.3,55,-1.5,56,55,OVER,fanduel -148,2026-12-02T12:37:31,1.0,win,0.9,0.5,-148.0,fanduel,0.0,5.0,0.8
+2026,12,Week 12 Thursday,Saquon Barkley,receptions,1.5,1.4,lean,-0.21,-0.3,55,-2.7,58,-22,UNDER,draftkings -160,2026-12-02T12:37:31,0.0,win,1.14,1.5,-160.0,draftkings,0.0,5.0,1.2
+2026,12,Week 12 Thursday,Will Shipley,receptions,1.5,1.2,lean,-0.29,-0.5,57,-6.2,63,-31,UNDER,draftkings -201,2026-12-02T12:37:31,0.0,win,0.89,1.5,-201.0,draftkings,0.0,5.0,1.0
+2026,12,Week 12 Thursday,DeVonta Smith,rec yds,67.5,74.2,—,-0.11,-4.1,53,2.6,50,-6,UNDER,draftkings -111,2026-12-02T12:37:31,200.0,loss,0.97,68.5,-111.0,draftkings,2.0,5.0,63.4
+2026,12,Week 12 Thursday,Saquon Barkley,rush yds,63.5,55.7,—,-0.38,-13.0,52,2.5,50,-21,UNDER,draftkings -110,2026-12-02T12:37:31,7.0,win,1.14,64.5,-110.0,draftkings,2.0,5.0,50.5
+2026,12,Week 12 Thursday,Darius Cooper,rec yds,31.0,37.7,—,-0.11,-3.0,53,2.4,50,-10,UNDER,fanduel -113,2026-12-02T12:37:31,14.0,win,0.95,31.5,-115.0,draftkings,1.0,5.0,28.0
+2026,12,Week 12 Thursday,George Pickens,rec yds,70.0,77.0,—,-0.11,-4.2,53,2.3,50,-6,UNDER,fanduel -113,2026-12-02T12:37:31,67.0,win,1.01,71.5,-114.0,draftkings,3.0,5.0,65.8
+2026,12,Week 12 Thursday,Darius Cooper,receptions,2.5,2.6,—,-0.15,-0.3,54,2.0,51,-11,UNDER,draftkings -121,2026-12-02T12:37:31,1.0,win,0.95,2.5,-121.0,draftkings,0.0,5.0,2.2
+2026,12,Week 12 Thursday,Javonte Williams,rush yds,75.0,69.2,—,-0.32,-12.2,51,1.3,50,-16,UNDER,draftkings -110,2026-12-02T12:37:31,101.0,loss,1.02,76.5,-110.0,draftkings,3.0,5.0,62.8
+2026,12,Week 12 Thursday,Dak Prescott,pass yds,270.0,273.9,—,-0.05,-3.7,51,1.1,50,-1,UNDER,draftkings -113,2026-12-02T12:37:31,291.0,loss,0.82,270.5,-113.0,draftkings,1.0,5.0,266.3
+2026,12,Week 12 Thursday,Makai Lemon,rec yds,30.5,39.6,—,-0.04,-1.0,51,1.1,50,-3,UNDER,draftkings -110,2026-12-02T12:37:31,51.0,loss,0.87,30.5,-110.0,draftkings,0.0,5.0,29.5
+2026,12,Week 12 Thursday,Brevyn Spann-Ford,rec yds,14.5,20.0,—,-0.07,-1.4,52,1.1,51,-10,UNDER,fanduel -113,2026-12-02T12:37:31,15.0,loss,1.02,15.5,-117.0,draftkings,2.0,5.0,13.1
+2026,12,Week 12 Thursday,Javonte Williams,rec yds,8.0,13.5,—,0.05,0.9,51,1.0,50,11,OVER,draftkings -113,2026-12-02T12:37:31,22.0,win,1.02,7.5,-113.0,draftkings,1.0,5.0,8.9
+2026,12,Week 12 Thursday,Will Shipley,rush yds,12.5,12.5,—,-0.12,-2.6,50,0.5,49,-21,UNDER,draftkings -107,2026-12-02T12:37:31,46.0,loss,0.89,12.5,-107.0,draftkings,0.0,5.0,9.9
+2026,12,Week 12 Thursday,Dallas Goedert,receptions,3.5,3.7,—,-0.12,-0.2,53,0.3,53,-7,UNDER,draftkings -125,2026-12-02T12:37:31,1.0,win,0.91,3.5,-125.0,draftkings,0.0,5.0,3.3
+2026,12,Week 12 Thursday,Ryan Flournoy,rec yds,30.5,40.5,—,-0.01,-0.4,50,0.2,50,-1,UNDER,draftkings -113,2026-12-02T12:37:31,0.0,win,0.87,30.5,-113.0,draftkings,0.0,5.0,30.1
+2026,12,Week 12 Thursday,Dak Prescott,rush yds,9.5,8.5,—,-0.14,-2.8,50,0.2,50,-29,UNDER,draftkings -110,2026-12-02T12:37:31,19.0,loss,0.82,9.5,-110.0,draftkings,0.0,5.0,6.7
+2026,12,Week 12 Thursday,Will Shipley,rec yds,6.0,8.1,—,-0.04,-0.7,51,0.0,51,-12,UNDER,fanduel -113,2026-12-02T12:37:31,0.0,win,0.89,6.5,-121.0,draftkings,1.0,5.0,5.3
+2026,12,Week 12 Thursday,Jashaun Corbin,rush yds,13.0,11.7,—,-0.18,-3.7,50,-0.6,51,-29,UNDER,fanduel -113,2026-12-02T12:37:31,21.0,loss,1.06,13.5,-118.0,draftkings,1.0,5.0,9.3
+2026,12,Week 12 Thursday,Saquon Barkley,rec yds,7.5,10.2,—,-0.05,-0.9,51,-0.7,52,-11,UNDER,draftkings -118,2026-12-02T12:37:31,0.0,win,1.14,7.5,-118.0,draftkings,0.0,5.0,6.6
+2026,12,Week 12 Thursday,Makai Lemon,receptions,3.5,3.7,—,-0.14,-0.3,53,-2.3,56,-8,UNDER,fanduel -136,2026-12-02T12:37:31,5.0,loss,0.87,3.5,-136.0,fanduel,0.0,5.0,3.2
+2026,12,Week 12 Thursday,Javonte Williams,receptions,1.5,2.0,—,0.13,0.2,53,-3.3,56,14,OVER,fanduel -144,2026-12-02T12:37:31,3.0,win,1.02,1.5,-144.0,fanduel,0.0,5.0,1.7
+2026,12,Week 12 Thursday,Brevyn Spann-Ford,receptions,1.5,2.0,—,0.1,0.2,52,-7.0,59,10,OVER,draftkings -171,2026-12-02T12:37:31,1.0,loss,1.02,1.5,-171.0,draftkings,0.0,5.0,1.7
+2026,12,Week 12 Thursday,Emmett Johnson,receptions,3.5,2.7,strong,-0.61,-1.2,64,17.7,46,-35,UNDER,draftkings +109,2026-12-02T12:37:31,4.0,loss,1.16,3.5,109.0,draftkings,0.0,5.0,2.3
+2026,12,Week 12 Thursday,Josh Allen,rush yds,39.0,21.9,strong,-0.87,-24.4,63,13.2,50,-62,UNDER,draftkings -113,2026-12-02T12:37:31,43.0,loss,0.87,39.5,-113.0,draftkings,1.0,5.0,14.6
+2026,12,Week 12 Thursday,Dalton Kincaid,receptions,3.5,2.7,strong,-0.59,-1.2,63,3.5,60,-34,UNDER,draftkings -171,2026-12-02T12:37:31,2.0,win,1.15,3.5,-171.0,draftkings,0.0,5.0,2.3
+2026,12,Week 12 Thursday,Patrick Mahomes,pass TD,1.5,1.9,solid,0.32,0.4,57,15.8,42,25,OVER,fanduel +136,2026-12-02T12:37:31,0.0,loss,0.81,1.5,136.0,fanduel,0.0,5.0,1.9
+2026,12,Week 12 Thursday,Josh Allen,pass yds,215.5,257.0,solid,0.44,34.4,60,10.2,50,16,OVER,draftkings -112,2026-12-02T12:37:31,81.0,loss,0.87,214.5,-113.0,fanduel,2.0,5.0,249.9
+2026,12,Week 12 Thursday,Emmett Johnson,rec yds,31.0,29.9,solid,-0.33,-8.7,58,7.8,50,-28,UNDER,draftkings -111,2026-12-02T12:37:31,24.0,win,1.16,31.5,-111.0,draftkings,1.0,5.0,22.3
+2026,12,Week 12 Thursday,Ty Johnson,receptions,2.5,2.1,solid,-0.43,-0.8,60,3.7,56,-31,UNDER,draftkings -147,2026-12-02T12:37:31,2.0,win,0.8,2.5,-147.0,draftkings,0.0,5.0,1.7
+2026,12,Week 12 Thursday,Keon Coleman,receptions,1.5,2.4,solid,0.35,0.5,58,1.3,57,37,OVER,draftkings -150,2026-12-02T12:37:31,0.0,loss,0.84,1.5,-150.0,draftkings,0.0,5.0,2.0
+2026,12,Week 12 Thursday,Travis Kelce,receptions,4.5,4.4,solid,-0.3,-0.7,57,-1.5,59,-15,UNDER,draftkings -154,2026-12-02T12:37:31,4.0,win,0.85,4.5,-154.0,draftkings,0.0,5.0,3.8
+2026,12,Week 12 Thursday,Josh Allen,pass TD,1.5,1.5,solid,-0.32,-0.4,58,-2.0,60,-25,UNDER,draftkings -160,2026-12-02T12:37:31,0.0,win,0.87,1.5,-160.0,draftkings,0.0,5.0,1.1
+2026,12,Week 12 Thursday,Cyrus Allen,receptions,1.5,1.2,solid,-0.31,-0.5,57,-7.0,64,-32,UNDER,fanduel -215,2026-12-02T12:37:31,1.0,win,0.64,1.5,-215.0,fanduel,0.0,5.0,1.0
+2026,12,Week 12 Thursday,DJ Moore,receptions,3.5,3.6,lean,-0.16,-0.3,54,9.2,45,-9,UNDER,fanduel +112,2026-12-02T12:37:31,2.0,win,0.95,3.5,112.0,fanduel,0.0,5.0,3.2
+2026,12,Week 12 Thursday,Dalton Kincaid,rec yds,33.5,34.0,lean,-0.3,-8.2,57,7.0,50,-24,UNDER,draftkings -112,2026-12-02T12:37:31,13.0,win,1.15,33.5,-112.0,draftkings,0.0,5.0,25.3
+2026,12,Week 12 Thursday,Patrick Mahomes,pass yds,227.5,253.7,lean,0.25,19.2,56,5.9,50,8,OVER,draftkings -112,2026-12-02T12:37:31,174.0,loss,0.81,226.5,-113.0,fanduel,2.0,5.0,246.7
+2026,12,Week 12 Thursday,Rashee Rice,rec yds,44.5,60.4,lean,0.23,7.1,55,5.4,50,16,OVER,draftkings -112,2026-12-02T12:37:31,19.0,loss,0.83,44.5,-112.0,draftkings,0.0,5.0,51.6
+2026,12,Week 12 Thursday,DJ Moore,rec yds,49.5,50.1,lean,-0.2,-6.7,55,4.7,50,-13,UNDER,draftkings -113,2026-12-02T12:37:31,15.0,win,0.95,49.5,-113.0,draftkings,0.0,5.0,42.8
+2026,12,Week 12 Thursday,Khalil Shakir,rec yds,36.5,49.4,lean,0.2,5.7,55,4.6,50,16,OVER,fanduel -113,2026-12-02T12:37:31,33.0,loss,0.85,36.5,-113.0,fanduel,0.0,5.0,42.2
+2026,12,Week 12 Thursday,Xavier Worthy,rec yds,21.0,33.0,lean,0.15,3.6,54,3.7,50,17,OVER,draftkings -112,2026-12-02T12:37:31,0.0,loss,0.81,20.5,-112.0,draftkings,1.0,5.0,24.6
+2026,12,Week 12 Thursday,Khalil Shakir,receptions,3.5,3.6,lean,-0.17,-0.4,54,3.3,51,-10,UNDER,draftkings -106,2026-12-02T12:37:31,3.0,win,0.85,3.5,-106.0,draftkings,0.0,5.0,3.1
+2026,12,Week 12 Thursday,Ty Johnson,rush yds,1.5,5.1,—,0.14,2.5,50,5.1,45,167,OVER,fanduel +118,2026-12-02T12:37:31,0.0,loss,0.8,1.5,118.0,fanduel,0.0,5.0,4.0
+2026,12,Week 12 Thursday,Rashee Rice,receptions,4.5,5.3,—,0.06,0.1,51,4.8,47,3,OVER,fanduel +106,2026-12-02T12:37:31,2.0,loss,0.83,4.5,106.0,fanduel,0.0,5.0,4.6
+2026,12,Week 12 Thursday,Dawson Knox,receptions,1.5,1.9,—,0.06,0.1,52,4.7,47,7,OVER,draftkings +107,2026-12-02T12:37:31,0.0,loss,0.8,1.5,107.0,draftkings,0.0,5.0,1.6
+2026,12,Week 12 Thursday,Ty Johnson,rec yds,16.0,20.6,—,-0.11,-2.5,53,3.2,50,-15,UNDER,draftkings -108,2026-12-02T12:37:31,12.0,win,0.8,16.5,-113.0,fanduel,1.0,5.0,13.5
+2026,12,Week 12 Thursday,Travis Kelce,rec yds,43.5,55.7,—,0.13,4.1,53,3.1,50,9,OVER,draftkings -113,2026-12-02T12:37:31,71.0,win,0.85,43.5,-113.0,draftkings,0.0,5.0,47.6
+2026,12,Week 12 Thursday,Emmett Johnson,rush yds,81.0,71.5,—,-0.41,-16.1,53,3.0,50,-20,UNDER,draftkings -113,2026-12-02T12:37:31,72.0,win,1.16,81.5,-113.0,draftkings,1.0,5.0,64.9
+2026,12,Week 12 Thursday,Jaydn Ott,rush yds,6.0,17.9,—,0.42,8.1,53,2.5,51,136,OVER,fanduel -113,2026-12-02T12:37:31,0.0,loss,0.76,5.5,-121.0,draftkings,1.0,5.0,14.1
+2026,12,Week 12 Thursday,Keon Coleman,rec yds,20.0,30.0,—,0.1,2.3,52,2.3,50,12,OVER,draftkings -113,2026-12-02T12:37:31,0.0,loss,0.84,19.5,-113.0,draftkings,1.0,5.0,22.3
+2026,12,Week 12 Thursday,Patrick Mahomes,rush yds,13.0,7.9,—,-0.32,-6.7,51,0.9,50,-52,UNDER,draftkings -112,2026-12-02T12:37:31,2.0,win,0.81,13.5,-112.0,draftkings,1.0,5.0,6.3
+2026,12,Week 12 Thursday,Noah Gray,rec yds,11.0,17.5,—,0.02,0.5,51,0.8,50,4,OVER,draftkings -110,2026-12-02T12:37:31,23.0,win,0.88,10.5,-110.0,draftkings,1.0,5.0,11.5
+2026,12,Week 12 Thursday,Josh Downs,rec yds,36.5,43.5,—,0.02,0.7,51,0.5,50,2,OVER,draftkings -113,2026-12-02T12:37:31,13.0,loss,0.82,36.5,-113.0,draftkings,0.0,5.0,37.2
+2026,12,Week 12 Thursday,James Cook,rec yds,7.5,10.3,—,-0.04,-0.7,51,0.5,50,-10,UNDER,fanduel -113,2026-12-02T12:37:31,8.0,loss,0.84,7.5,-113.0,fanduel,0.0,5.0,6.8
+2026,12,Week 12 Thursday,Dawson Knox,rec yds,12.5,18.6,—,-0.02,-0.3,50,0.2,50,-2,UNDER,fanduel -113,2026-12-02T12:37:31,0.0,win,0.8,12.5,-113.0,fanduel,0.0,5.0,12.2
+2026,12,Week 12 Thursday,Ray Davis,rush yds,3.5,6.8,—,0.1,1.8,50,0.2,50,52,OVER,draftkings -110,2026-12-02T12:37:31,6.0,win,0.57,3.5,-110.0,draftkings,0.0,5.0,5.3
+2026,12,Week 12 Thursday,Cyrus Allen,rec yds,11.5,17.5,—,-0.0,-0.0,50,0.1,50,0,UNDER,draftkings -111,2026-12-02T12:37:31,19.0,loss,0.64,11.5,-111.0,draftkings,0.0,5.0,11.5
+2026,12,Week 12 Thursday,James Cook,rush yds,88.0,87.6,—,-0.21,-8.6,50,0.1,50,-10,UNDER,draftkings -111,2026-12-02T12:37:31,117.0,loss,0.84,88.5,-111.0,draftkings,1.0,5.0,79.4
+2026,12,Week 12 Thursday,Josh Downs,receptions,3.5,3.7,—,-0.14,-0.3,53,-4.7,58,-8,UNDER,draftkings -160,2026-12-02T12:37:31,1.0,win,0.82,3.5,-160.0,draftkings,0.0,5.0,3.2
+2026,12,Week 12 Thursday,Noah Gray,receptions,1.5,1.7,—,-0.06,-0.1,51,-5.7,57,-6,UNDER,fanduel -154,2026-12-02T12:37:31,3.0,loss,0.88,1.5,-154.0,fanduel,0.0,5.0,1.4
+2026,12,Week 12 Thursday,Xavier Worthy,receptions,2.5,2.8,—,-0.06,-0.1,51,-6.1,57,-4,UNDER,draftkings -154,2026-12-02T12:37:31,0.0,win,0.81,2.5,-154.0,draftkings,0.0,5.0,2.4
+2026,12,Week 12 Thursday,James Cook,receptions,1.5,1.6,—,-0.1,-0.1,52,-7.0,59,-10,UNDER,draftkings -169,2026-12-02T12:37:31,1.0,win,0.84,1.5,-169.0,draftkings,0.0,5.0,1.4
+2026,12,Week 12 Friday,Mason Rudolph,pass yds,170.0,63.0,high,-1.29,-102.2,74,24.2,50,-60,UNDER,draftkings -111,2026-12-02T12:37:31,142.0,win,3.55,170.5,-113.0,fanduel,1.0,5.0,67.8
+2026,12,Week 12 Friday,Michael Pittman Jr.,rec yds,12.0,30.9,strong,0.54,11.0,62,12.9,49,92,OVER,draftkings -107,2026-12-02T12:37:31,7.0,loss,0.83,11.5,-113.0,fanduel,1.0,5.0,23.0
+2026,12,Week 12 Friday,Jonah Coleman,receptions,3.5,2.5,strong,-0.67,-1.4,65,12.1,53,-39,UNDER,draftkings -128,2026-12-02T12:37:31,8.0,loss,1.06,3.5,-128.0,draftkings,0.0,5.0,2.1
+2026,12,Week 12 Friday,Michael Pittman Jr.,receptions,1.5,2.6,solid,0.48,0.8,61,15.0,46,50,OVER,draftkings +107,2026-12-02T12:37:31,1.0,loss,0.83,1.5,107.0,draftkings,0.0,5.0,2.3
+2026,12,Week 12 Friday,Jonah Coleman,rush yds,74.5,52.5,solid,-0.72,-26.9,60,10.3,50,-36,UNDER,draftkings -110,2026-12-02T12:37:31,26.0,win,1.06,75.5,-110.0,draftkings,2.0,5.0,47.6
+2026,12,Week 12 Friday,Jonah Coleman,rec yds,22.5,20.3,solid,-0.39,-9.2,59,9.3,50,-41,UNDER,draftkings -109,2026-12-02T12:37:31,46.0,loss,1.06,22.5,-109.0,draftkings,0.0,5.0,13.3
+2026,12,Week 12 Friday,Marvin Mims Jr.,rec yds,9.5,22.3,solid,0.36,7.1,59,8.8,50,75,OVER,draftkings -110,2026-12-02T12:37:31,0.0,loss,0.87,9.5,-110.0,draftkings,0.0,5.0,16.6
+2026,12,Week 12 Friday,Rico Dowdle,receptions,1.5,2.5,solid,0.4,0.6,59,4.4,55,41,OVER,draftkings -133,2026-12-02T12:37:31,1.0,loss,0.96,1.5,-133.0,draftkings,0.0,5.0,2.1
+2026,12,Week 12 Friday,Germie Bernard,receptions,2.5,3.5,solid,0.3,0.5,57,1.4,56,22,OVER,draftkings -145,2026-12-02T12:37:31,1.0,loss,0.84,2.5,-145.0,draftkings,0.0,5.0,3.0
+2026,12,Week 12 Friday,Adam Trautman,receptions,0.5,1.1,solid,0.34,0.4,58,-2.8,61,90,OVER,draftkings -178,2026-12-02T12:37:31,2.0,win,0.73,0.5,-178.0,draftkings,0.0,5.0,0.9
+2026,12,Week 12 Friday,Bo Nix,pass TD,1.5,1.1,solid,-0.32,-0.4,57,-7.9,65,-25,UNDER,draftkings -206,2026-12-02T12:37:31,0.0,win,1.04,1.5,-206.0,draftkings,0.0,5.0,1.1
+2026,12,Week 12 Friday,Mason Rudolph,pass TD,0.5,0.3,lean,-0.15,-0.2,54,13.8,40,-32,UNDER,fanduel +138,2026-12-02T12:37:31,1.0,loss,3.55,0.5,138.0,fanduel,0.0,5.0,0.3
+2026,12,Week 12 Friday,Jaylen Waddle,receptions,3.5,3.5,lean,-0.27,-0.5,56,10.6,46,-15,UNDER,fanduel +112,2026-12-02T12:37:31,5.0,loss,1.13,3.5,112.0,fanduel,0.0,5.0,3.0
+2026,12,Week 12 Friday,Courtland Sutton,receptions,2.5,2.6,lean,-0.16,-0.3,54,7.8,46,-12,UNDER,draftkings +104,2026-12-02T12:37:31,1.0,win,1.07,2.5,104.0,draftkings,0.0,5.0,2.2
+2026,12,Week 12 Friday,Bo Nix,pass yds,200.5,207.7,lean,0.29,23.0,57,7.1,50,11,OVER,draftkings -111,2026-12-02T12:37:31,169.0,loss,1.04,199.5,-111.0,draftkings,2.0,5.0,223.5
+2026,12,Week 12 Friday,Troy Franklin,rec yds,4.0,12.9,lean,0.25,4.4,56,6.3,50,111,OVER,draftkings -109,2026-12-02T12:37:31,1.0,loss,0.65,3.5,-109.0,draftkings,1.0,5.0,8.4
+2026,12,Week 12 Friday,Germie Bernard,rec yds,22.5,37.4,lean,0.23,5.4,55,5.8,50,24,OVER,draftkings -108,2026-12-02T12:37:31,58.0,win,0.84,22.5,-108.0,draftkings,0.0,5.0,27.9
+2026,12,Week 12 Friday,Jaylen Warren,rec yds,19.0,20.8,lean,-0.24,-5.4,56,5.8,50,-28,UNDER,draftkings -110,2026-12-02T12:37:31,0.0,win,0.93,19.5,-113.0,fanduel,1.0,5.0,13.6
+2026,12,Week 12 Friday,Roman Wilson,rec yds,12.0,22.4,lean,0.23,4.7,55,5.1,50,39,OVER,fanduel -113,2026-12-02T12:37:31,37.0,win,0.74,11.5,-115.0,draftkings,1.0,5.0,16.7
+2026,12,Week 12 Friday,Adam Trautman,rec yds,4.5,11.3,lean,0.16,2.9,54,4.1,50,64,OVER,draftkings -110,2026-12-02T12:37:31,17.0,win,0.73,4.5,-110.0,draftkings,0.0,5.0,7.4
+2026,12,Week 12 Friday,Roman Wilson,receptions,1.5,1.5,lean,-0.15,-0.2,54,0.6,53,-16,UNDER,draftkings -122,2026-12-02T12:37:31,1.0,win,0.74,1.5,-122.0,draftkings,0.0,5.0,1.3
+2026,12,Week 12 Friday,Troy Franklin,receptions,0.5,1.0,lean,0.25,0.3,56,-1.3,57,67,OVER,draftkings -147,2026-12-02T12:37:31,1.0,win,0.65,0.5,-147.0,draftkings,0.0,5.0,0.8
+2026,12,Week 12 Friday,Darnell Washington,receptions,1.5,2.1,lean,0.18,0.3,54,-1.5,56,19,OVER,draftkings -145,2026-12-02T12:37:31,0.0,loss,0.75,1.5,-145.0,draftkings,0.0,5.0,1.8
+2026,12,Week 12 Friday,Pat Freiermuth,receptions,2.5,2.9,—,0.01,0.0,50,5.5,45,0,OVER,fanduel +112,2026-12-02T12:37:31,1.0,loss,0.82,2.5,112.0,fanduel,0.0,5.0,2.5
+2026,12,Week 12 Friday,Rico Dowdle,rec yds,8.5,16.5,—,0.12,2.3,53,3.1,50,27,OVER,draftkings -110,2026-12-02T12:37:31,3.0,loss,0.96,8.5,-110.0,draftkings,0.0,5.0,10.8
+2026,12,Week 12 Friday,DK Metcalf,receptions,2.5,2.9,—,-0.01,-0.0,50,3.1,47,-1,UNDER,draftkings +100,2026-12-02T12:37:31,3.0,loss,0.98,2.5,100.0,draftkings,0.0,5.0,2.5
+2026,12,Week 12 Friday,Rico Dowdle,rush yds,32.0,32.0,—,-0.4,-10.6,53,2.7,50,-33,UNDER,fanduel -113,2026-12-02T12:37:31,71.0,loss,0.96,32.5,-113.0,fanduel,1.0,5.0,21.4
+2026,12,Week 12 Friday,DK Metcalf,rec yds,27.5,40.1,—,0.09,2.4,52,2.3,50,9,OVER,draftkings -111,2026-12-02T12:37:31,36.0,win,0.98,27.5,-111.0,draftkings,0.0,5.0,29.9
+2026,12,Week 12 Friday,Pat Freiermuth,rec yds,21.5,31.3,—,0.08,1.8,52,2.2,50,8,OVER,draftkings -108,2026-12-02T12:37:31,1.0,loss,0.82,20.5,-113.0,fanduel,2.0,5.0,23.3
+2026,12,Week 12 Friday,Courtland Sutton,rec yds,26.5,32.7,—,-0.09,-2.1,52,1.9,50,-8,UNDER,draftkings -113,2026-12-02T12:37:31,4.0,win,1.07,26.5,-113.0,draftkings,0.0,5.0,24.4
+2026,12,Week 12 Friday,Pat Bryant,rec yds,24.0,33.9,—,0.05,1.2,51,1.7,50,5,OVER,draftkings -108,2026-12-02T12:37:31,42.0,win,0.88,23.5,-113.0,fanduel,1.0,5.0,25.2
+2026,12,Week 12 Friday,Jaylen Waddle,rec yds,43.0,48.2,—,-0.06,-1.8,51,1.2,50,-4,UNDER,fanduel -113,2026-12-02T12:37:31,53.0,loss,1.13,43.5,-113.0,fanduel,1.0,5.0,41.2
+2026,12,Week 12 Friday,Tyler Badie,rush yds,5.5,7.0,—,-0.0,-0.0,50,1.2,49,0,UNDER,draftkings -103,2026-12-02T12:37:31,11.0,loss,0.86,5.5,-103.0,draftkings,0.0,5.0,5.5
+2026,12,Week 12 Friday,Bo Nix,rush yds,10.5,12.7,—,-0.02,-0.5,50,0.7,49,-5,UNDER,draftkings -105,2026-12-02T12:37:31,7.0,win,1.04,10.5,-105.0,draftkings,0.0,5.0,10.0
+2026,12,Week 12 Friday,Evan Engram,rec yds,21.5,30.1,—,0.04,0.9,51,0.5,50,4,OVER,fanduel -113,2026-12-02T12:37:31,0.0,loss,1.0,20.5,-116.0,draftkings,2.0,5.0,22.4
+2026,12,Week 12 Friday,Jaylen Warren,rush yds,63.5,60.4,—,-0.25,-8.7,50,0.2,50,-14,UNDER,draftkings -110,2026-12-02T12:37:31,46.0,win,0.93,64.5,-110.0,draftkings,2.0,5.0,54.8
+2026,12,Week 12 Friday,Darnell Washington,rec yds,17.0,22.3,—,-0.02,-0.4,50,-0.0,50,-2,UNDER,fanduel -113,2026-12-02T12:37:31,0.0,win,0.75,17.5,-113.0,fanduel,1.0,5.0,16.6
+2026,12,Week 12 Friday,Jaylen Warren,receptions,2.5,3.0,—,0.03,0.0,51,-1.3,52,2,OVER,draftkings -122,2026-12-02T12:37:31,1.0,loss,0.93,2.5,-122.0,draftkings,0.0,5.0,2.5
+2026,12,Week 12 Friday,Evan Engram,receptions,2.5,2.8,—,-0.06,-0.1,51,-1.3,53,-4,UNDER,draftkings -126,2026-12-02T12:37:31,0.0,win,1.0,2.5,-126.0,draftkings,0.0,5.0,2.4
+2026,12,Week 12 Friday,Pat Bryant,receptions,2.5,2.7,—,-0.12,-0.2,53,-3.1,56,-9,UNDER,draftkings -147,2026-12-02T12:37:31,4.0,loss,0.88,2.5,-147.0,draftkings,0.0,5.0,2.3
+2026,12,Week 12 Friday,Marvin Mims Jr.,receptions,1.5,1.7,—,-0.04,-0.1,51,-12.1,63,-4,UNDER,draftkings -201,2026-12-02T12:37:31,0.0,win,0.87,1.5,-201.0,draftkings,0.0,5.0,1.4
+2026,12,Week 12 Sunday,Michael Penix Jr.,pass yds,187.5,216.1,strong,0.57,45.1,63,13.1,50,24,OVER,draftkings -111,2026-12-02T12:37:31,175.0,loss,1.0,187.5,-111.0,draftkings,0.0,5.0,232.6
+2026,12,Week 12 Sunday,Justin Jefferson,rec yds,87.5,79.8,solid,-0.43,-19.3,60,9.8,50,-22,UNDER,draftkings -113,2026-12-02T12:37:31,74.0,win,1.15,88.5,-113.0,draftkings,2.0,5.0,68.2
+2026,12,Week 12 Sunday,Justin Jefferson,receptions,7.0,6.5,solid,-0.48,-1.4,61,9.6,52,-19,UNDER,fanduel +100,2026-12-02T12:37:31,8.0,loss,1.15,7.5,-148.0,draftkings,1.0,5.0,5.6
+2026,12,Week 12 Sunday,Bijan Robinson,rec yds,21.0,18.8,solid,-0.37,-8.7,59,8.9,50,-41,UNDER,draftkings -110,2026-12-02T12:37:31,32.0,loss,1.04,21.5,-110.0,draftkings,1.0,5.0,12.3
+2026,12,Week 12 Sunday,Drake London,receptions,5.5,4.9,solid,-0.5,-1.2,61,6.5,55,-22,UNDER,draftkings -129,2026-12-02T12:37:31,6.0,loss,1.15,5.5,-129.0,draftkings,0.0,5.0,4.3
+2026,12,Week 12 Sunday,Michael Penix Jr.,pass TD,0.5,1.0,solid,0.45,0.5,60,-5.0,65,94,OVER,draftkings -219,2026-12-02T12:37:31,0.0,loss,1.0,0.5,-219.0,draftkings,0.0,5.0,1.0
+2026,12,Week 12 Sunday,Kirk Cousins,pass TD,1.5,1.6,lean,-0.2,-0.2,55,9.4,45,-15,UNDER,draftkings +109,2026-12-02T12:37:31,1.0,win,0.99,1.5,109.0,draftkings,0.0,5.0,1.3
+2026,12,Week 12 Sunday,T.J. Hockenson,receptions,4.5,4.6,lean,-0.23,-0.5,55,7.4,48,-11,UNDER,draftkings -103,2026-12-02T12:37:31,5.0,loss,1.14,4.5,-103.0,draftkings,0.0,5.0,4.0
+2026,12,Week 12 Sunday,T.J. Hockenson,rec yds,44.5,43.9,lean,-0.23,-7.0,55,5.7,50,-16,UNDER,draftkings -109,2026-12-02T12:37:31,73.0,loss,1.14,44.5,-109.0,draftkings,0.0,5.0,37.5
+2026,12,Week 12 Sunday,Drake London,rec yds,68.5,69.7,lean,-0.23,-9.0,55,5.6,50,-13,UNDER,draftkings -111,2026-12-02T12:37:31,108.0,loss,1.15,70.5,-111.0,draftkings,4.0,5.0,59.5
+2026,12,Week 12 Sunday,Jauan Jennings,receptions,2.5,2.5,lean,-0.2,-0.3,55,-0.4,55,-14,UNDER,draftkings -135,2026-12-02T12:37:31,1.0,win,1.22,2.5,-135.0,draftkings,0.0,5.0,2.2
+2026,12,Week 12 Sunday,Tai Felton,receptions,2.5,2.5,lean,-0.21,-0.4,55,-0.8,56,-15,UNDER,draftkings -141,2026-12-02T12:37:31,0.0,win,1.14,2.5,-141.0,draftkings,0.0,5.0,2.1
+2026,12,Week 12 Sunday,Jauan Jennings,rec yds,25.0,29.3,—,-0.13,-3.2,53,3.2,50,-13,UNDER,draftkings -111,2026-12-02T12:37:31,10.0,win,1.22,25.5,-111.0,draftkings,1.0,5.0,21.8
+2026,12,Week 12 Sunday,Kyle Pitts,receptions,3.0,3.3,—,-0.09,-0.2,52,3.2,49,-5,UNDER,fanduel +140,2026-12-02T12:37:31,3.0,push,1.05,3.5,-165.0,draftkings,1.0,5.0,2.8
+2026,12,Week 12 Sunday,Bijan Robinson,receptions,3.0,3.3,—,-0.11,-0.2,53,2.7,50,-7,UNDER,draftkings +134,2026-12-02T12:37:31,2.0,win,1.04,3.5,-174.0,fanduel,1.0,5.0,2.8
+2026,12,Week 12 Sunday,Beaux Collins,rec yds,9.0,10.9,—,-0.1,-1.8,52,2.5,50,-21,UNDER,draftkings -110,2026-12-02T12:37:31,6.0,win,0.62,9.5,-113.0,fanduel,1.0,5.0,7.2
+2026,12,Week 12 Sunday,Kirk Cousins,pass yds,249.0,243.8,—,-0.1,-8.0,53,2.4,50,-3,UNDER,draftkings -113,2026-12-02T12:37:31,186.0,win,0.99,251.5,-113.0,draftkings,5.0,5.0,241.0
+2026,12,Week 12 Sunday,Michael Penix Jr.,rush yds,6.5,16.0,—,0.32,6.1,51,2.4,48,94,OVER,fanduel -102,2026-12-02T12:37:31,17.0,win,1.0,6.5,-102.0,fanduel,0.0,5.0,12.6
+2026,12,Week 12 Sunday,Aaron Jones,rec yds,6.5,13.4,—,0.12,2.3,53,2.3,51,35,OVER,fanduel -113,2026-12-02T12:37:31,10.0,win,0.85,6.5,-113.0,fanduel,0.0,5.0,8.8
+2026,12,Week 12 Sunday,Olamide Zaccheaus,receptions,1.5,1.6,—,-0.09,-0.1,52,2.2,50,-9,UNDER,draftkings -113,2026-12-02T12:37:31,0.0,win,1.15,1.5,-113.0,draftkings,0.0,5.0,1.4
+2026,12,Week 12 Sunday,Khalil Herbert,rush yds,7.0,15.7,—,0.28,5.4,50,1.6,48,77,OVER,draftkings -104,2026-12-02T12:37:31,0.0,loss,0.86,6.5,-106.0,fanduel,1.0,5.0,12.4
+2026,12,Week 12 Sunday,Kyle Pitts,rec yds,27.0,33.5,—,-0.08,-2.0,52,1.5,50,-8,UNDER,fanduel -113,2026-12-02T12:37:31,19.0,win,1.05,28.5,-116.0,draftkings,3.0,5.0,25.0
+2026,12,Week 12 Sunday,Tai Felton,rec yds,22.5,31.0,—,0.02,0.5,51,0.8,50,2,OVER,draftkings -110,2026-12-02T12:37:31,0.0,loss,1.14,22.5,-110.0,draftkings,0.0,5.0,23.0
+2026,12,Week 12 Sunday,Olamide Zaccheaus,rec yds,14.0,19.8,—,-0.05,-1.0,51,0.8,50,-7,UNDER,fanduel -113,2026-12-02T12:37:31,0.0,win,1.15,14.5,-116.0,draftkings,1.0,5.0,13.0
+2026,12,Week 12 Sunday,Aaron Jones,rush yds,36.5,46.6,—,0.21,5.7,50,0.3,50,16,OVER,draftkings -109,2026-12-02T12:37:31,40.0,win,0.85,36.5,-109.0,draftkings,0.0,5.0,42.2
+2026,12,Week 12 Sunday,Bijan Robinson,rush yds,78.0,85.1,—,-0.02,-0.8,50,0.1,50,-1,UNDER,draftkings -111,2026-12-02T12:37:31,151.0,loss,1.04,78.5,-111.0,draftkings,1.0,5.0,77.2
+2026,12,Week 12 Sunday,Kirk Cousins,rush yds,0.5,2.9,—,0.1,1.8,50,0.0,50,358,OVER,draftkings -112,2026-12-02T12:37:31,-2.0,loss,0.99,0.5,-112.0,draftkings,0.0,5.0,2.3
+2026,12,Week 12 Sunday,Jordan Mason,rush yds,55.0,55.2,—,-0.15,-4.9,50,-0.1,50,-9,UNDER,draftkings -113,2026-12-02T12:37:31,58.0,loss,1.16,55.5,-113.0,draftkings,1.0,5.0,50.1
+2026,12,Week 12 Sunday,Aaron Jones,receptions,1.5,1.7,—,-0.04,-0.1,51,-7.2,58,-4,UNDER,fanduel -160,2026-12-02T12:37:31,3.0,loss,0.85,1.5,-160.0,fanduel,0.0,5.0,1.4
+2026,12,Week 12 Sunday,Beaux Collins,receptions,0.5,0.8,—,0.11,0.2,53,-8.0,61,30,OVER,draftkings -174,2026-12-02T12:37:31,1.0,win,0.62,0.5,-174.0,draftkings,0.0,5.0,0.7
+2026,12,Week 12 Sunday,C.J. Stroud,pass TD,1.5,2.7,high,1.04,1.2,71,6.2,65,81,OVER,fanduel -215,2026-12-02T12:37:31,2.0,win,0.86,1.5,-215.0,fanduel,0.0,5.0,2.7
+2026,12,Week 12 Sunday,Zay Flowers,receptions,6.5,5.6,strong,-0.61,-1.7,64,13.6,50,-25,UNDER,fanduel -114,2026-12-02T12:37:31,5.0,win,1.16,6.5,-114.0,fanduel,0.0,5.0,4.8
+2026,12,Week 12 Sunday,Woody Marks,rush yds,28.0,54.3,strong,0.84,21.2,63,12.6,50,76,OVER,fanduel -113,2026-12-02T12:37:31,13.0,loss,0.9,27.5,-113.0,fanduel,1.0,5.0,49.2
+2026,12,Week 12 Sunday,Marvin Harrison Jr.,receptions,2.5,1.7,strong,-0.61,-1.1,64,4.3,59,-43,UNDER,draftkings -164,2026-12-02T12:37:31,4.0,loss,1.08,2.5,-164.0,draftkings,0.0,5.0,1.4
+2026,12,Week 12 Sunday,Derrick Henry,receptions,2.5,1.9,strong,-0.51,-0.9,62,1.8,60,-37,UNDER,draftkings -171,2026-12-02T12:37:31,1.0,win,0.93,2.5,-171.0,draftkings,0.0,5.0,1.6
+2026,12,Week 12 Sunday,Jacoby Brissett,pass TD,1.5,0.9,strong,-0.54,-0.6,62,-1.1,63,-42,UNDER,draftkings -198,2026-12-02T12:37:31,1.0,win,1.12,1.5,-198.0,draftkings,0.0,5.0,0.9
+2026,12,Week 12 Sunday,Zay Flowers,rec yds,76.0,70.2,solid,-0.39,-16.0,59,8.9,50,-21,UNDER,draftkings -113,2026-12-02T12:37:31,110.0,loss,1.16,77.5,-113.0,draftkings,3.0,5.0,60.0
+2026,12,Week 12 Sunday,Marvin Harrison Jr.,rec yds,25.5,23.0,solid,-0.34,-8.4,58,7.9,50,-33,UNDER,draftkings -113,2026-12-02T12:37:31,63.0,loss,1.08,26.5,-113.0,draftkings,2.0,5.0,17.1
+2026,12,Week 12 Sunday,Justice Hill,receptions,3.5,3.2,solid,-0.37,-0.7,59,4.2,54,-21,UNDER,draftkings -128,2026-12-02T12:37:31,2.0,win,0.86,3.5,-128.0,draftkings,0.0,5.0,2.8
+2026,12,Week 12 Sunday,Nico Collins,receptions,4.5,4.4,lean,-0.28,-0.6,57,8.5,48,-14,UNDER,fanduel -102,2026-12-02T12:37:31,6.0,loss,1.09,4.5,-102.0,fanduel,0.0,5.0,3.9
+2026,12,Week 12 Sunday,Nico Collins,rec yds,62.5,61.1,lean,-0.28,-10.3,57,6.3,50,-16,UNDER,fanduel -113,2026-12-02T12:37:31,102.0,loss,1.09,63.5,-114.0,draftkings,2.0,5.0,52.2
+2026,12,Week 12 Sunday,Justice Hill,rec yds,18.5,20.1,lean,-0.24,-5.3,56,6.0,50,-29,UNDER,draftkings -109,2026-12-02T12:37:31,24.0,loss,0.86,19.5,-109.0,draftkings,2.0,5.0,13.2
+2026,12,Week 12 Sunday,C.J. Stroud,pass yds,261.0,249.2,lean,-0.25,-18.7,56,5.9,50,-7,UNDER,draftkings -111,2026-12-02T12:37:31,346.0,loss,0.86,261.5,-111.0,draftkings,1.0,5.0,242.3
+2026,12,Week 12 Sunday,Rashod Bateman,rec yds,32.0,34.8,lean,-0.23,-6.1,55,5.7,50,-19,UNDER,draftkings -109,2026-12-02T12:37:31,0.0,win,1.14,32.5,-113.0,fanduel,1.0,5.0,25.9
+2026,12,Week 12 Sunday,Tank Dell,rec yds,35.0,47.2,lean,0.19,5.3,55,4.2,50,15,OVER,fanduel -113,2026-12-02T12:37:31,64.0,win,1.0,34.5,-115.0,draftkings,1.0,5.0,40.3
+2026,12,Week 12 Sunday,Xavier Hutchinson,rec yds,32.0,36.4,lean,-0.18,-4.9,54,4.1,50,-15,UNDER,fanduel -113,2026-12-02T12:37:31,11.0,win,1.14,32.5,-114.0,draftkings,1.0,5.0,27.1
+2026,12,Week 12 Sunday,Rashod Bateman,receptions,2.5,2.3,lean,-0.3,-0.5,57,2.7,54,-21,UNDER,draftkings -134,2026-12-02T12:37:31,0.0,win,1.14,2.5,-134.0,draftkings,0.0,5.0,2.0
+2026,12,Week 12 Sunday,Ja'Kobi Lane,receptions,2.5,2.4,lean,-0.27,-0.5,56,-5.4,62,-19,UNDER,draftkings -188,2026-12-02T12:37:31,0.0,win,0.87,2.5,-188.0,draftkings,0.0,5.0,2.0
+2026,12,Week 12 Sunday,Josh Cuevas,receptions,1.5,1.4,lean,-0.2,-0.3,55,-6.5,61,-21,UNDER,draftkings -180,2026-12-02T12:37:31,0.0,win,0.81,1.5,-180.0,draftkings,0.0,5.0,1.2
+2026,12,Week 12 Sunday,Dalton Schultz,receptions,2.5,2.8,—,-0.04,-0.1,51,7.9,43,-3,UNDER,draftkings +120,2026-12-02T12:37:31,3.0,loss,1.11,2.5,120.0,draftkings,0.0,5.0,2.4
+2026,12,Week 12 Sunday,Mark Andrews,receptions,3.0,3.4,—,-0.04,-0.1,51,4.0,47,-3,UNDER,fanduel +164,2026-12-02T12:37:31,2.0,win,1.05,3.5,-164.0,draftkings,1.0,5.0,2.9
+2026,12,Week 12 Sunday,Derrick Henry,rec yds,9.5,11.2,—,-0.11,-2.1,53,2.8,50,-22,UNDER,draftkings -110,2026-12-02T12:37:31,3.0,win,0.93,9.5,-110.0,draftkings,0.0,5.0,7.4
+2026,12,Week 12 Sunday,Jacoby Brissett,pass yds,237.0,231.2,—,-0.11,-8.5,53,2.6,50,-4,UNDER,draftkings -112,2026-12-02T12:37:31,251.0,loss,1.12,238.5,-112.0,draftkings,3.0,5.0,228.5
+2026,12,Week 12 Sunday,Woody Marks,rec yds,7.5,14.7,—,0.11,2.1,53,2.3,50,29,OVER,fanduel -113,2026-12-02T12:37:31,35.0,win,0.9,7.5,-113.0,fanduel,0.0,5.0,9.6
+2026,12,Week 12 Sunday,Dalton Schultz,rec yds,24.5,29.7,—,-0.1,-2.4,52,2.2,50,-10,UNDER,draftkings -113,2026-12-02T12:37:31,26.0,loss,1.11,24.5,-113.0,draftkings,0.0,5.0,22.1
+2026,12,Week 12 Sunday,Mark Andrews,rec yds,25.0,31.1,—,-0.07,-1.8,52,2.0,50,-7,UNDER,draftkings -110,2026-12-02T12:37:31,20.0,win,1.05,25.5,-110.0,draftkings,1.0,5.0,23.2
+2026,12,Week 12 Sunday,David Montgomery,rec yds,7.5,13.5,—,0.07,1.4,52,1.5,50,18,OVER,fanduel -113,2026-12-02T12:37:31,14.0,win,1.14,7.5,-113.0,fanduel,0.0,5.0,8.9
+2026,12,Week 12 Sunday,Josh Cuevas,rec yds,10.0,15.9,—,0.02,0.4,51,0.8,50,4,OVER,draftkings -110,2026-12-02T12:37:31,0.0,loss,0.81,9.5,-110.0,draftkings,1.0,5.0,10.4
+2026,12,Week 12 Sunday,Justice Hill,rush yds,13.0,25.2,—,0.18,3.9,50,0.5,49,30,OVER,draftkings -107,2026-12-02T12:37:31,41.0,win,0.86,12.5,-113.0,fanduel,1.0,5.0,16.9
+2026,12,Week 12 Sunday,David Montgomery,rush yds,44.5,46.3,—,-0.09,-2.5,50,0.3,50,-6,UNDER,draftkings -109,2026-12-02T12:37:31,35.0,win,1.14,45.5,-109.0,draftkings,2.0,5.0,42.0
+2026,12,Week 12 Sunday,Ja'Kobi Lane,rec yds,22.0,30.2,—,0.02,0.4,50,0.0,50,2,OVER,fanduel -113,2026-12-02T12:37:31,0.0,loss,0.87,21.5,-116.0,draftkings,1.0,5.0,22.4
+2026,12,Week 12 Sunday,Derrick Henry,rush yds,53.5,58.2,—,-0.02,-0.8,50,-0.1,50,-1,UNDER,draftkings -113,2026-12-02T12:37:31,83.0,loss,0.93,53.5,-113.0,draftkings,0.0,5.0,52.7
+2026,12,Week 12 Sunday,C.J. Stroud,rush yds,11.5,15.8,—,0.05,1.0,50,-0.1,50,9,OVER,draftkings -113,2026-12-02T12:37:31,27.0,win,0.86,11.5,-113.0,draftkings,0.0,5.0,12.5
+2026,12,Week 12 Sunday,David Montgomery,receptions,1.5,1.8,—,-0.03,-0.0,51,-2.6,53,-3,UNDER,fanduel -125,2026-12-02T12:37:31,2.0,loss,1.14,1.5,-125.0,fanduel,0.0,5.0,1.5
+2026,12,Week 12 Sunday,Jacoby Brissett,rush yds,3.5,8.6,—,0.18,3.3,50,-2.7,53,94,OVER,draftkings -117,2026-12-02T12:37:31,4.0,win,1.12,3.5,-117.0,draftkings,0.0,5.0,6.8
+2026,12,Week 12 Sunday,Woody Marks,receptions,1.5,1.8,—,-0.01,-0.0,50,-3.4,54,-1,UNDER,fanduel -125,2026-12-02T12:37:31,4.0,loss,0.9,1.5,-125.0,fanduel,0.0,5.0,1.5
+2026,12,Week 12 Sunday,Tank Dell,receptions,2.5,3.1,—,0.1,0.2,52,-3.6,56,7,OVER,draftkings -138,2026-12-02T12:37:31,4.0,win,1.0,2.5,-138.0,draftkings,0.0,5.0,2.7
+2026,12,Week 12 Sunday,Xavier Hutchinson,receptions,2.5,3.1,—,0.08,0.1,52,-8.5,60,6,OVER,draftkings -172,2026-12-02T12:37:31,1.0,loss,1.14,2.5,-172.0,draftkings,0.0,5.0,2.6
+2026,12,Week 12 Sunday,Mike Gesicki,rec yds,37.5,31.0,strong,-0.5,-14.4,62,11.2,50,-38,UNDER,fanduel -113,2026-12-02T12:37:31,11.0,win,1.15,38.5,-115.0,draftkings,2.0,5.0,23.1
+2026,12,Week 12 Sunday,Noah Fant,receptions,2.5,1.8,strong,-0.55,-1.0,63,4.4,58,-39,UNDER,draftkings -159,2026-12-02T12:37:31,1.0,win,1.4,2.5,-159.0,draftkings,0.0,5.0,1.5
+2026,12,Week 12 Sunday,Joe Burrow,pass TD,2.5,3.0,solid,0.35,0.5,58,15.6,43,18,OVER,draftkings +122,2026-12-02T12:37:31,1.0,loss,0.81,2.5,122.0,draftkings,0.0,5.0,3.0
+2026,12,Week 12 Sunday,Ja'Marr Chase,receptions,7.5,7.2,solid,-0.42,-1.2,60,12.9,47,-16,UNDER,draftkings +102,2026-12-02T12:37:31,1.0,win,1.15,7.5,102.0,draftkings,0.0,5.0,6.3
+2026,12,Week 12 Sunday,Ja'Marr Chase,rec yds,98.0,91.2,solid,-0.41,-20.0,60,9.8,50,-20,UNDER,draftkings -110,2026-12-02T12:37:31,15.0,win,1.15,98.5,-110.0,draftkings,1.0,5.0,78.0
+2026,12,Week 12 Sunday,Mike Gesicki,receptions,3.5,3.0,solid,-0.47,-1.0,61,5.7,55,-27,UNDER,fanduel -140,2026-12-02T12:37:31,1.0,win,1.15,3.5,-140.0,fanduel,0.0,5.0,2.5
+2026,12,Week 12 Sunday,Dohnte Meyers,receptions,2.5,2.1,solid,-0.42,-0.7,60,5.1,55,-30,UNDER,fanduel -130,2026-12-02T12:37:31,1.0,win,1.14,2.5,-130.0,fanduel,0.0,5.0,1.8
+2026,12,Week 12 Sunday,Devaughn Vele,receptions,2.5,3.8,solid,0.46,0.8,61,4.9,56,33,OVER,draftkings -139,2026-12-02T12:37:31,3.0,win,0.9,2.5,-139.0,draftkings,0.0,5.0,3.3
+2026,12,Week 12 Sunday,Jordyn Tyson,receptions,4.5,4.2,solid,-0.39,-0.9,59,4.4,55,-20,UNDER,draftkings -139,2026-12-02T12:37:31,3.0,win,1.12,4.5,-139.0,draftkings,0.0,5.0,3.6
+2026,12,Week 12 Sunday,Chase Brown,receptions,4.5,4.1,solid,-0.42,-0.9,60,3.3,57,-21,UNDER,draftkings -148,2026-12-02T12:37:31,1.0,win,1.1,4.5,-148.0,draftkings,0.0,5.0,3.6
+2026,12,Week 12 Sunday,Noah Fant,rec yds,18.5,19.1,lean,-0.27,-6.0,56,6.7,50,-32,UNDER,draftkings -108,2026-12-02T12:37:31,9.0,win,1.4,19.5,-113.0,fanduel,2.0,5.0,12.5
+2026,12,Week 12 Sunday,Chase Brown,rec yds,25.0,25.4,lean,-0.25,-6.1,56,6.3,50,-24,UNDER,draftkings -108,2026-12-02T12:37:31,3.0,win,1.1,25.5,-108.0,draftkings,1.0,5.0,18.9
+2026,12,Week 12 Sunday,Dohnte Meyers,rec yds,25.5,25.4,lean,-0.27,-6.6,56,6.2,50,-26,UNDER,draftkings -113,2026-12-02T12:37:31,13.0,win,1.14,26.5,-113.0,fanduel,2.0,5.0,18.9
+2026,12,Week 12 Sunday,Devaughn Vele,rec yds,24.5,40.6,lean,0.23,5.7,56,5.1,50,23,OVER,fanduel -113,2026-12-02T12:37:31,27.0,win,0.9,24.5,-113.0,fanduel,0.0,5.0,30.2
+2026,12,Week 12 Sunday,Travis Etienne Jr.,rush yds,42.0,42.2,lean,-0.48,-13.7,55,4.4,50,-33,UNDER,fanduel -113,2026-12-02T12:37:31,47.0,loss,1.16,42.5,-113.0,fanduel,1.0,5.0,28.3
+2026,12,Week 12 Sunday,Chris Olave,receptions,5.5,5.7,lean,-0.22,-0.5,55,2.5,53,-10,UNDER,draftkings -125,2026-12-02T12:37:31,7.0,loss,1.07,5.5,-125.0,draftkings,0.0,5.0,5.0
+2026,12,Week 12 Sunday,Alvin Kamara,receptions,1.5,2.2,lean,0.25,0.4,56,0.8,55,26,OVER,draftkings -137,2026-12-02T12:37:31,1.0,loss,0.74,1.5,-137.0,draftkings,0.0,5.0,1.9
+2026,12,Week 12 Sunday,Tyler Shough,pass TD,1.5,1.2,lean,-0.27,-0.3,56,-8.5,65,-21,UNDER,fanduel -210,2026-12-02T12:37:31,1.0,win,0.98,1.5,-210.0,fanduel,0.0,5.0,1.2
+2026,12,Week 12 Sunday,Jordyn Tyson,rec yds,43.0,45.6,—,-0.13,-4.0,53,2.9,50,-9,UNDER,fanduel -113,2026-12-02T12:37:31,38.0,win,1.12,43.5,-114.0,draftkings,1.0,5.0,39.0
+2026,12,Week 12 Sunday,Joe Burrow,pass yds,275.5,275.6,—,-0.1,-7.5,52,2.3,50,-3,UNDER,draftkings -113,2026-12-02T12:37:31,141.0,win,0.81,277.5,-113.0,fanduel,4.0,5.0,268.0
+2026,12,Week 12 Sunday,Samaje Perine,rush yds,28.5,29.8,—,-0.34,-8.6,51,1.5,50,-30,UNDER,draftkings -111,2026-12-02T12:37:31,64.0,loss,0.92,28.5,-111.0,draftkings,0.0,5.0,19.9
+2026,12,Week 12 Sunday,Tyler Shough,rush yds,25.5,25.4,—,-0.35,-8.5,52,1.5,50,-34,UNDER,draftkings -113,2026-12-02T12:37:31,17.0,win,0.98,26.5,-113.0,fanduel,2.0,5.0,17.0
+2026,12,Week 12 Sunday,Alvin Kamara,rec yds,9.5,12.4,—,-0.07,-1.4,52,1.4,50,-15,UNDER,fanduel -113,2026-12-02T12:37:31,13.0,loss,0.74,9.5,-113.0,fanduel,0.0,5.0,8.1
+2026,12,Week 12 Sunday,Chris Olave,rec yds,61.0,69.0,—,-0.06,-2.0,51,1.2,50,-3,UNDER,draftkings -113,2026-12-02T12:37:31,129.0,loss,1.07,61.5,-113.0,fanduel,1.0,5.0,59.0
+2026,12,Week 12 Sunday,Travis Etienne Jr.,rec yds,11.0,15.5,—,-0.04,-0.9,51,1.1,50,-8,UNDER,draftkings -111,2026-12-02T12:37:31,22.0,loss,1.16,11.5,-111.0,draftkings,1.0,5.0,10.1
+2026,12,Week 12 Sunday,Tyler Shough,pass yds,220.5,225.9,—,0.04,2.8,51,1.0,50,1,OVER,draftkings -111,2026-12-02T12:37:31,238.0,win,0.98,219.5,-111.0,draftkings,2.0,5.0,223.3
+2026,12,Week 12 Sunday,Andrei Iosivas,rec yds,16.5,22.6,—,0.02,0.4,50,0.5,50,2,OVER,draftkings -111,2026-12-02T12:37:31,51.0,win,1.12,16.5,-111.0,draftkings,0.0,5.0,16.9
+2026,12,Week 12 Sunday,Samaje Perine,rec yds,9.5,15.0,—,0.02,0.3,50,0.3,50,3,OVER,draftkings -113,2026-12-02T12:37:31,0.0,loss,0.92,9.5,-113.0,draftkings,0.0,5.0,9.8
+2026,12,Week 12 Sunday,Jack Endries,rec yds,10.5,16.9,—,0.03,0.6,51,0.2,51,5,OVER,fanduel -113,2026-12-02T12:37:31,45.0,win,0.76,10.5,-113.0,fanduel,0.0,5.0,11.1
+2026,12,Week 12 Sunday,Joe Burrow,rush yds,6.5,6.4,—,-0.08,-1.5,50,0.1,50,-23,UNDER,draftkings -111,2026-12-02T12:37:31,35.0,loss,0.81,6.5,-111.0,draftkings,0.0,5.0,5.0
+2026,12,Week 12 Sunday,Travis Etienne Jr.,receptions,2.0,2.4,—,0.03,0.1,51,-0.2,51,3,OVER,draftkings +142,2026-12-02T12:37:31,5.0,win,1.16,1.5,-205.0,fanduel,1.0,5.0,2.1
+2026,12,Week 12 Sunday,Chase Brown,rush yds,43.0,48.5,—,0.03,1.0,50,-0.3,50,2,OVER,fanduel -113,2026-12-02T12:37:31,27.0,loss,1.1,41.5,-113.0,fanduel,3.0,5.0,44.0
+2026,12,Week 12 Sunday,Andrei Iosivas,receptions,1.5,1.9,—,0.08,0.1,52,-0.9,53,8,OVER,draftkings -127,2026-12-02T12:37:31,2.0,win,1.12,1.5,-127.0,draftkings,0.0,5.0,1.6
+2026,12,Week 12 Sunday,Jack Endries,receptions,1.5,1.8,—,-0.01,-0.0,50,-2.6,53,-1,UNDER,draftkings -127,2026-12-02T12:37:31,3.0,loss,0.76,1.5,-127.0,draftkings,0.0,5.0,1.5
+2026,12,Week 12 Sunday,Samaje Perine,receptions,1.5,1.7,—,-0.07,-0.1,52,-3.0,55,-7,UNDER,draftkings -138,2026-12-02T12:37:31,0.0,win,0.92,1.5,-138.0,draftkings,0.0,5.0,1.4
+2026,12,Week 12 Sunday,Isaiah Likely,receptions,4.5,4.2,solid,-0.4,-0.9,59,13.8,45,-20,UNDER,fanduel +108,2026-12-02T12:37:31,1.0,win,1.12,4.5,108.0,fanduel,0.0,5.0,3.6
+2026,12,Week 12 Sunday,Malik Nabers,receptions,5.5,5.2,solid,-0.38,-0.9,59,9.1,50,-17,UNDER,fanduel -112,2026-12-02T12:37:31,4.0,win,1.09,5.5,-112.0,fanduel,0.0,5.0,4.6
+2026,12,Week 12 Sunday,Malik Nabers,rec yds,65.5,60.2,solid,-0.37,-14.0,59,8.4,50,-21,UNDER,fanduel -113,2026-12-02T12:37:31,77.0,loss,1.09,65.5,-113.0,fanduel,0.0,5.0,51.5
+2026,12,Week 12 Sunday,J.J. McCarthy,pass TD,1.5,1.0,solid,-0.45,-0.5,61,-0.8,61,-35,UNDER,draftkings -178,2026-12-02T12:37:31,1.0,win,1.16,1.5,-178.0,draftkings,0.0,5.0,1.0
+2026,12,Week 12 Sunday,Jonathan Taylor,receptions,2.5,3.3,lean,0.2,0.4,55,9.2,46,14,OVER,fanduel +112,2026-12-02T12:37:31,3.0,win,1.11,2.5,112.0,fanduel,0.0,5.0,2.9
+2026,12,Week 12 Sunday,Deion Burks,rec yds,16.0,16.6,lean,-0.24,-5.2,56,5.4,50,-32,UNDER,fanduel -113,2026-12-02T12:37:31,17.0,loss,1.09,16.5,-115.0,draftkings,1.0,5.0,10.8
+2026,12,Week 12 Sunday,Cam Skattebo,rec yds,16.5,18.6,lean,-0.2,-4.3,55,4.7,50,-26,UNDER,draftkings -112,2026-12-02T12:37:31,10.0,win,1.14,16.5,-112.0,draftkings,0.0,5.0,12.2
+2026,12,Week 12 Sunday,Isaiah Likely,rec yds,50.5,51.6,lean,-0.19,-6.4,55,4.4,50,-13,UNDER,fanduel -113,2026-12-02T12:37:31,30.0,win,1.12,50.5,-113.0,fanduel,0.0,5.0,44.1
+2026,12,Week 12 Sunday,Anthony Richardson,pass yds,165.0,142.0,lean,-0.15,-12.2,54,3.8,50,-7,UNDER,draftkings -111,2026-12-02T12:37:31,198.0,loss,1.0,166.5,-111.0,draftkings,3.0,5.0,152.8
+2026,12,Week 12 Sunday,Deion Burks,receptions,1.5,1.4,lean,-0.24,-0.4,56,2.5,53,-25,UNDER,draftkings -126,2026-12-02T12:37:31,1.0,win,1.09,1.5,-126.0,draftkings,0.0,5.0,1.1
+2026,12,Week 12 Sunday,Ashton Dulin,receptions,1.5,1.4,lean,-0.19,-0.3,54,2.0,52,-19,UNDER,draftkings -124,2026-12-02T12:37:31,0.0,win,0.89,1.5,-124.0,draftkings,0.0,5.0,1.2
+2026,12,Week 12 Sunday,Malachi Fields,receptions,2.5,2.5,lean,-0.18,-0.3,54,-3.3,58,-13,UNDER,draftkings -154,2026-12-02T12:37:31,4.0,loss,1.06,2.5,-154.0,draftkings,0.0,5.0,2.2
+2026,12,Week 12 Sunday,Laquon Treadwell,receptions,1.5,1.7,—,-0.05,-0.1,51,6.7,45,-6,UNDER,draftkings +116,2026-12-02T12:37:31,1.0,win,0.94,1.5,116.0,draftkings,0.0,5.0,1.4
+2026,12,Week 12 Sunday,Laquon Treadwell,rec yds,20.0,22.3,—,-0.15,-3.4,54,3.2,50,-17,UNDER,fanduel -113,2026-12-02T12:37:31,12.0,win,0.94,21.5,-115.0,draftkings,3.0,5.0,16.6
+2026,12,Week 12 Sunday,Cam Skattebo,rush yds,77.0,67.7,—,-0.41,-15.6,53,3.0,50,-20,UNDER,draftkings -113,2026-12-02T12:37:31,53.0,win,1.14,78.5,-113.0,draftkings,3.0,5.0,61.4
+2026,12,Week 12 Sunday,Anthony Gould,rec yds,19.5,23.1,—,-0.1,-2.3,52,2.4,50,-12,UNDER,draftkings -112,2026-12-02T12:37:31,61.0,loss,1.21,19.5,-112.0,draftkings,0.0,5.0,17.2
+2026,12,Week 12 Sunday,Jonathan Taylor,rec yds,14.5,22.2,—,0.09,2.0,52,2.4,50,14,OVER,draftkings -111,2026-12-02T12:37:31,46.0,win,1.11,14.5,-111.0,draftkings,0.0,5.0,16.5
+2026,12,Week 12 Sunday,Malachi Fields,rec yds,29.0,35.8,—,-0.09,-2.3,52,2.0,50,-8,UNDER,fanduel -113,2026-12-02T12:37:31,140.0,loss,1.06,29.5,-113.0,fanduel,1.0,5.0,26.7
+2026,12,Week 12 Sunday,Darnell Mooney,receptions,1.5,1.7,—,-0.06,-0.1,52,1.7,50,-7,UNDER,draftkings -111,2026-12-02T12:37:31,1.0,win,1.15,1.5,-111.0,draftkings,0.0,5.0,1.4
+2026,12,Week 12 Sunday,J.J. McCarthy,pass yds,219.5,226.4,—,0.06,4.3,51,1.3,50,2,OVER,draftkings -112,2026-12-02T12:37:31,268.0,win,1.16,218.5,-112.0,draftkings,2.0,5.0,223.8
+2026,12,Week 12 Sunday,Tyler Warren,receptions,3.5,4.1,—,0.02,0.0,51,1.2,49,1,OVER,draftkings -110,2026-12-02T12:37:31,6.0,win,1.02,3.5,-110.0,draftkings,0.0,5.0,3.5
+2026,12,Week 12 Sunday,Ashton Dulin,rec yds,17.0,24.5,—,0.06,1.2,51,1.0,50,7,OVER,fanduel -113,2026-12-02T12:37:31,0.0,loss,0.89,16.5,-113.0,fanduel,1.0,5.0,18.2
+2026,12,Week 12 Sunday,Tyler Warren,rec yds,29.5,37.9,—,-0.05,-1.3,51,0.8,50,-4,UNDER,fanduel -113,2026-12-02T12:37:31,63.0,loss,1.02,29.5,-113.0,fanduel,0.0,5.0,28.2
+2026,12,Week 12 Sunday,Darnell Mooney,rec yds,17.0,23.9,—,0.04,0.8,51,0.7,50,5,OVER,fanduel -113,2026-12-02T12:37:31,-2.0,loss,1.15,16.5,-114.0,draftkings,1.0,5.0,17.8
+2026,12,Week 12 Sunday,Devin Singletary,rush yds,11.0,14.4,—,0.02,0.4,50,0.4,50,4,OVER,draftkings -108,2026-12-02T12:37:31,29.0,win,0.32,10.5,-108.0,draftkings,1.0,5.0,11.4
+2026,12,Week 12 Sunday,J.J. McCarthy,rush yds,16.5,21.7,—,-0.09,-2.0,50,0.0,50,-12,UNDER,draftkings -112,2026-12-02T12:37:31,-1.0,win,1.16,16.5,-112.0,draftkings,0.0,5.0,14.5
+2026,12,Week 12 Sunday,Jonathan Taylor,rush yds,71.0,69.9,—,-0.21,-7.6,50,-0.2,50,-11,UNDER,fanduel -113,2026-12-02T12:37:31,133.0,loss,1.11,72.5,-114.0,draftkings,3.0,5.0,63.4
+2026,12,Week 12 Sunday,Cam Skattebo,receptions,2.5,2.7,—,-0.11,-0.2,53,-0.3,53,-8,UNDER,draftkings -130,2026-12-02T12:37:31,1.0,win,1.14,2.5,-130.0,draftkings,0.0,5.0,2.3
+2026,12,Week 12 Sunday,Anthony Gould,receptions,1.5,1.8,—,0.01,0.0,50,-10.9,61,1,OVER,draftkings -184,2026-12-02T12:37:31,1.0,loss,1.21,1.5,-184.0,draftkings,0.0,5.0,1.5
+2026,12,Week 12 Sunday,Anthony Richardson,pass TD,0.5,0.6,—,0.08,0.1,52,-11.1,63,16,OVER,draftkings -193,2026-12-02T12:37:31,0.0,loss,1.0,0.5,-193.0,draftkings,0.0,5.0,0.6
+2026,12,Week 12 Sunday,Travis Hunter,rec yds,11.5,44.0,high,1.3,26.1,74,24.2,50,227,OVER,draftkings -112,2026-12-02T12:37:31,0.0,loss,0.48,11.5,-112.0,draftkings,0.0,5.0,37.6
+2026,12,Week 12 Sunday,Travis Hunter,receptions,1.5,3.5,high,0.96,1.5,70,23.7,46,100,OVER,draftkings +108,2026-12-02T12:37:31,0.0,loss,0.48,1.5,108.0,draftkings,0.0,5.0,3.0
+2026,12,Week 12 Sunday,Josh Cameron,receptions,3.5,2.7,strong,-0.58,-1.2,63,9.0,54,-34,UNDER,fanduel -130,2026-12-02T12:37:31,5.0,loss,1.14,3.5,-130.0,fanduel,0.0,5.0,2.3
+2026,12,Week 12 Sunday,Xavier Restrepo,receptions,0.5,1.4,strong,0.52,0.7,62,8.4,54,138,OVER,draftkings -132,2026-12-02T12:37:31,1.0,win,0.8,0.5,-132.0,draftkings,0.0,5.0,1.2
+2026,12,Week 12 Sunday,Cam Ward,pass TD,0.5,1.1,strong,0.59,0.6,63,-4.9,68,122,OVER,fanduel -255,2026-12-02T12:37:31,1.0,win,0.86,0.5,-255.0,fanduel,0.0,5.0,1.1
+2026,12,Week 12 Sunday,Tony Pollard,receptions,3.0,2.4,solid,-0.48,-0.9,61,12.7,48,-31,UNDER,fanduel +146,2026-12-02T12:37:31,5.0,loss,0.87,3.5,-167.0,draftkings,1.0,5.0,2.1
+2026,12,Week 12 Sunday,Xavier Restrepo,rec yds,2.5,16.5,solid,0.49,8.3,61,12.3,49,333,OVER,fanduel -102,2026-12-02T12:37:31,7.0,win,0.8,1.5,-113.0,draftkings,2.0,5.0,10.8
+2026,12,Week 12 Sunday,Josh Cameron,rec yds,41.0,36.1,solid,-0.47,-14.2,61,11.0,50,-35,UNDER,draftkings -111,2026-12-02T12:37:31,58.0,loss,1.14,41.5,-113.0,fanduel,1.0,5.0,26.8
+2026,12,Week 12 Sunday,Trevor Lawrence,pass yds,253.5,290.6,solid,0.38,29.0,59,8.9,50,11,OVER,draftkings -111,2026-12-02T12:37:31,258.0,win,0.99,253.5,-111.0,draftkings,0.0,5.0,282.5
+2026,12,Week 12 Sunday,Tony Pollard,rec yds,16.5,13.5,solid,-0.35,-7.7,58,8.1,50,-46,UNDER,draftkings -113,2026-12-02T12:37:31,17.0,loss,0.87,16.5,-113.0,draftkings,0.0,5.0,8.8
+2026,12,Week 12 Sunday,Nate Boerkircher,rec yds,10.0,21.6,solid,0.31,6.1,57,7.0,50,61,OVER,fanduel -113,2026-12-02T12:37:31,3.0,loss,0.77,8.5,-113.0,fanduel,3.0,5.0,16.1
+2026,12,Week 12 Sunday,Jakobi Meyers,receptions,4.5,4.7,lean,-0.2,-0.4,55,9.1,46,-10,UNDER,draftkings +115,2026-12-02T12:37:31,6.0,loss,1.14,4.5,115.0,draftkings,0.0,5.0,4.1
+2026,12,Week 12 Sunday,Carnell Tate,receptions,4.5,4.4,lean,-0.29,-0.6,57,9.1,48,-14,UNDER,draftkings -103,2026-12-02T12:37:31,8.0,loss,1.03,4.5,-103.0,draftkings,0.0,5.0,3.9
+2026,12,Week 12 Sunday,Jakobi Meyers,rec yds,69.0,67.3,lean,-0.29,-11.5,57,6.7,50,-17,UNDER,fanduel -113,2026-12-02T12:37:31,60.0,win,1.14,69.5,-114.0,draftkings,1.0,5.0,57.5
+2026,12,Week 12 Sunday,Calvin Ridley,rec yds,10.5,21.8,lean,0.29,5.7,57,6.3,51,55,OVER,fanduel -113,2026-12-02T12:37:31,9.0,loss,0.73,10.5,-113.0,fanduel,0.0,5.0,16.2
+2026,12,Week 12 Sunday,Chimere Dike,rec yds,29.0,30.6,lean,-0.24,-6.3,56,5.6,50,-22,UNDER,draftkings -113,2026-12-02T12:37:31,27.0,win,1.13,29.5,-113.0,fanduel,1.0,5.0,22.7
+2026,12,Week 12 Sunday,Daniel Bellinger,rec yds,6.0,13.4,lean,0.15,2.8,54,4.7,49,46,OVER,draftkings -102,2026-12-02T12:37:31,-1.0,loss,0.82,5.5,-113.0,fanduel,1.0,5.0,8.8
+2026,12,Week 12 Sunday,Chris Rodriguez Jr.,receptions,1.5,1.5,lean,-0.18,-0.3,54,-4.3,58,-18,UNDER,fanduel -154,2026-12-02T12:37:31,0.0,win,1.31,1.5,-154.0,fanduel,0.0,5.0,1.2
+2026,12,Week 12 Sunday,Daniel Bellinger,receptions,1.5,1.4,lean,-0.21,-0.3,55,-7.0,62,-22,UNDER,draftkings -193,2026-12-02T12:37:31,1.0,win,0.82,1.5,-193.0,draftkings,0.0,5.0,1.2
+2026,12,Week 12 Sunday,Trevor Lawrence,pass TD,2.5,2.7,—,0.15,0.2,54,16.1,37,8,OVER,draftkings +156,2026-12-02T12:37:31,0.0,loss,0.99,2.5,156.0,draftkings,0.0,5.0,2.7
+2026,12,Week 12 Sunday,Nate Boerkircher,receptions,1.5,1.8,—,0.02,0.0,50,14.3,36,2,OVER,fanduel +168,2026-12-02T12:37:31,1.0,loss,0.77,1.5,168.0,fanduel,0.0,5.0,1.5
+2026,12,Week 12 Sunday,Chimere Dike,receptions,2.5,2.7,—,-0.09,-0.2,52,10.1,42,-7,UNDER,fanduel +124,2026-12-02T12:37:31,6.0,loss,1.13,2.5,124.0,fanduel,0.0,5.0,2.3
+2026,12,Week 12 Sunday,Gunnar Helm,receptions,2.5,2.6,—,-0.14,-0.2,53,8.9,44,-10,UNDER,fanduel +112,2026-12-02T12:37:31,3.0,loss,1.07,2.5,112.0,fanduel,0.0,5.0,2.3
+2026,12,Week 12 Sunday,Brian Thomas Jr,rec yds,30.0,36.0,—,-0.12,-3.2,53,3.2,50,-11,UNDER,draftkings -110,2026-12-02T12:37:31,7.0,win,1.14,30.5,-113.0,fanduel,1.0,5.0,26.8
+2026,12,Week 12 Sunday,LeQuint Allen Jr.,rec yds,5.0,9.3,—,0.06,1.1,51,2.9,49,22,OVER,fanduel -102,2026-12-02T12:37:31,10.0,win,1.31,4.5,-110.0,draftkings,1.0,5.0,6.1
+2026,12,Week 12 Sunday,Carnell Tate,rec yds,55.5,60.9,—,-0.1,-3.5,52,2.6,50,-6,UNDER,draftkings -110,2026-12-02T12:37:31,141.0,loss,1.03,56.5,-113.0,fanduel,2.0,5.0,52.0
+2026,12,Week 12 Sunday,Gunnar Helm,rec yds,21.0,24.8,—,-0.11,-2.6,53,2.3,50,-12,UNDER,fanduel -113,2026-12-02T12:37:31,25.0,loss,1.07,21.5,-113.0,fanduel,1.0,5.0,18.4
+2026,12,Week 12 Sunday,Elic Ayomanor,rec yds,29.0,36.4,—,-0.07,-1.9,52,1.7,50,-7,UNDER,draftkings -112,2026-12-02T12:37:31,28.0,win,0.86,29.5,-113.0,fanduel,1.0,5.0,27.1
+2026,12,Week 12 Sunday,Elic Ayomanor,receptions,2.5,2.8,—,-0.07,-0.1,52,1.5,50,-5,UNDER,fanduel -114,2026-12-02T12:37:31,2.0,win,0.86,2.5,-114.0,fanduel,0.0,5.0,2.4
+2026,12,Week 12 Sunday,Cam Ward,pass yds,211.5,218.8,—,0.06,4.7,51,1.4,50,2,OVER,draftkings -112,2026-12-02T12:37:31,253.0,win,0.86,210.5,-112.0,draftkings,2.0,5.0,216.2
+2026,12,Week 12 Sunday,Chris Rodriguez Jr.,rec yds,7.0,11.9,—,0.04,0.8,51,1.3,50,11,OVER,draftkings -109,2026-12-02T12:37:31,0.0,loss,1.31,6.5,-113.0,fanduel,1.0,5.0,7.8
+2026,12,Week 12 Sunday,Brenton Strange,rec yds,39.5,44.4,—,-0.05,-1.6,51,1.2,50,-4,UNDER,draftkings -113,2026-12-02T12:37:31,58.0,loss,1.06,39.5,-113.0,draftkings,0.0,5.0,37.9
+2026,12,Week 12 Sunday,Tony Pollard,rush yds,52.0,68.1,—,0.31,9.7,51,1.0,50,19,OVER,draftkings -109,2026-12-02T12:37:31,75.0,win,0.87,51.5,-113.0,fanduel,1.0,5.0,61.7
+2026,12,Week 12 Sunday,Ameer Abdullah,rush yds,18.0,37.0,—,0.3,6.8,50,0.4,50,38,OVER,draftkings -113,2026-12-02T12:37:31,43.0,win,1.35,17.5,-113.0,draftkings,1.0,5.0,24.8
+2026,12,Week 12 Sunday,Chris Rodriguez Jr.,rush yds,76.0,89.1,—,0.13,4.8,50,0.3,50,6,OVER,draftkings -109,2026-12-02T12:37:31,38.0,loss,1.31,75.5,-113.0,fanduel,1.0,5.0,80.8
+2026,12,Week 12 Sunday,Brian Thomas Jr,receptions,2.5,2.8,—,-0.07,-0.1,52,0.1,52,-5,UNDER,fanduel -118,2026-12-02T12:37:31,1.0,win,1.14,2.5,-118.0,fanduel,0.0,5.0,2.4
+2026,12,Week 12 Sunday,Cam Ward,rush yds,10.0,16.9,—,0.16,3.4,50,0.1,50,34,OVER,draftkings -111,2026-12-02T12:37:31,43.0,win,0.86,9.5,-111.0,draftkings,1.0,5.0,13.4
+2026,12,Week 12 Sunday,Trevor Lawrence,rush yds,8.5,11.7,—,0.04,0.7,50,-0.2,50,9,OVER,fanduel -113,2026-12-02T12:37:31,1.0,loss,0.99,8.5,-113.0,fanduel,0.0,5.0,9.2
+2026,12,Week 12 Sunday,Brenton Strange,receptions,3.5,4.3,—,0.12,0.2,53,-3.4,56,7,OVER,draftkings -146,2026-12-02T12:37:31,5.0,win,1.06,3.5,-146.0,draftkings,0.0,5.0,3.7
+2026,12,Week 12 Sunday,Calvin Ridley,receptions,1.5,1.6,—,-0.12,-0.2,53,-12.3,65,-13,UNDER,draftkings -219,2026-12-02T12:37:31,1.0,win,0.73,1.5,-219.0,draftkings,0.0,5.0,1.3
+2026,12,Week 12 Sunday,Ollie Gordon II,receptions,2.5,1.8,strong,-0.58,-1.0,63,3.9,59,-41,UNDER,fanduel -166,2026-12-02T12:37:31,7.0,loss,1.15,2.5,-166.0,fanduel,0.0,5.0,1.5
+2026,12,Week 12 Sunday,Braelon Allen,receptions,0.5,1.6,strong,0.66,0.9,65,3.6,61,175,OVER,fanduel -172,2026-12-02T12:37:31,1.0,win,0.81,0.5,-172.0,fanduel,0.0,5.0,1.4
+2026,12,Week 12 Sunday,Braelon Allen,rec yds,2.5,12.9,solid,0.35,6.0,58,8.8,49,239,OVER,fanduel -106,2026-12-02T12:37:31,20.0,win,0.81,2.5,-106.0,fanduel,0.0,5.0,8.5
+2026,12,Week 12 Sunday,Garrett Wilson,receptions,5.0,4.9,solid,-0.31,-0.7,57,8.4,49,-15,UNDER,fanduel +116,2026-12-02T12:37:31,4.0,win,1.13,5.5,-138.0,draftkings,1.0,5.0,4.3
+2026,12,Week 12 Sunday,Breece Hall,receptions,2.5,2.5,lean,-0.2,-0.4,55,9.3,45,-14,UNDER,draftkings +111,2026-12-02T12:37:31,0.0,win,1.13,2.5,111.0,draftkings,0.0,5.0,2.1
+2026,12,Week 12 Sunday,Caleb Douglas,receptions,3.5,3.4,lean,-0.27,-0.6,56,7.3,49,-16,UNDER,fanduel -106,2026-12-02T12:37:31,3.0,win,1.01,3.5,-106.0,fanduel,0.0,5.0,2.9
+2026,12,Week 12 Sunday,Mason Taylor,rec yds,16.5,28.8,lean,0.23,5.0,55,5.4,50,30,OVER,draftkings -112,2026-12-02T12:37:31,50.0,win,0.83,16.5,-112.0,draftkings,0.0,5.0,21.5
+2026,12,Week 12 Sunday,Chris Bell,rec yds,14.5,24.7,lean,0.18,3.9,54,4.8,50,27,OVER,draftkings -108,2026-12-02T12:37:31,24.0,win,1.14,14.5,-108.0,draftkings,0.0,5.0,18.4
+2026,12,Week 12 Sunday,Ollie Gordon II,rec yds,10.5,10.5,lean,-0.18,-3.6,54,3.8,51,-35,UNDER,fanduel -113,2026-12-02T12:37:31,48.0,loss,1.15,10.5,-113.0,fanduel,0.0,5.0,6.9
+2026,12,Week 12 Sunday,Geno Smith,pass TD,1.5,1.5,lean,-0.28,-0.3,57,0.9,56,-22,UNDER,draftkings -146,2026-12-02T12:37:31,1.0,win,1.06,1.5,-146.0,draftkings,0.0,5.0,1.2
+2026,12,Week 12 Sunday,Malik Washington,receptions,3.5,3.4,lean,-0.29,-0.6,57,-0.5,57,-17,UNDER,fanduel -154,2026-12-02T12:37:31,2.0,win,1.0,3.5,-154.0,fanduel,0.0,5.0,2.9
+2026,12,Week 12 Sunday,Mason Taylor,receptions,2.5,3.0,—,0.04,0.1,51,7.9,43,3,OVER,fanduel +124,2026-12-02T12:37:31,3.0,win,0.83,2.5,124.0,fanduel,0.0,5.0,2.6
+2026,12,Week 12 Sunday,Adonai Mitchell,receptions,2.5,2.8,—,-0.07,-0.1,52,6.5,45,-5,UNDER,draftkings +113,2026-12-02T12:37:31,3.0,loss,1.1,2.5,113.0,draftkings,0.0,5.0,2.4
+2026,12,Week 12 Sunday,Breece Hall,rec yds,20.0,22.3,—,-0.15,-3.4,54,3.7,50,-17,UNDER,draftkings -110,2026-12-02T12:37:31,0.0,win,1.13,20.5,-113.0,fanduel,1.0,5.0,16.6
+2026,12,Week 12 Sunday,Garrett Wilson,rec yds,58.5,63.0,—,-0.13,-4.7,53,3.1,50,-8,UNDER,draftkings -112,2026-12-02T12:37:31,94.0,loss,1.13,59.5,-112.0,draftkings,2.0,5.0,53.8
+2026,12,Week 12 Sunday,Geno Smith,pass yds,206.0,217.2,—,0.11,8.7,53,2.7,50,4,OVER,draftkings -112,2026-12-02T12:37:31,243.0,win,1.06,204.5,-113.0,fanduel,3.0,5.0,214.7
+2026,12,Week 12 Sunday,Caleb Douglas,rec yds,42.5,52.1,—,0.07,2.0,52,1.9,50,5,OVER,draftkings -109,2026-12-02T12:37:31,49.0,win,1.01,42.5,-109.0,draftkings,0.0,5.0,44.5
+2026,12,Week 12 Sunday,Malik Washington,rec yds,27.5,39.8,—,0.08,2.1,52,1.9,50,8,OVER,draftkings -113,2026-12-02T12:37:31,13.0,loss,1.0,27.5,-113.0,draftkings,0.0,5.0,29.6
+2026,12,Week 12 Sunday,Isaiah Williams,rec yds,12.5,20.8,—,0.05,1.1,51,1.8,49,9,OVER,draftkings -107,2026-12-02T12:37:31,5.0,loss,1.0,12.5,-107.0,draftkings,0.0,5.0,13.6
+2026,12,Week 12 Sunday,Adonai Mitchell,rec yds,39.0,43.6,—,-0.06,-1.7,51,1.5,50,-4,UNDER,draftkings -111,2026-12-02T12:37:31,65.0,loss,1.1,39.5,-111.0,draftkings,1.0,5.0,37.3
+2026,12,Week 12 Sunday,Chris Bell,receptions,1.5,1.8,—,-0.02,-0.0,50,1.4,49,-2,UNDER,fanduel -102,2026-12-02T12:37:31,3.0,loss,1.14,1.5,-102.0,fanduel,0.0,5.0,1.5
+2026,12,Week 12 Sunday,Kenyon Sadiq,receptions,2.0,2.5,—,0.11,0.2,53,1.3,51,9,OVER,draftkings +134,2026-12-02T12:37:31,2.0,push,0.98,1.5,-198.0,fanduel,1.0,5.0,2.2
+2026,12,Week 12 Sunday,Greg Dulcich,rec yds,22.0,30.6,—,0.03,0.7,51,1.0,50,3,OVER,draftkings -110,2026-12-02T12:37:31,48.0,win,1.07,21.5,-113.0,fanduel,1.0,5.0,22.7
+2026,12,Week 12 Sunday,Greg Dulcich,receptions,2.5,2.7,—,-0.08,-0.2,52,1.0,51,-6,UNDER,draftkings -116,2026-12-02T12:37:31,7.0,loss,1.07,2.5,-116.0,draftkings,0.0,5.0,2.3
+2026,12,Week 12 Sunday,Kenyon Sadiq,rec yds,20.5,26.2,—,-0.04,-1.0,51,0.6,50,-5,UNDER,fanduel -113,2026-12-02T12:37:31,9.0,win,0.98,20.5,-113.0,fanduel,0.0,5.0,19.5
+2026,12,Week 12 Sunday,Jaylen Wright,rush yds,11.5,14.2,—,-0.02,-0.3,50,0.1,50,-3,UNDER,draftkings -111,2026-12-02T12:37:31,0.0,win,0.96,11.5,-111.0,draftkings,0.0,5.0,11.2
+2026,12,Week 12 Sunday,Breece Hall,rush yds,64.5,60.8,—,-0.27,-9.4,50,0.0,50,-15,UNDER,draftkings -112,2026-12-02T12:37:31,23.0,win,1.13,65.5,-112.0,draftkings,2.0,5.0,55.1
+2026,12,Week 12 Sunday,Braelon Allen,rush yds,46.5,57.1,—,0.18,5.3,50,0.0,50,11,OVER,draftkings -112,2026-12-02T12:37:31,54.0,win,0.81,46.5,-112.0,draftkings,0.0,5.0,51.8
+2026,12,Week 12 Sunday,Ollie Gordon II,rush yds,70.0,74.8,—,-0.06,-2.2,50,-0.2,50,-3,UNDER,fanduel -113,2026-12-02T12:37:31,65.0,win,1.15,70.5,-114.0,draftkings,1.0,5.0,67.8
+2026,12,Week 12 Sunday,Isaiah Williams,receptions,1.5,1.6,—,-0.12,-0.2,53,-0.4,53,-13,UNDER,draftkings -123,2026-12-02T12:37:31,1.0,win,1.0,1.5,-123.0,draftkings,0.0,5.0,1.3
+2026,12,Week 12 Sunday,Geno Smith,rush yds,3.5,4.0,—,-0.02,-0.3,50,-1.1,51,-10,UNDER,fanduel -115,2026-12-02T12:37:31,-2.0,win,1.06,3.5,-115.0,fanduel,0.0,5.0,3.2
+2026,12,Week 12 Sunday,Tommy DeVito,pass yds,172.5,102.0,strong,-0.79,-62.7,67,17.2,50,-36,UNDER,draftkings -111,2026-12-02T12:37:31,188.0,loss,2.31,173.5,-111.0,draftkings,2.0,5.0,109.8
+2026,12,Week 12 Sunday,Tommy DeVito,pass TD,1.0,0.2,strong,-0.69,-0.8,65,14.9,50,-76,UNDER,draftkings +189,2026-12-02T12:37:31,2.0,loss,2.31,1.5,-260.0,fanduel,1.0,5.0,0.2
+2026,12,Week 12 Sunday,Mack Hollins,receptions,2.5,4.0,strong,0.53,1.0,62,6.6,56,38,OVER,draftkings -137,2026-12-02T12:37:31,3.0,win,0.87,2.5,-137.0,draftkings,0.0,5.0,3.5
+2026,12,Week 12 Sunday,DeMario Douglas,rec yds,26.0,43.8,solid,0.46,11.5,61,10.8,50,44,OVER,draftkings -110,2026-12-02T12:37:31,18.0,loss,0.86,25.5,-113.0,fanduel,1.0,5.0,37.5
+2026,12,Week 12 Sunday,Rhamondre Stevenson,rush yds,49.5,40.3,solid,-0.73,-22.6,60,10.7,50,-46,UNDER,draftkings -110,2026-12-02T12:37:31,109.0,loss,1.15,50.5,-110.0,draftkings,2.0,5.0,26.9
+2026,12,Week 12 Sunday,Mack Hollins,rec yds,31.0,47.7,solid,0.37,9.8,59,8.4,50,32,OVER,fanduel -113,2026-12-02T12:37:31,32.0,win,0.87,30.5,-113.0,fanduel,1.0,5.0,40.8
+2026,12,Week 12 Sunday,Ladd McConkey,receptions,3.5,3.0,solid,-0.47,-0.9,61,6.8,54,-27,UNDER,fanduel -130,2026-12-02T12:37:31,2.0,win,1.07,3.5,-130.0,fanduel,0.0,5.0,2.6
+2026,12,Week 12 Sunday,Eli Raridon,receptions,1.5,2.5,solid,0.44,0.7,60,5.5,55,45,OVER,fanduel -136,2026-12-02T12:37:31,3.0,win,0.86,1.5,-136.0,fanduel,0.0,5.0,2.2
+2026,12,Week 12 Sunday,Eli Raridon,rec yds,15.0,28.2,lean,0.28,6.0,57,6.5,50,40,OVER,fanduel -113,2026-12-02T12:37:31,69.0,win,0.86,14.5,-113.0,fanduel,1.0,5.0,21.0
+2026,12,Week 12 Sunday,Ladd McConkey,rec yds,36.0,40.9,lean,-0.2,-5.6,55,5.0,50,-15,UNDER,draftkings -109,2026-12-02T12:37:31,38.0,loss,1.07,36.5,-113.0,fanduel,1.0,5.0,30.4
+2026,12,Week 12 Sunday,Efton Chism III,rec yds,13.5,24.4,lean,0.23,4.7,55,4.8,51,35,OVER,fanduel -113,2026-12-02T12:37:31,0.0,loss,0.81,13.5,-113.0,fanduel,0.0,5.0,18.2
+2026,12,Week 12 Sunday,Hunter Henry,receptions,2.5,3.5,lean,0.28,0.5,57,2.6,54,20,OVER,draftkings -134,2026-12-02T12:37:31,5.0,win,0.87,2.5,-134.0,draftkings,0.0,5.0,3.0
+2026,12,Week 12 Sunday,Rhamondre Stevenson,receptions,2.5,2.6,lean,-0.17,-0.3,54,0.2,54,-12,UNDER,draftkings -122,2026-12-02T12:37:31,4.0,loss,1.15,2.5,-122.0,draftkings,0.0,5.0,2.2
+2026,12,Week 12 Sunday,Omarion Hampton,receptions,1.5,1.5,lean,-0.16,-0.2,54,-0.3,54,-16,UNDER,draftkings -136,2026-12-02T12:37:31,2.0,loss,1.15,1.5,-136.0,draftkings,0.0,5.0,1.3
+2026,12,Week 12 Sunday,Kyle Williams,receptions,0.5,1.1,lean,0.28,0.4,57,-5.7,62,75,OVER,fanduel -188,2026-12-02T12:37:31,0.0,loss,1.06,0.5,-188.0,fanduel,0.0,5.0,0.9
+2026,12,Week 12 Sunday,David Njoku,receptions,1.5,1.8,—,-0.02,-0.0,50,6.2,44,-2,UNDER,fanduel +112,2026-12-02T12:37:31,0.0,win,0.87,1.5,112.0,fanduel,0.0,5.0,1.5
+2026,12,Week 12 Sunday,Tre Harris,rec yds,25.5,39.1,—,0.15,3.6,53,3.5,50,14,OVER,draftkings -112,2026-12-02T12:37:31,57.0,win,0.82,25.5,-112.0,draftkings,0.0,5.0,29.1
+2026,12,Week 12 Sunday,Tre Harris,receptions,2.5,3.0,—,0.05,0.1,51,3.3,48,4,OVER,draftkings +105,2026-12-02T12:37:31,6.0,win,0.82,2.5,105.0,draftkings,0.0,5.0,2.6
+2026,12,Week 12 Sunday,Quentin Johnston,rec yds,17.5,27.5,—,0.14,3.0,53,3.2,50,17,OVER,draftkings -112,2026-12-02T12:37:31,22.0,win,0.84,17.5,-112.0,draftkings,0.0,5.0,20.5
+2026,12,Week 12 Sunday,Efton Chism III,receptions,1.5,2.0,—,0.09,0.1,52,3.2,49,9,OVER,draftkings -107,2026-12-02T12:37:31,0.0,loss,0.81,1.5,-107.0,draftkings,0.0,5.0,1.6
+2026,12,Week 12 Sunday,Hunter Henry,rec yds,25.5,36.4,—,0.06,1.6,52,1.8,50,6,OVER,draftkings -109,2026-12-02T12:37:31,38.0,win,0.87,24.5,-113.0,fanduel,2.0,5.0,27.1
+2026,12,Week 12 Sunday,Kimani Vidal,rec yds,9.5,13.1,—,-0.05,-0.9,51,1.7,49,-10,UNDER,draftkings -107,2026-12-02T12:37:31,20.0,loss,1.15,9.5,-107.0,draftkings,0.0,5.0,8.6
+2026,12,Week 12 Sunday,Omarion Hampton,rec yds,6.5,9.5,—,-0.01,-0.3,50,1.2,49,-4,UNDER,draftkings -104,2026-12-02T12:37:31,19.0,loss,1.15,6.5,-104.0,draftkings,0.0,5.0,6.2
+2026,12,Week 12 Sunday,Charlie Kolar,rec yds,11.5,18.9,—,0.04,0.9,51,1.1,50,8,OVER,fanduel -113,2026-12-02T12:37:31,0.0,loss,0.75,11.5,-113.0,fanduel,0.0,5.0,12.4
+2026,12,Week 12 Sunday,Rhamondre Stevenson,rec yds,14.5,20.6,—,-0.05,-1.0,51,1.0,50,-7,UNDER,fanduel -113,2026-12-02T12:37:31,31.0,loss,1.15,15.5,-114.0,draftkings,2.0,5.0,13.5
+2026,12,Week 12 Sunday,David Njoku,rec yds,11.5,16.7,—,-0.03,-0.6,51,0.7,50,-5,UNDER,fanduel -113,2026-12-02T12:37:31,0.0,win,0.87,11.5,-113.0,fanduel,0.0,5.0,10.9
+2026,12,Week 12 Sunday,DeMario Douglas,receptions,2.5,3.2,—,0.14,0.2,53,0.6,53,10,OVER,fanduel -122,2026-12-02T12:37:31,2.0,loss,0.86,2.5,-122.0,fanduel,0.0,5.0,2.7
+2026,12,Week 12 Sunday,Corey Kiner,rush yds,28.0,35.7,—,-0.16,-4.1,50,0.4,50,-15,UNDER,draftkings -108,2026-12-02T12:37:31,28.0,push,1.06,28.5,-113.0,fanduel,1.0,5.0,23.9
+2026,12,Week 12 Sunday,Omarion Hampton,rush yds,63.5,62.1,—,-0.21,-7.2,50,0.2,50,-11,UNDER,draftkings -110,2026-12-02T12:37:31,100.0,loss,1.15,63.5,-110.0,draftkings,0.0,5.0,56.3
+2026,12,Week 12 Sunday,Kyle Williams,rec yds,11.0,17.0,—,0.01,0.1,50,0.1,50,1,OVER,draftkings -113,2026-12-02T12:37:31,0.0,loss,1.06,10.5,-113.0,fanduel,1.0,5.0,11.1
+2026,12,Week 12 Sunday,Kimani Vidal,rush yds,22.5,26.1,—,-0.21,-5.1,50,-0.3,50,-23,UNDER,fanduel -113,2026-12-02T12:37:31,19.0,win,1.15,22.5,-113.0,fanduel,0.0,5.0,17.4
+2026,12,Week 12 Sunday,Quentin Johnston,receptions,1.5,1.9,—,0.03,0.1,51,-1.7,52,3,OVER,fanduel -122,2026-12-02T12:37:31,1.0,loss,0.84,1.5,-122.0,fanduel,0.0,5.0,1.6
+2026,12,Week 12 Sunday,Charlie Kolar,receptions,1.5,1.8,—,0.02,0.0,51,-2.3,53,2,OVER,fanduel -130,2026-12-02T12:37:31,0.0,loss,0.75,1.5,-130.0,fanduel,0.0,5.0,1.5
+2026,12,Week 12 Sunday,Kimani Vidal,receptions,1.5,2.0,—,0.09,0.1,52,-4.3,56,9,OVER,draftkings -146,2026-12-02T12:37:31,3.0,win,1.15,1.5,-146.0,draftkings,0.0,5.0,1.6
+2026,12,Week 12 Sunday,Josh Johnson,pass yds,175.5,204.5,strong,0.56,44.6,63,12.8,50,25,OVER,draftkings -112,2026-12-02T12:37:31,66.0,loss,1.22,174.5,-112.0,draftkings,2.0,5.0,220.1
+2026,12,Week 12 Sunday,Jayden Daniels,pass TD,1.5,1.2,solid,-0.49,-0.6,61,12.9,48,-38,UNDER,draftkings -103,2026-12-02T12:37:31,0.0,win,1.12,1.5,-103.0,draftkings,0.0,5.0,0.9
+2026,12,Week 12 Sunday,Stefon Diggs,receptions,4.5,3.9,solid,-0.49,-1.1,61,4.9,56,-25,UNDER,draftkings -147,2026-12-02T12:37:31,7.0,loss,1.12,4.5,-147.0,draftkings,0.0,5.0,3.4
+2026,12,Week 12 Sunday,Josh Johnson,pass TD,0.5,0.8,solid,0.34,0.3,58,-7.4,65,70,OVER,fanduel -220,2026-12-02T12:37:31,1.0,win,1.22,0.5,-220.0,fanduel,0.0,5.0,0.8
+2026,12,Week 12 Sunday,Zay Jones,rec yds,12.0,22.2,lean,0.23,4.6,55,5.2,50,38,OVER,draftkings -113,2026-12-02T12:37:31,6.0,loss,1.05,11.5,-113.0,fanduel,1.0,5.0,16.6
+2026,12,Week 12 Sunday,Bam Knight,rec yds,5.5,13.9,lean,0.2,3.6,55,1.9,53,66,OVER,fanduel -128,2026-12-02T12:37:31,0.0,loss,1.15,5.5,-128.0,fanduel,0.0,5.0,9.1
+2026,12,Week 12 Sunday,Treylon Burks,receptions,1.5,2.2,lean,0.27,0.4,56,-0.9,57,28,OVER,draftkings -155,2026-12-02T12:37:31,1.0,loss,1.07,1.5,-155.0,draftkings,0.0,5.0,1.9
+2026,12,Week 12 Sunday,Antonio Williams,receptions,3.5,3.8,—,-0.11,-0.2,53,10.8,42,-6,UNDER,fanduel +128,2026-12-02T12:37:31,4.0,loss,1.06,3.5,128.0,fanduel,0.0,5.0,3.3
+2026,12,Week 12 Sunday,Elijah Higgins,receptions,1.5,1.9,—,0.08,0.1,52,10.4,41,8,OVER,draftkings +129,2026-12-02T12:37:31,0.0,loss,0.84,1.5,129.0,draftkings,0.0,5.0,1.6
+2026,12,Week 12 Sunday,Simi Fehoko,receptions,1.5,1.7,—,-0.05,-0.1,51,9.7,41,-5,UNDER,draftkings +129,2026-12-02T12:37:31,4.0,loss,1.28,1.5,129.0,draftkings,0.0,5.0,1.4
+2026,12,Week 12 Sunday,Bam Knight,receptions,1.5,1.9,—,0.05,0.1,51,8.8,42,6,OVER,fanduel +120,2026-12-02T12:37:31,0.0,loss,1.15,1.5,120.0,fanduel,0.0,5.0,1.6
+2026,12,Week 12 Sunday,Chig Okonkwo,receptions,3.5,3.8,—,-0.11,-0.2,53,8.1,44,-6,UNDER,fanduel +112,2026-12-02T12:37:31,4.0,loss,1.0,3.5,112.0,fanduel,0.0,5.0,3.3
+2026,12,Week 12 Sunday,Trey McBride,receptions,7.0,7.8,—,-0.09,-0.2,52,3.7,48,-3,UNDER,fanduel +118,2026-12-02T12:37:31,6.0,win,0.9,7.5,-134.0,draftkings,1.0,5.0,6.8
+2026,12,Week 12 Sunday,Trey McBride,rec yds,61.5,66.6,—,-0.13,-4.6,53,3.0,50,-7,UNDER,draftkings -112,2026-12-02T12:37:31,67.0,loss,0.9,62.5,-112.0,draftkings,2.0,5.0,56.9
+2026,12,Week 12 Sunday,Antonio Williams,rec yds,45.0,48.3,—,-0.12,-3.8,53,3.0,50,-8,UNDER,draftkings -111,2026-12-02T12:37:31,32.0,win,1.06,46.5,-111.0,draftkings,3.0,5.0,41.2
+2026,12,Week 12 Sunday,Simi Fehoko,rec yds,19.5,23.4,—,-0.09,-2.1,52,1.9,50,-11,UNDER,fanduel -113,2026-12-02T12:37:31,49.0,loss,1.28,20.5,-116.0,draftkings,2.0,5.0,17.4
+2026,12,Week 12 Sunday,Treylon Burks,rec yds,25.5,32.0,—,-0.07,-1.7,52,1.8,50,-6,UNDER,draftkings -110,2026-12-02T12:37:31,18.0,win,1.07,25.5,-110.0,draftkings,0.0,5.0,23.8
+2026,12,Week 12 Sunday,Stefon Diggs,rec yds,42.5,47.4,—,-0.07,-2.0,52,1.7,50,-5,UNDER,draftkings -111,2026-12-02T12:37:31,66.0,loss,1.12,42.5,-111.0,draftkings,0.0,5.0,40.5
+2026,12,Week 12 Sunday,Elijah Higgins,rec yds,10.0,17.4,—,0.07,1.4,52,1.7,50,14,OVER,draftkings -112,2026-12-02T12:37:31,0.0,loss,0.84,9.5,-112.0,draftkings,1.0,5.0,11.4
+2026,12,Week 12 Sunday,Jayden Daniels,pass yds,232.5,229.9,—,-0.07,-5.2,52,1.6,50,-2,UNDER,draftkings -112,2026-12-02T12:37:31,160.0,win,1.12,235.5,-113.0,fanduel,6.0,5.0,227.3
+2026,12,Week 12 Sunday,Austin Ekeler,rec yds,9.0,13.3,—,-0.01,-0.3,50,1.5,49,-3,UNDER,fanduel -106,2026-12-02T12:37:31,9.0,push,0.94,9.5,-106.0,fanduel,1.0,5.0,8.7
+2026,12,Week 12 Sunday,Chig Okonkwo,rec yds,37.0,41.7,—,-0.05,-1.4,51,1.4,50,-4,UNDER,draftkings -110,2026-12-02T12:37:31,28.0,win,1.0,37.5,-113.0,fanduel,1.0,5.0,35.6
+2026,12,Week 12 Sunday,Jacory Croskey-Merritt,receptions,1.0,1.2,—,0.02,0.0,51,1.1,49,3,OVER,fanduel +182,2026-12-02T12:37:31,2.0,win,0.95,0.5,-231.0,draftkings,1.0,5.0,1.0
+2026,12,Week 12 Sunday,Rachaad White,rush yds,10.0,25.4,—,0.34,7.0,52,0.8,51,70,OVER,fanduel -113,2026-12-02T12:37:31,12.0,win,0.79,9.5,-119.0,draftkings,1.0,5.0,17.0
+2026,12,Week 12 Sunday,Jacory Croskey-Merritt,rec yds,5.5,9.0,—,0.02,0.4,50,0.7,50,7,OVER,draftkings -110,2026-12-02T12:37:31,3.0,loss,0.95,5.5,-110.0,draftkings,0.0,5.0,5.9
+2026,12,Week 12 Sunday,Tyler Allgeier,rush yds,28.0,39.5,—,-0.06,-1.6,50,0.4,50,-6,UNDER,draftkings -108,2026-12-02T12:37:31,83.0,loss,1.02,28.5,-108.0,draftkings,1.0,5.0,26.4
+2026,12,Week 12 Sunday,Josh Johnson,rush yds,13.0,13.1,—,-0.13,-2.7,50,0.2,50,-21,UNDER,draftkings -110,2026-12-02T12:37:31,2.0,win,1.22,13.5,-113.0,fanduel,1.0,5.0,10.3
+2026,12,Week 12 Sunday,Jacory Croskey-Merritt,rush yds,54.5,52.3,—,-0.22,-7.1,50,0.0,50,-13,UNDER,draftkings -112,2026-12-02T12:37:31,14.0,win,0.95,54.5,-112.0,draftkings,0.0,5.0,47.4
+2026,12,Week 12 Sunday,Bam Knight,rush yds,29.5,36.7,—,-0.19,-4.9,50,0.0,50,-17,UNDER,fanduel -113,2026-12-02T12:37:31,54.0,loss,1.15,29.5,-113.0,fanduel,0.0,5.0,24.6
+2026,12,Week 12 Sunday,Tyler Allgeier,rec yds,7.5,10.8,—,-0.02,-0.5,51,-0.2,51,-6,UNDER,fanduel -113,2026-12-02T12:37:31,13.0,loss,1.02,8.5,-120.0,draftkings,2.0,5.0,7.0
+2026,12,Week 12 Sunday,Austin Ekeler,rush yds,19.5,28.1,—,-0.03,-0.7,50,-0.2,50,-3,UNDER,fanduel -113,2026-12-02T12:37:31,30.0,loss,0.94,19.5,-113.0,fanduel,0.0,5.0,18.8
+2026,12,Week 12 Sunday,Jayden Daniels,rush yds,32.0,38.7,—,-0.23,-6.1,50,-0.4,50,-19,UNDER,fanduel -113,2026-12-02T12:37:31,27.0,win,1.12,32.5,-116.0,draftkings,1.0,5.0,25.9
+2026,12,Week 12 Sunday,Austin Ekeler,receptions,1.5,1.8,—,0.02,0.0,51,-0.6,51,2,OVER,draftkings -117,2026-12-02T12:37:31,2.0,win,0.94,1.5,-117.0,draftkings,0.0,5.0,1.5
+2026,12,Week 12 Sunday,Tyler Allgeier,receptions,1.5,1.7,—,-0.05,-0.1,51,-4.4,56,-5,UNDER,draftkings -141,2026-12-02T12:37:31,1.0,win,1.02,1.5,-141.0,draftkings,0.0,5.0,1.4
+2026,12,Week 12 Sunday,Zay Jones,receptions,1.5,1.5,—,-0.14,-0.2,53,-6.2,60,-15,UNDER,draftkings -169,2026-12-02T12:37:31,1.0,win,1.05,1.5,-169.0,draftkings,0.0,5.0,1.3
+2026,12,Week 12 Sunday,Christian McCaffrey,receptions,4.0,3.2,strong,-0.6,-1.3,64,14.1,49,-32,UNDER,fanduel +116,2026-12-02T12:37:31,5.0,loss,0.82,4.5,-143.0,draftkings,1.0,5.0,2.7
+2026,12,Week 12 Sunday,Mac Jones,pass yds,207.5,260.0,strong,0.58,45.3,63,13.0,50,22,OVER,draftkings -113,2026-12-02T12:37:31,225.0,win,0.82,207.5,-113.0,draftkings,0.0,5.0,252.8
+2026,12,Week 12 Sunday,Mike Evans,receptions,4.0,3.2,strong,-0.59,-1.2,63,12.8,50,-31,UNDER,draftkings +128,2026-12-02T12:37:31,2.0,win,1.13,4.5,-174.0,fanduel,1.0,5.0,2.8
+2026,12,Week 12 Sunday,Tory Horton,rec yds,2.0,14.3,solid,0.43,7.3,60,13.5,47,367,OVER,fanduel +108,2026-12-02T12:37:31,0.0,loss,0.42,0.5,-102.0,draftkings,3.0,5.0,9.3
+2026,12,Week 12 Sunday,Tory Horton,receptions,0.5,1.1,solid,0.33,0.4,58,7.2,51,87,OVER,fanduel -114,2026-12-02T12:37:31,0.0,loss,0.42,0.5,-114.0,fanduel,0.0,5.0,0.9
+2026,12,Week 12 Sunday,Jaxon Smith-Njigba,receptions,7.5,7.4,solid,-0.35,-1.0,58,3.5,55,-14,UNDER,draftkings -139,2026-12-02T12:37:31,7.0,win,0.84,7.5,-139.0,draftkings,0.0,5.0,6.5
+2026,12,Week 12 Sunday,Keenan Allen,receptions,2.5,3.6,solid,0.35,0.6,58,0.8,58,25,OVER,draftkings -146,2026-12-02T12:37:31,2.0,loss,0.81,2.5,-146.0,draftkings,0.0,5.0,3.1
+2026,12,Week 12 Sunday,Cooper Kupp,receptions,2.5,2.2,solid,-0.33,-0.6,58,-0.1,58,-24,UNDER,fanduel -160,2026-12-02T12:37:31,4.0,loss,0.85,2.5,-160.0,fanduel,0.0,5.0,1.9
+2026,12,Week 12 Sunday,Mac Jones,pass TD,1.5,1.8,lean,0.21,0.2,55,22.5,33,17,OVER,fanduel +192,2026-12-02T12:37:31,2.0,win,0.82,1.5,192.0,fanduel,0.0,5.0,1.8
+2026,12,Week 12 Sunday,Mike Evans,rec yds,50.5,48.2,lean,-0.28,-9.3,57,6.8,50,-18,UNDER,draftkings -111,2026-12-02T12:37:31,39.0,win,1.13,50.5,-111.0,draftkings,0.0,5.0,41.2
+2026,12,Week 12 Sunday,George Kittle,receptions,4.5,4.6,lean,-0.22,-0.5,55,0.2,55,-11,UNDER,fanduel -140,2026-12-02T12:37:31,2.0,win,0.81,4.5,-140.0,fanduel,0.0,5.0,4.0
+2026,12,Week 12 Sunday,Rashid Shaheed,receptions,1.5,2.3,lean,0.3,0.5,57,-1.5,59,31,OVER,fanduel -158,2026-12-02T12:37:31,0.0,loss,1.0,1.5,-158.0,fanduel,0.0,5.0,2.0
+2026,12,Week 12 Sunday,Sam Darnold,pass TD,1.5,1.2,lean,-0.27,-0.3,56,-4.6,61,-21,UNDER,fanduel -178,2026-12-02T12:37:31,2.0,loss,1.01,1.5,-178.0,fanduel,0.0,5.0,1.2
+2026,12,Week 12 Sunday,Keenan Allen,rec yds,26.0,39.7,—,0.14,3.6,53,3.6,50,14,OVER,draftkings -110,2026-12-02T12:37:31,13.0,loss,0.81,25.5,-113.0,fanduel,1.0,5.0,29.6
+2026,12,Week 12 Sunday,Deebo Samuel,rec yds,22.0,33.2,—,0.11,2.7,53,3.0,50,12,OVER,draftkings -109,2026-12-02T12:37:31,87.0,win,0.98,21.5,-113.0,fanduel,1.0,5.0,24.7
+2026,12,Week 12 Sunday,AJ Barner,rec yds,19.0,29.6,—,0.13,3.0,53,2.8,50,16,OVER,fanduel -113,2026-12-02T12:37:31,16.0,loss,0.88,18.5,-113.0,fanduel,1.0,5.0,22.0
+2026,12,Week 12 Sunday,Zach Charbonnet,receptions,1.5,1.7,—,-0.03,-0.1,51,2.7,48,-3,UNDER,draftkings +102,2026-12-02T12:37:31,3.0,loss,1.14,1.5,102.0,draftkings,0.0,5.0,1.4
+2026,12,Week 12 Sunday,Rashid Shaheed,rec yds,17.5,25.9,—,0.08,1.8,52,2.4,50,10,OVER,draftkings -108,2026-12-02T12:37:31,0.0,loss,1.0,16.5,-113.0,fanduel,2.0,5.0,19.3
+2026,12,Week 12 Sunday,Jadarian Price,rec yds,8.5,15.6,—,0.09,1.7,52,2.3,50,20,OVER,draftkings -110,2026-12-02T12:37:31,7.0,loss,0.86,8.5,-110.0,draftkings,0.0,5.0,10.2
+2026,12,Week 12 Sunday,AJ Barner,receptions,2.5,3.1,—,0.11,0.2,53,1.9,51,8,OVER,fanduel -112,2026-12-02T12:37:31,4.0,win,0.88,2.5,-112.0,fanduel,0.0,5.0,2.7
+2026,12,Week 12 Sunday,Cooper Kupp,rec yds,21.0,30.9,—,0.08,2.0,52,1.8,50,9,OVER,fanduel -113,2026-12-02T12:37:31,38.0,win,0.85,20.5,-113.0,fanduel,1.0,5.0,23.0
+2026,12,Week 12 Sunday,Jaxon Smith-Njigba,rec yds,96.5,108.8,—,-0.07,-3.5,52,1.7,50,-4,UNDER,draftkings -112,2026-12-02T12:37:31,138.0,loss,0.84,96.5,-112.0,draftkings,0.0,5.0,93.0
+2026,12,Week 12 Sunday,Sam Darnold,pass yds,224.5,221.8,—,-0.07,-5.3,52,1.6,50,-2,UNDER,draftkings -112,2026-12-02T12:37:31,211.0,win,1.01,224.5,-112.0,draftkings,0.0,5.0,219.2
+2026,12,Week 12 Sunday,Sam Darnold,rush yds,5.5,11.7,—,0.19,3.7,50,1.2,49,68,OVER,fanduel -106,2026-12-02T12:37:31,26.0,win,1.01,5.5,-106.0,fanduel,0.0,5.0,9.2
+2026,12,Week 12 Sunday,Jadarian Price,receptions,1.5,2.0,—,0.13,0.2,53,1.1,52,14,OVER,draftkings -120,2026-12-02T12:37:31,1.0,loss,0.86,1.5,-120.0,draftkings,0.0,5.0,1.7
+2026,12,Week 12 Sunday,Kaelon Black,rush yds,22.5,30.1,—,-0.1,-2.4,50,0.2,50,-10,UNDER,draftkings -110,2026-12-02T12:37:31,6.0,win,0.82,22.5,-110.0,draftkings,0.0,5.0,20.1
+2026,12,Week 12 Sunday,Christian McCaffrey,rec yds,29.0,38.4,—,-0.02,-0.4,50,0.1,50,-1,UNDER,fanduel -113,2026-12-02T12:37:31,26.0,win,0.82,29.5,-115.0,draftkings,1.0,5.0,28.6
+2026,12,Week 12 Sunday,Zach Charbonnet,rec yds,8.0,11.3,—,-0.03,-0.6,51,0.1,51,-7,UNDER,fanduel -113,2026-12-02T12:37:31,12.0,loss,1.14,8.5,-118.0,draftkings,1.0,5.0,7.4
+2026,12,Week 12 Sunday,Deebo Samuel,receptions,2.5,3.0,—,0.05,0.1,51,0.1,51,4,OVER,draftkings -114,2026-12-02T12:37:31,6.0,win,0.98,2.5,-114.0,draftkings,0.0,5.0,2.6
+2026,12,Week 12 Sunday,Zach Charbonnet,rush yds,52.5,53.5,—,-0.13,-4.0,50,0.0,50,-8,UNDER,draftkings -112,2026-12-02T12:37:31,58.0,loss,1.14,53.5,-112.0,draftkings,2.0,5.0,48.5
+2026,12,Week 12 Sunday,Christian McCaffrey,rush yds,52.0,49.4,—,-0.23,-7.2,50,0.0,50,-14,UNDER,draftkings -112,2026-12-02T12:37:31,55.0,loss,0.82,52.5,-112.0,draftkings,1.0,5.0,44.8
+2026,12,Week 12 Sunday,George Kittle,rec yds,44.5,52.5,—,0.01,0.3,50,-0.1,50,1,OVER,fanduel -113,2026-12-02T12:37:31,55.0,win,0.81,44.5,-113.0,fanduel,0.0,5.0,44.8
+2026,12,Week 12 Sunday,Jadarian Price,rush yds,26.5,33.6,—,-0.16,-4.0,50,-0.3,50,-15,UNDER,fanduel -113,2026-12-02T12:37:31,27.0,loss,0.86,27.5,-115.0,draftkings,2.0,5.0,22.5
+2026,12,Week 12 Sunday,Deshaun Watson,pass TD,1.5,0.7,strong,-0.65,-0.8,65,2.0,63,-51,UNDER,draftkings -180,2026-12-02T12:37:31,1.0,win,0.99,1.5,-180.0,draftkings,0.0,5.0,0.7
+2026,12,Week 12 Sunday,Harold Fannin Jr.,receptions,4.5,4.1,solid,-0.42,-1.0,60,10.9,49,-21,UNDER,fanduel -108,2026-12-02T12:37:31,6.0,loss,1.06,4.5,-108.0,fanduel,0.0,5.0,3.5
+2026,12,Week 12 Sunday,Deshaun Watson,pass yds,204.5,238.8,solid,0.4,31.6,59,9.3,50,15,OVER,draftkings -113,2026-12-02T12:37:31,270.0,win,0.99,204.5,-113.0,draftkings,0.0,5.0,236.1
+2026,12,Week 12 Sunday,Fernando Mendoza,pass yds,182.0,198.2,solid,0.4,31.3,59,9.2,50,17,OVER,draftkings -112,2026-12-02T12:37:31,174.0,loss,0.93,181.5,-113.0,fanduel,1.0,5.0,213.3
+2026,12,Week 12 Sunday,Jerry Jeudy,receptions,2.5,2.1,solid,-0.43,-0.8,60,6.7,53,-31,UNDER,fanduel -130,2026-12-02T12:37:31,5.0,loss,1.13,2.5,-130.0,fanduel,0.0,5.0,1.7
+2026,12,Week 12 Sunday,Fernando Mendoza,pass TD,0.5,1.0,solid,0.48,0.5,61,0.7,60,100,OVER,draftkings -178,2026-12-02T12:37:31,1.0,win,0.93,0.5,-178.0,draftkings,0.0,5.0,1.0
+2026,12,Week 12 Sunday,Quinshon Judkins,receptions,1.5,2.2,lean,0.25,0.4,56,13.4,43,26,OVER,draftkings +125,2026-12-02T12:37:31,2.0,win,1.03,1.5,125.0,draftkings,0.0,5.0,1.9
+2026,12,Week 12 Sunday,Jalen Nailor,receptions,1.5,2.1,lean,0.17,0.3,54,8.6,45,17,OVER,draftkings +108,2026-12-02T12:37:31,0.0,loss,0.89,1.5,108.0,draftkings,0.0,5.0,1.8
+2026,12,Week 12 Sunday,Ashton Jeanty,rush yds,43.0,40.6,lean,-0.54,-15.9,56,6.2,50,-37,UNDER,draftkings -112,2026-12-02T12:37:31,42.0,win,0.88,43.5,-112.0,draftkings,1.0,5.0,27.1
+2026,12,Week 12 Sunday,Dylan Sampson,receptions,3.0,2.9,lean,-0.27,-0.5,56,5.8,50,-17,UNDER,draftkings +126,2026-12-02T12:37:31,3.0,push,1.08,3.5,-172.0,fanduel,1.0,5.0,2.5
+2026,12,Week 12 Sunday,Jerry Jeudy,rec yds,28.5,30.4,lean,-0.23,-5.9,55,5.6,50,-21,UNDER,draftkings -110,2026-12-02T12:37:31,70.0,loss,1.13,28.5,-110.0,draftkings,0.0,5.0,22.6
+2026,12,Week 12 Sunday,Jalen Nailor,rec yds,15.5,26.3,lean,0.19,4.1,55,5.0,50,26,OVER,draftkings -108,2026-12-02T12:37:31,0.0,loss,0.89,15.5,-108.0,draftkings,0.0,5.0,19.6
+2026,12,Week 12 Sunday,Harold Fannin Jr.,rec yds,50.0,50.8,lean,-0.2,-6.6,55,4.5,50,-13,UNDER,fanduel -113,2026-12-02T12:37:31,52.0,loss,1.06,50.5,-115.0,draftkings,1.0,5.0,43.4
+2026,12,Week 12 Sunday,Quinshon Judkins,rush yds,63.0,51.5,lean,-0.47,-16.3,55,4.4,50,-26,UNDER,fanduel -113,2026-12-02T12:37:31,42.0,win,1.03,64.5,-114.0,draftkings,3.0,5.0,46.7
+2026,12,Week 12 Sunday,Quinshon Judkins,rec yds,7.5,16.6,lean,0.18,3.4,54,4.0,50,45,OVER,fanduel -113,2026-12-02T12:37:31,24.0,win,1.03,7.5,-113.0,fanduel,0.0,5.0,10.9
+2026,12,Week 12 Sunday,Malachi Corley,receptions,0.5,0.6,—,0.0,0.0,50,4.2,46,0,UNDER,fanduel +104,2026-12-02T12:37:31,0.0,win,0.87,0.5,104.0,fanduel,0.0,5.0,0.5
+2026,12,Week 12 Sunday,Ashton Jeanty,receptions,3.5,3.9,—,-0.08,-0.2,52,3.6,48,-4,UNDER,fanduel -102,2026-12-02T12:37:31,3.0,win,0.88,3.5,-102.0,fanduel,0.0,5.0,3.3
+2026,12,Week 12 Sunday,Michael Mayer,rec yds,27.0,31.6,—,-0.14,-3.5,53,3.4,50,-13,UNDER,draftkings -111,2026-12-02T12:37:31,73.0,loss,1.15,27.5,-113.0,fanduel,1.0,5.0,23.5
+2026,12,Week 12 Sunday,KC Concepcion,receptions,4.0,4.3,—,-0.13,-0.3,53,3.0,50,-7,UNDER,draftkings +120,2026-12-02T12:37:31,5.0,loss,1.16,4.5,-160.0,fanduel,1.0,5.0,3.7
+2026,12,Week 12 Sunday,Dylan Sampson,rec yds,20.5,23.7,—,-0.12,-2.8,53,2.5,50,-14,UNDER,fanduel -113,2026-12-02T12:37:31,20.0,win,1.08,20.5,-113.0,fanduel,0.0,5.0,17.7
+2026,12,Week 12 Sunday,Ashton Jeanty,rec yds,31.5,38.3,—,-0.11,-3.0,53,2.2,50,-9,UNDER,fanduel -113,2026-12-02T12:37:31,66.0,loss,0.88,32.5,-113.0,fanduel,2.0,5.0,28.5
+2026,12,Week 12 Sunday,Fernando Mendoza,rush yds,21.5,16.7,—,-0.35,-8.3,52,1.8,50,-39,UNDER,draftkings -112,2026-12-02T12:37:31,10.0,win,0.93,21.5,-112.0,draftkings,0.0,5.0,13.2
+2026,12,Week 12 Sunday,KC Concepcion,rec yds,46.5,52.1,—,-0.06,-2.0,52,1.6,50,-4,UNDER,draftkings -111,2026-12-02T12:37:31,62.0,loss,1.16,47.5,-113.0,fanduel,2.0,5.0,44.5
+2026,12,Week 12 Sunday,Deshaun Watson,rush yds,26.0,27.6,—,-0.31,-7.6,51,1.1,50,-29,UNDER,draftkings -108,2026-12-02T12:37:31,26.0,push,0.99,26.5,-113.0,fanduel,1.0,5.0,18.4
+2026,12,Week 12 Sunday,Tylan Wallace,rec yds,5.5,9.7,—,0.05,0.9,51,1.1,50,15,OVER,fanduel -113,2026-12-02T12:37:31,42.0,win,1.14,5.5,-113.0,fanduel,0.0,5.0,6.4
+2026,12,Week 12 Sunday,Tre Tucker,rec yds,30.5,40.4,—,-0.02,-0.4,50,0.7,50,-1,UNDER,draftkings -109,2026-12-02T12:37:31,24.0,win,1.11,31.5,-113.0,fanduel,2.0,5.0,30.1
+2026,12,Week 12 Sunday,Mike Washington Jr.,rush yds,31.0,34.6,—,-0.3,-7.9,51,0.7,50,-25,UNDER,draftkings -111,2026-12-02T12:37:31,19.0,win,1.13,31.5,-111.0,draftkings,1.0,5.0,23.1
+2026,12,Week 12 Sunday,Jack Bech,rec yds,27.5,36.6,—,-0.01,-0.3,50,0.2,50,-1,UNDER,draftkings -112,2026-12-02T12:37:31,3.0,win,0.91,28.5,-112.0,draftkings,2.0,5.0,27.2
+2026,12,Week 12 Sunday,Dylan Sampson,rush yds,19.5,22.6,—,-0.19,-4.4,50,0.0,50,-23,UNDER,draftkings -112,2026-12-02T12:37:31,11.0,win,1.08,19.5,-112.0,draftkings,0.0,5.0,15.1
+2026,12,Week 12 Sunday,Tre Tucker,receptions,2.5,2.7,—,-0.08,-0.2,52,-3.3,55,-6,UNDER,draftkings -141,2026-12-02T12:37:31,1.0,win,1.11,2.5,-141.0,draftkings,0.0,5.0,2.3
+2026,12,Week 12 Sunday,Tylan Wallace,receptions,0.5,0.8,—,0.14,0.2,53,-4.8,58,38,OVER,fanduel -166,2026-12-02T12:37:31,3.0,win,1.14,0.5,-166.0,fanduel,0.0,5.0,0.7
+2026,12,Week 12 Sunday,Michael Mayer,receptions,2.5,3.2,—,0.12,0.2,53,-6.7,60,8,OVER,draftkings -159,2026-12-02T12:37:31,5.0,win,1.15,2.5,-159.0,draftkings,0.0,5.0,2.7
+2026,12,Week 12 Sunday,Jack Bech,receptions,2.5,3.1,—,0.07,0.1,52,-6.8,59,5,OVER,draftkings -166,2026-12-02T12:37:31,1.0,loss,0.91,2.5,-166.0,draftkings,0.0,5.0,2.6
+2026,12,Week 12 Monday,Bucky Irving,receptions,3.0,2.3,strong,-0.54,-1.0,62,11.0,51,-34,UNDER,draftkings +130,2026-12-02T12:37:31,2.0,win,0.91,3.5,-192.0,fanduel,1.0,5.0,2.0
+2026,12,Week 12 Monday,Jalen Coker,receptions,3.5,3.3,solid,-0.34,-0.7,58,11.5,46,-19,UNDER,fanduel +104,2026-12-02T12:37:31,6.0,loss,1.15,3.5,104.0,fanduel,0.0,5.0,2.8
+2026,12,Week 12 Monday,Tez Johnson,rec yds,11.0,25.9,solid,0.41,8.3,60,9.6,50,75,OVER,draftkings -112,2026-12-02T12:37:31,23.0,win,0.83,10.5,-113.0,fanduel,1.0,5.0,19.3
+2026,12,Week 12 Monday,John Metchie III,rec yds,8.5,21.9,solid,0.41,7.8,60,9.4,50,92,OVER,draftkings -113,2026-12-02T12:37:31,5.0,loss,0.85,8.5,-113.0,draftkings,0.0,5.0,16.3
+2026,12,Week 12 Monday,Bucky Irving,rec yds,17.0,14.5,solid,-0.34,-7.5,58,8.1,50,-44,UNDER,draftkings -111,2026-12-02T12:37:31,13.0,win,0.91,17.5,-111.0,draftkings,1.0,5.0,9.5
+2026,12,Week 12 Monday,Jalen Coker,rec yds,45.5,41.7,solid,-0.31,-9.9,57,7.3,50,-22,UNDER,draftkings -113,2026-12-02T12:37:31,162.0,loss,1.15,45.5,-113.0,draftkings,0.0,5.0,35.6
+2026,12,Week 12 Monday,Bryce Young,pass TD,1.5,1.3,solid,-0.4,-0.5,59,4.1,55,-31,UNDER,draftkings -136,2026-12-02T12:37:31,2.0,loss,0.99,1.5,-136.0,draftkings,0.0,5.0,1.0
+2026,12,Week 12 Monday,Chris Godwin,receptions,2.5,3.6,solid,0.32,0.6,57,3.2,54,23,OVER,fanduel -132,2026-12-02T12:37:31,5.0,win,1.04,2.5,-132.0,fanduel,0.0,5.0,3.1
+2026,12,Week 12 Monday,Baker Mayfield,pass TD,1.5,1.1,solid,-0.32,-0.4,57,-1.9,59,-25,UNDER,draftkings -157,2026-12-02T12:37:31,1.0,win,1.16,1.5,-157.0,draftkings,0.0,5.0,1.1
+2026,12,Week 12 Monday,Chuba Hubbard,receptions,2.5,2.5,lean,-0.2,-0.4,55,11.9,43,-14,UNDER,fanduel +120,2026-12-02T12:37:31,4.0,loss,0.85,2.5,120.0,fanduel,0.0,5.0,2.1
+2026,12,Week 12 Monday,Tetairoa McMillan,receptions,4.5,4.6,lean,-0.23,-0.5,55,9.6,46,-11,UNDER,fanduel +108,2026-12-02T12:37:31,6.0,loss,1.07,4.5,108.0,fanduel,0.0,5.0,4.0
+2026,12,Week 12 Monday,Cade Otton,receptions,2.5,2.5,lean,-0.19,-0.3,55,8.4,46,-14,UNDER,fanduel +106,2026-12-02T12:37:31,5.0,loss,1.12,2.5,106.0,fanduel,0.0,5.0,2.2
+2026,12,Week 12 Monday,Chuba Hubbard,rec yds,18.5,20.5,lean,-0.23,-5.1,55,5.8,50,-28,UNDER,draftkings -108,2026-12-02T12:37:31,22.0,loss,0.85,18.5,-108.0,draftkings,0.0,5.0,13.4
+2026,12,Week 12 Monday,Tetairoa McMillan,rec yds,56.0,58.4,lean,-0.18,-6.1,54,4.4,50,-11,UNDER,draftkings -110,2026-12-02T12:37:31,77.0,loss,1.07,56.5,-113.0,fanduel,1.0,5.0,49.9
+2026,12,Week 12 Monday,Cade Otton,rec yds,25.0,26.9,lean,-0.2,-5.0,55,4.4,50,-20,UNDER,fanduel -113,2026-12-02T12:37:31,60.0,loss,1.12,25.5,-113.0,fanduel,1.0,5.0,20.0
+2026,12,Week 12 Monday,Kenny Gainwell,receptions,2.5,2.5,lean,-0.19,-0.3,54,-0.4,55,-13,UNDER,draftkings -135,2026-12-02T12:37:31,4.0,loss,0.85,2.5,-135.0,draftkings,0.0,5.0,2.2
+2026,12,Week 12 Monday,Tommy Tremble,receptions,2.5,2.5,lean,-0.19,-0.3,54,-2.8,57,-13,UNDER,draftkings -145,2026-12-02T12:37:31,1.0,win,0.92,2.5,-145.0,draftkings,0.0,5.0,2.2
+2026,12,Week 12 Monday,John Metchie III,receptions,1.5,1.9,—,0.04,0.1,51,14.3,37,4,OVER,draftkings +160,2026-12-02T12:37:31,1.0,loss,0.85,1.5,160.0,draftkings,0.0,5.0,1.6
+2026,12,Week 12 Monday,Mitchell Evans,receptions,1.5,1.8,—,0.01,0.0,50,8.4,42,1,OVER,fanduel +130,2026-12-02T12:37:31,3.0,win,0.89,1.5,130.0,fanduel,0.0,5.0,1.5
+2026,12,Week 12 Monday,Kenny Gainwell,rec yds,17.0,21.4,—,-0.14,-3.0,53,3.3,50,-18,UNDER,draftkings -112,2026-12-02T12:37:31,23.0,loss,0.85,17.5,-112.0,draftkings,1.0,5.0,14.0
+2026,12,Week 12 Monday,Mitchell Evans,rec yds,10.0,19.2,—,0.13,2.6,53,2.5,51,26,OVER,fanduel -113,2026-12-02T12:37:31,19.0,win,0.89,9.5,-119.0,draftkings,1.0,5.0,12.6
+2026,12,Week 12 Monday,Darren Waller,rec yds,28.5,34.6,—,-0.11,-2.8,53,2.4,50,-10,UNDER,fanduel -113,2026-12-02T12:37:31,14.0,win,0.96,28.5,-113.0,fanduel,0.0,5.0,25.7
+2026,12,Week 12 Monday,Chris Godwin,rec yds,25.5,37.1,—,0.08,2.1,52,2.0,50,8,OVER,draftkings -112,2026-12-02T12:37:31,39.0,win,1.04,25.5,-112.0,draftkings,0.0,5.0,27.6
+2026,12,Week 12 Monday,Bryce Young,rush yds,5.5,3.8,—,-0.13,-2.5,50,1.8,48,-45,UNDER,draftkings -104,2026-12-02T12:37:31,0.0,win,0.99,5.5,-104.0,draftkings,0.0,5.0,3.0
+2026,12,Week 12 Monday,Emeka Egbuka,rec yds,39.5,43.5,—,-0.08,-2.4,52,1.6,50,-6,UNDER,fanduel -113,2026-12-02T12:37:31,74.0,loss,1.14,41.5,-115.0,draftkings,4.0,5.0,37.1
+2026,12,Week 12 Monday,Ted Hurst III,rec yds,24.0,29.9,—,-0.07,-1.7,52,1.4,50,-7,UNDER,fanduel -113,2026-12-02T12:37:31,46.0,loss,0.95,24.5,-115.0,draftkings,1.0,5.0,22.3
+2026,12,Week 12 Monday,Baker Mayfield,pass yds,203.0,184.4,—,-0.06,-4.5,51,1.3,50,-2,UNDER,draftkings -113,2026-12-02T12:37:31,323.0,loss,1.16,203.5,-113.0,fanduel,1.0,5.0,198.5
+2026,12,Week 12 Monday,Trevor Etienne,rush yds,7.5,9.9,—,0.02,0.3,50,1.2,49,5,OVER,draftkings -103,2026-12-02T12:37:31,-3.0,loss,1.17,7.5,-103.0,draftkings,0.0,5.0,7.8
+2026,12,Week 12 Monday,Bryce Young,pass yds,236.5,246.7,—,0.04,3.4,51,1.0,50,1,OVER,draftkings -112,2026-12-02T12:37:31,304.0,win,0.99,235.5,-113.0,fanduel,2.0,5.0,239.9
+2026,12,Week 12 Monday,Tommy Tremble,rec yds,21.5,27.6,—,-0.04,-0.9,51,0.9,50,-4,UNDER,draftkings -112,2026-12-02T12:37:31,5.0,win,0.92,21.5,-112.0,draftkings,0.0,5.0,20.6
+2026,12,Week 12 Monday,Emeka Egbuka,receptions,3.5,3.8,—,-0.08,-0.2,52,0.9,51,-5,UNDER,fanduel -118,2026-12-02T12:37:31,7.0,loss,1.14,3.5,-118.0,fanduel,0.0,5.0,3.3
+2026,12,Week 12 Monday,Darren Waller,receptions,2.5,2.7,—,-0.08,-0.2,52,0.2,52,-6,UNDER,fanduel -122,2026-12-02T12:37:31,1.0,win,0.96,2.5,-122.0,fanduel,0.0,5.0,2.3
+2026,12,Week 12 Monday,Kenny Gainwell,rush yds,22.5,26.0,—,-0.22,-5.1,50,0.1,50,-23,UNDER,draftkings -111,2026-12-02T12:37:31,0.0,win,0.85,22.5,-111.0,draftkings,0.0,5.0,17.4
+2026,12,Week 12 Monday,Chuba Hubbard,rush yds,66.0,75.3,—,0.06,2.3,50,0.0,50,3,OVER,draftkings -112,2026-12-02T12:37:31,198.0,win,0.85,65.5,-113.0,fanduel,1.0,5.0,68.3
+2026,12,Week 12 Monday,Bucky Irving,rush yds,84.0,80.4,—,-0.28,-11.1,50,-0.1,50,-13,UNDER,draftkings -113,2026-12-02T12:37:31,144.0,loss,0.91,85.5,-113.0,draftkings,3.0,5.0,72.9
+2026,12,Week 12 Monday,Baker Mayfield,rush yds,16.0,20.2,—,-0.0,-0.1,50,-0.1,50,0,UNDER,draftkings -113,2026-12-02T12:37:31,20.0,loss,1.16,16.5,-113.0,draftkings,1.0,5.0,15.9
+2026,12,Week 12 Monday,Ted Hurst III,receptions,1.5,2.0,—,0.13,0.2,53,-6.4,59,13,OVER,draftkings -168,2026-12-02T12:37:31,3.0,win,0.95,1.5,-168.0,draftkings,0.0,5.0,1.7
+2026,12,Week 12 Monday,Tez Johnson,receptions,1.5,1.7,—,-0.06,-0.1,51,-14.6,66,-6,UNDER,fanduel -235,2026-12-02T12:37:31,1.0,win,0.83,1.5,-235.0,fanduel,0.0,5.0,1.4
