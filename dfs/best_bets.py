@@ -83,7 +83,9 @@ def load_model(path: Path = MODEL_PATH) -> dict:
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
-def in_rule(market: str, under_price: float, z_model: float | None, rule: dict, line: float | None = None) -> bool:
+def in_rule(market: str, under_price: float, z_model: float | None, rule: dict, line: float | None = None,
+            vac_tgt: float | None = None) -> bool:
+    """`vac_tgt`: the share of the team's targets that teammates listed Out / Doubtful take with them (None = unknown, treated as nobody out)."""
     if market not in rule["markets"] or under_price is None or z_model is None or z_model != z_model:
         return False
     if line is not None:
@@ -91,6 +93,9 @@ def in_rule(market: str, under_price: float, z_model: float | None, rule: dict, 
             return False
         if market in rule.get("max_line", {}) and float(line) > rule["max_line"][market]:
             return False
+    cap = rule.get("max_vac_tgt", {}).get(market)
+    if cap is not None and vac_tgt is not None and vac_tgt == vac_tgt and float(vac_tgt) > cap:
+        return False
     return rule["price_lo"] <= float(under_price) <= rule["price_hi"] and rule["z_lo"] <= float(z_model) < rule["z_hi"]
 
 
@@ -238,6 +243,21 @@ def _kickoff_et(commence: str) -> str:
     return t.strftime("%a %m/%d %I:%M %p ET").replace(" 0", " ")
 
 
+def refresh_injuries(season: int, say=print) -> bool:
+    """Re-download this season's nflverse injury report before scoring, so a pull made after Friday's report knows who is Out or Doubtful
+    (the teammates-out limit and the 'out:' context read it). Keeps the cached file if the download fails."""
+    from matchup_model.opp import data as D
+    dest = D.CACHE / f"injuries_{season}.parquet"
+    tmp = dest.with_suffix(".tmp")
+    ok = bool(D._download(f"{D._REL}/injuries/injuries_{season}.parquet", tmp))
+    if ok:
+        tmp.replace(dest)
+    elif tmp.exists():
+        tmp.unlink()
+    say(f"injury report {'refreshed' if ok else 'NOT refreshed, using the cached file'}: {dest.name}")
+    return ok
+
+
 def score(season: int, week: int, model: dict, say=print) -> tuple[list[dict], dict]:
     """Every DraftKings prop in the rule's markets from the saved pull, with our projection, the calibrated probability and context."""
     from dfs import historical_lines as HL
@@ -285,14 +305,15 @@ def score(season: int, week: int, model: dict, say=print) -> tuple[list[dict], d
                          "market": market, "side": "under", "line": point, "price": up, "over_price": op,
                          "fd_line": float(fd["point"]) if fd else None, "fd_under_price": int(fd["under_price"]) if fd else None,
                          "p_market": pm, "p_model": p, "ev": p * american_to_decimal(up) - 1, "our_proj": None if o is None else o.get("our proj"),
-                         "our_med": our_med, "z_model": z, "in_rule": in_rule(market, up, z, model["rule"], line=point), "ctx": _ctx_fields(c)})
+                         "our_med": our_med, "z_model": z, "in_rule": in_rule(market, up, z, model["rule"], line=point, vac_tgt=c.get("vac_tgt")),
+                         "ctx": _ctx_fields(c)})
     meta = {"lines_pulled_at": _fmt_ts(min(pulled)) if pulled else "?", "n_lines": len(rows), "n_games": len(files)}
     say(f"scored {len(rows)} DraftKings props from {len(files)} games; {sum(r['in_rule'] for r in rows)} clear the rule")
     return rows, meta
 
 
 def _ctx_fields(c: dict) -> dict:
-    keep = ("L3", "season_avg", "n_prior", "hit5", "opp_rank", "opp_allow", "team_total", "spread_fav", "teammates_out", "own_status", "pos")
+    keep = ("L3", "season_avg", "n_prior", "hit5", "opp_rank", "opp_allow", "team_total", "spread_fav", "teammates_out", "vac_tgt", "own_status", "pos")
     out = {}
     for k in keep:
         v = c.get(k)
@@ -420,6 +441,8 @@ def main(argv: list[str]) -> int:
     if "--no-pull" not in argv:
         meta = pull(season, week, floor=floor)
         meta = {"credits_spent": meta["spent"], "balance": meta["balance"]}
+    if "--no-refresh" not in argv:
+        refresh_injuries(season)
     rows, m2 = score(season, week, model)
     out = build(season, week, model, rows, {**meta, **m2}, weekend_only="--all-games" not in argv)
     week_path(week).write_text(json.dumps(out, indent=1, default=float), encoding="utf-8")

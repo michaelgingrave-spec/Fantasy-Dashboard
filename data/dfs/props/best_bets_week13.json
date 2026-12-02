@@ -5,10 +5,10 @@
   "lines_pulled_at": "Wed Dec 2, 12:59 PM ET",
   "n_lines": 265,
   "n_games": 14,
-  "generated_at": "Wed Dec 2, 1:02 PM ET"
+  "generated_at": "Wed Dec 2, 2:59 PM ET"
  },
  "rule": {
-  "text": "UNDER only, in receptions / receiving yards (lines 16+) / rushing yards (lines up to 50.5); DraftKings under price -149 to -105; and the app's projection (median) below DraftKings' line by 0 to 0.5 outcome SDs.",
+  "text": "UNDER only, in receptions / receiving yards (lines 16+) / rushing yards (lines up to 50.5); DraftKings under price -149 to -105; the app's projection (median) below DraftKings' line by 0 to 0.5 outcome SDs; and no receptions UNDER when teammates listed Out / Doubtful take more than 8% of the team's targets with them.",
   "markets": [
    "rec yds",
    "receptions",
@@ -24,6 +24,9 @@
   },
   "max_line": {
    "rush yds": 50.5
+  },
+  "max_vac_tgt": {
+   "receptions": 0.08
   }
  },
  "singles": [
@@ -58,6 +61,7 @@
     "team_total": 16.5,
     "spread_fav": -9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -95,6 +99,7 @@
     "team_total": 20.0,
     "spread_fav": -2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -132,6 +137,7 @@
     "team_total": 22.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -169,6 +175,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -206,6 +213,7 @@
     "team_total": 26.0,
     "spread_fav": 9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -243,6 +251,7 @@
     "team_total": 19.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -280,6 +289,7 @@
     "team_total": 20.0,
     "spread_fav": -2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -317,6 +327,7 @@
     "team_total": 26.5,
     "spread_fav": 16.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -354,6 +365,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -391,6 +403,7 @@
     "team_total": 20.5,
     "spread_fav": 2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -428,6 +441,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -465,6 +479,7 @@
     "team_total": 29.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -502,6 +517,7 @@
     "team_total": 26.0,
     "spread_fav": 9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -539,6 +555,7 @@
     "team_total": 22.5,
     "spread_fav": 2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -576,6 +593,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -613,6 +631,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -650,6 +669,7 @@
     "team_total": 20.5,
     "spread_fav": 2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -687,6 +707,7 @@
     "team_total": 29.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -724,6 +745,7 @@
     "team_total": 21.5,
     "spread_fav": 4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -761,6 +783,7 @@
     "team_total": 22.5,
     "spread_fav": 2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -798,6 +821,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -835,6 +859,7 @@
     "team_total": 19.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -872,6 +897,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -909,6 +935,7 @@
     "team_total": 20.0,
     "spread_fav": -4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -946,6 +973,7 @@
     "team_total": 24.5,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -983,6 +1011,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -1020,6 +1049,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -1057,6 +1087,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -1094,6 +1125,7 @@
     "team_total": 24.5,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -1131,6 +1163,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -1168,6 +1201,7 @@
     "team_total": 26.0,
     "spread_fav": 9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -1205,6 +1239,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -1242,6 +1277,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -1279,6 +1315,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -1316,6 +1353,7 @@
     "team_total": 18.0,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -1353,6 +1391,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -1390,6 +1429,7 @@
     "team_total": 22.5,
     "spread_fav": 2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -1427,6 +1467,7 @@
     "team_total": 22.5,
     "spread_fav": 2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -1464,6 +1505,7 @@
     "team_total": 22.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -1501,6 +1543,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -1538,6 +1581,7 @@
     "team_total": 18.0,
     "spread_fav": -2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -1575,6 +1619,7 @@
     "team_total": 26.0,
     "spread_fav": 9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -1612,6 +1657,7 @@
     "team_total": 16.5,
     "spread_fav": -9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -1649,6 +1695,7 @@
     "team_total": 26.5,
     "spread_fav": 16.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -1686,6 +1733,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -1723,6 +1771,7 @@
     "team_total": 30.0,
     "spread_fav": 5.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -1760,6 +1809,7 @@
     "team_total": 20.0,
     "spread_fav": -4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -1797,6 +1847,7 @@
     "team_total": 19.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -1834,6 +1885,7 @@
     "team_total": 24.5,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -1871,6 +1923,7 @@
     "team_total": 24.5,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -1908,6 +1961,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -1945,6 +1999,7 @@
     "team_total": 30.0,
     "spread_fav": 5.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -1982,6 +2037,7 @@
     "team_total": 21.5,
     "spread_fav": 4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -2019,6 +2075,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -2056,6 +2113,7 @@
     "team_total": 26.0,
     "spread_fav": 9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -2093,6 +2151,7 @@
     "team_total": 16.5,
     "spread_fav": -9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -2130,6 +2189,7 @@
     "team_total": 19.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -2167,6 +2227,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -2204,6 +2265,7 @@
     "team_total": 20.0,
     "spread_fav": -2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -2241,6 +2303,7 @@
     "team_total": 20.0,
     "spread_fav": -4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -2278,6 +2341,7 @@
     "team_total": 18.0,
     "spread_fav": -2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -2315,6 +2379,7 @@
     "team_total": 24.5,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -2352,6 +2417,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -2389,6 +2455,7 @@
     "team_total": 24.5,
     "spread_fav": 4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -2426,6 +2493,7 @@
     "team_total": 30.0,
     "spread_fav": 5.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -2463,6 +2531,7 @@
     "team_total": 22.5,
     "spread_fav": 2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -2500,6 +2569,7 @@
     "team_total": 20.0,
     "spread_fav": -2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -2537,6 +2607,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -2574,6 +2645,7 @@
     "team_total": 20.5,
     "spread_fav": 2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -2611,6 +2683,7 @@
     "team_total": 26.5,
     "spread_fav": 16.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -2648,6 +2721,7 @@
     "team_total": 24.5,
     "spread_fav": -5.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -2685,6 +2759,7 @@
     "team_total": 21.0,
     "spread_fav": -3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -2722,6 +2797,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -2759,6 +2835,7 @@
     "team_total": 29.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -2796,6 +2873,7 @@
     "team_total": 22.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -2833,6 +2911,7 @@
     "team_total": 29.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -2870,6 +2949,7 @@
     "team_total": 20.5,
     "spread_fav": 2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -2907,6 +2987,7 @@
     "team_total": 26.0,
     "spread_fav": 9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -2944,6 +3025,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -2981,6 +3063,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -3018,6 +3101,7 @@
     "team_total": 30.0,
     "spread_fav": 5.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -3055,6 +3139,7 @@
     "team_total": 24.5,
     "spread_fav": -5.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -3092,6 +3177,7 @@
     "team_total": 21.5,
     "spread_fav": 4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -3129,6 +3215,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -3166,6 +3253,7 @@
     "team_total": 29.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -3203,6 +3291,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -3240,6 +3329,7 @@
     "team_total": 30.0,
     "spread_fav": 5.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -3277,6 +3367,7 @@
     "team_total": 21.5,
     "spread_fav": 4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -3314,6 +3405,7 @@
     "team_total": 26.5,
     "spread_fav": 16.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -3351,6 +3443,7 @@
     "team_total": 21.5,
     "spread_fav": 4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -3388,6 +3481,7 @@
     "team_total": 22.5,
     "spread_fav": 2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -3425,6 +3519,7 @@
     "team_total": 18.0,
     "spread_fav": -2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -3462,6 +3557,7 @@
     "team_total": 26.0,
     "spread_fav": 9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -3499,6 +3595,7 @@
     "team_total": 20.0,
     "spread_fav": -2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -3536,6 +3633,7 @@
     "team_total": 10.0,
     "spread_fav": -16.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -3573,6 +3671,7 @@
     "team_total": 26.5,
     "spread_fav": 16.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -3610,6 +3709,7 @@
     "team_total": 26.5,
     "spread_fav": 16.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -3649,6 +3749,7 @@
     "team_total": 21.0,
     "spread_fav": -3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -3687,6 +3788,7 @@
     "team_total": 18.0,
     "spread_fav": -2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -3725,6 +3827,7 @@
     "team_total": 24.5,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -3763,6 +3866,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -3801,6 +3905,7 @@
     "team_total": 26.0,
     "spread_fav": 9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -3839,6 +3944,7 @@
     "team_total": 16.5,
     "spread_fav": -9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -3877,6 +3983,7 @@
     "team_total": 24.5,
     "spread_fav": 4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -3915,6 +4022,7 @@
     "team_total": 20.0,
     "spread_fav": -4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -3953,6 +4061,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -3991,6 +4100,7 @@
     "team_total": 18.0,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -4029,6 +4139,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -4067,6 +4178,7 @@
     "team_total": 24.5,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -4105,6 +4217,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -4143,6 +4256,7 @@
     "team_total": 24.5,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -4181,6 +4295,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -4219,6 +4334,7 @@
     "team_total": 19.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -4257,6 +4373,7 @@
     "team_total": 29.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -4295,6 +4412,7 @@
     "team_total": 20.5,
     "spread_fav": 2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "QB"
    },
@@ -4333,6 +4451,7 @@
     "team_total": 26.5,
     "spread_fav": 16.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -4371,6 +4490,7 @@
     "team_total": 10.0,
     "spread_fav": -16.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -4409,6 +4529,7 @@
     "team_total": 26.5,
     "spread_fav": 16.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -4447,6 +4568,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -4485,6 +4607,7 @@
     "team_total": 29.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -4523,6 +4646,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -4561,6 +4685,7 @@
     "team_total": 30.0,
     "spread_fav": 5.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -4599,6 +4724,7 @@
     "team_total": 21.5,
     "spread_fav": 4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -4637,6 +4763,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -4675,6 +4802,7 @@
     "team_total": 18.0,
     "spread_fav": -2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -4713,6 +4841,7 @@
     "team_total": 26.0,
     "spread_fav": 9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -4751,6 +4880,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -4789,6 +4919,7 @@
     "team_total": 29.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -4827,6 +4958,7 @@
     "team_total": 22.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -4865,6 +4997,7 @@
     "team_total": 29.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -4903,6 +5036,7 @@
     "team_total": 20.5,
     "spread_fav": 2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -4941,6 +5075,7 @@
     "team_total": 26.0,
     "spread_fav": 9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -4979,6 +5114,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5017,6 +5153,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -5055,6 +5192,7 @@
     "team_total": 30.0,
     "spread_fav": 5.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5093,6 +5231,7 @@
     "team_total": 24.5,
     "spread_fav": -5.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -5131,6 +5270,7 @@
     "team_total": 21.5,
     "spread_fav": 4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5169,6 +5309,7 @@
     "team_total": 26.5,
     "spread_fav": 16.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5207,6 +5348,7 @@
     "team_total": 21.5,
     "spread_fav": 4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5245,6 +5387,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5283,6 +5426,7 @@
     "team_total": 20.5,
     "spread_fav": 2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5321,6 +5465,7 @@
     "team_total": 26.5,
     "spread_fav": 16.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5359,6 +5504,7 @@
     "team_total": 24.5,
     "spread_fav": -5.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5397,6 +5543,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -5435,6 +5582,7 @@
     "team_total": 20.0,
     "spread_fav": -4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -5473,6 +5621,7 @@
     "team_total": 19.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5511,6 +5660,7 @@
     "team_total": 24.5,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5549,6 +5699,7 @@
     "team_total": 24.5,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -5587,6 +5738,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -5625,6 +5777,7 @@
     "team_total": 30.0,
     "spread_fav": 5.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -5663,6 +5816,7 @@
     "team_total": 21.5,
     "spread_fav": 4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5701,6 +5855,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5739,6 +5894,7 @@
     "team_total": 22.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5777,6 +5933,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5815,6 +5972,7 @@
     "team_total": 18.0,
     "spread_fav": -2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -5853,6 +6011,7 @@
     "team_total": 26.0,
     "spread_fav": 9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5891,6 +6050,7 @@
     "team_total": 16.5,
     "spread_fav": -9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -5929,6 +6089,7 @@
     "team_total": 26.5,
     "spread_fav": 16.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -5967,6 +6128,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6005,6 +6167,7 @@
     "team_total": 30.0,
     "spread_fav": 5.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6043,6 +6206,7 @@
     "team_total": 30.0,
     "spread_fav": 5.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -6081,6 +6245,7 @@
     "team_total": 26.0,
     "spread_fav": 9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6119,6 +6284,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6157,6 +6323,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -6195,6 +6362,7 @@
     "team_total": 19.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6233,6 +6401,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -6271,6 +6440,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6309,6 +6479,7 @@
     "team_total": 20.0,
     "spread_fav": -4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -6347,6 +6518,7 @@
     "team_total": 24.5,
     "spread_fav": 3.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -6385,6 +6557,7 @@
     "team_total": 21.5,
     "spread_fav": 4.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6423,6 +6596,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6461,6 +6635,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6499,6 +6674,7 @@
     "team_total": 26.0,
     "spread_fav": 9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -6537,6 +6713,7 @@
     "team_total": 29.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6575,6 +6752,7 @@
     "team_total": 20.5,
     "spread_fav": 2.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6613,6 +6791,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -6651,6 +6830,7 @@
     "team_total": 19.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6689,6 +6869,7 @@
     "team_total": 26.5,
     "spread_fav": 16.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6727,6 +6908,7 @@
     "team_total": 25.0,
     "spread_fav": 6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "RB"
    },
@@ -6765,6 +6947,7 @@
     "team_total": 26.0,
     "spread_fav": 9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6803,6 +6986,7 @@
     "team_total": 18.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6841,6 +7025,7 @@
     "team_total": 22.5,
     "spread_fav": -6.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "WR"
    },
@@ -6879,6 +7064,7 @@
     "team_total": 16.5,
     "spread_fav": -9.5,
     "teammates_out": "",
+    "vac_tgt": 0.0,
     "own_status": "",
     "pos": "TE"
    },
@@ -6921,6 +7107,7 @@
       "team_total": 16.5,
       "spread_fav": -9.5,
       "teammates_out": "",
+      "vac_tgt": 0.0,
       "own_status": "",
       "pos": "TE"
      },
@@ -6968,6 +7155,7 @@
       "team_total": 21.0,
       "spread_fav": -3.5,
       "teammates_out": "",
+      "vac_tgt": 0.0,
       "own_status": "",
       "pos": "QB"
      },
@@ -7006,6 +7194,7 @@
       "team_total": 18.0,
       "spread_fav": -2.5,
       "teammates_out": "",
+      "vac_tgt": 0.0,
       "own_status": "",
       "pos": "RB"
      },
@@ -7053,6 +7242,7 @@
       "team_total": 29.0,
       "spread_fav": 6.5,
       "teammates_out": "",
+      "vac_tgt": 0.0,
       "own_status": "",
       "pos": "WR"
      },
@@ -7091,6 +7281,7 @@
       "team_total": 20.5,
       "spread_fav": 2.5,
       "teammates_out": "",
+      "vac_tgt": 0.0,
       "own_status": "",
       "pos": "WR"
      },
@@ -7129,6 +7320,7 @@
       "team_total": 18.5,
       "spread_fav": -6.5,
       "teammates_out": "",
+      "vac_tgt": 0.0,
       "own_status": "",
       "pos": "TE"
      },
@@ -7167,6 +7359,7 @@
       "team_total": 19.5,
       "spread_fav": -6.5,
       "teammates_out": "",
+      "vac_tgt": 0.0,
       "own_status": "",
       "pos": "WR"
      },
@@ -7205,6 +7398,7 @@
       "team_total": 26.5,
       "spread_fav": 16.5,
       "teammates_out": "",
+      "vac_tgt": 0.0,
       "own_status": "",
       "pos": "WR"
      },
@@ -7243,6 +7437,7 @@
       "team_total": 26.0,
       "spread_fav": 9.5,
       "teammates_out": "",
+      "vac_tgt": 0.0,
       "own_status": "",
       "pos": "WR"
      },
@@ -7281,6 +7476,7 @@
       "team_total": 18.5,
       "spread_fav": -6.5,
       "teammates_out": "",
+      "vac_tgt": 0.0,
       "own_status": "",
       "pos": "WR"
      },
@@ -7301,24 +7497,24 @@
   "table": [
    {
     "Test": "The rule, 2026 weeks 6-12 (out of sample for the price part)",
-    "Bets": 881,
-    "Win %": 60.0,
-    "95% range": "56.8-63.2",
-    "Return at DK price %": 11.1
+    "Bets": 807,
+    "Win %": 60.5,
+    "95% range": "57.1-63.8",
+    "Return at DK price %": 12.3
    },
    {
     "Test": "Price window alone, 2025",
-    "Bets": 3388,
-    "Win %": 56.1,
-    "95% range": "54.4-57.7",
-    "Return at DK price %": 4.4
+    "Bets": 3116,
+    "Win %": 55.9,
+    "95% range": "54.2-57.7",
+    "Return at DK price %": 4.5
    },
    {
     "Test": "Price window alone, 2026",
-    "Bets": 1850,
-    "Win %": 57.0,
-    "95% range": "54.7-59.2",
-    "Return at DK price %": 5.9
+    "Bets": 1724,
+    "Win %": 57.2,
+    "95% range": "54.8-59.5",
+    "Return at DK price %": 6.6
    }
   ]
  }

@@ -56,7 +56,10 @@ OUT_STATUS = {"Out", "Doubtful"}
 RULE = {"markets": CORE, "side": "under", "price_lo": -149, "price_hi": -105, "z_lo": -0.5, "z_hi": 0.0,
         # added after looking at both seasons (so not independently tested): UNDERs on fringe receivers' tiny yardage lines and on lead backs'
         # big rushing lines did not beat their prices in either season (report section 4)
-        "min_line": {"rec yds": 16.0}, "max_line": {"rush yds": 50.5}}
+        "min_line": {"rec yds": 16.0}, "max_line": {"rush yds": 50.5},
+        # added 2026-12-02 (report section 4b): a receptions UNDER loses most of its edge when teammates listed Out / Doubtful take more than 8% of
+        # the team's targets with them (2025 +4.9 vs +8.8 pts over the price, 2026 +0.7 vs +11.2); receiving and rushing yards show no such drop
+        "max_vac_tgt": {"receptions": 0.08}}
 
 
 def canon(t) -> str:
@@ -380,13 +383,16 @@ def attach_model(d: pd.DataFrame) -> pd.DataFrame:
     return x
 
 
-def in_rule(df: pd.DataFrame, rule: dict = RULE, need_model: bool = True, line_limits: bool = True) -> pd.Series:
+def in_rule(df: pd.DataFrame, rule: dict = RULE, need_model: bool = True, line_limits: bool = True, vac_limit: bool = True) -> pd.Series:
     keep = df["market"].isin(rule["markets"]) & df["under_price"].between(rule["price_lo"], rule["price_hi"])
     if line_limits:
         for m, lo in rule.get("min_line", {}).items():
             keep &= ~((df["market"] == m) & (df["point"] < lo))
         for m, hi in rule.get("max_line", {}).items():
             keep &= ~((df["market"] == m) & (df["point"] > hi))
+    if vac_limit and "vac_tgt" in df.columns:
+        for m, cap in rule.get("max_vac_tgt", {}).items():
+            keep &= ~((df["market"] == m) & (df["vac_tgt"].fillna(0.0) > cap))
     if need_model:
         keep &= (df["z_model"] < rule["z_hi"]) & (df["z_model"] >= rule["z_lo"])
     return keep
@@ -432,10 +438,20 @@ def run(cached: bool = False) -> dict:
     res["by_price"] = {f"{b}|{s}": summ(g) for (b, s), g in d.groupby(["prb", "season"], observed=True)}
     x = attach_model(d)
     res["rule_no_model"] = {s: summ(d[(d["season"] == s) & in_rule(d, need_model=False)]) for s in (2025, 2026)}
-    res["rule_no_model_no_limits"] = {s: summ(d[(d["season"] == s) & in_rule(d, need_model=False, line_limits=False)]) for s in (2025, 2026)}
+    res["rule_no_model_no_limits"] = {s: summ(d[(d["season"] == s) & in_rule(d, need_model=False, line_limits=False, vac_limit=False)]) for s in (2025, 2026)}
+    # receptions UNDERs in the price window, split by the share of team targets that teammates listed Out / Doubtful take with them
+    cap = RULE["max_vac_tgt"]["receptions"]
+    rec = d[in_rule(d, need_model=False, vac_limit=False) & (d["market"] == "receptions")]
+    res["vac"] = {s: {"kept": summ(rec[(rec["season"] == s) & (rec["vac_tgt"].fillna(0) <= cap)]),
+                      "skipped": summ(rec[(rec["season"] == s) & (rec["vac_tgt"].fillna(0) > cap)]),
+                      "edge_kept": 100 * float((lambda g: g["under_win"].mean() - g["p_under_mkt"].mean())(rec[(rec["season"] == s) & (rec["vac_tgt"].fillna(0) <= cap)])),
+                      "edge_skipped": 100 * float((lambda g: g["under_win"].mean() - g["p_under_mkt"].mean())(rec[(rec["season"] == s) & (rec["vac_tgt"].fillna(0) > cap)]))}
+                  for s in (2025, 2026)}
     r2 = x[in_rule(x)]
     res["rule"] = {"all": summ(r2), "v4 (weeks 6-9)": summ(r2[r2["model_ver"] == 4]), "v5 (weeks 10-12)": summ(r2[r2["model_ver"] == 5]),
                    "without the line limits": summ(x[in_rule(x, line_limits=False)]),
+                   "without the teammates-out limit": summ(x[in_rule(x, vac_limit=False)]),
+                   "skipped by the teammates-out limit": summ(x[in_rule(x, vac_limit=False) & ~in_rule(x)]),
                    "model disagrees": summ(x[in_rule(x, need_model=False) & ~in_rule(x)]),
                    "weeks": {int(w): summ(g) for w, g in r2.groupby("week")},
                    "markets": {m: summ(g) for m, g in r2.groupby("market")}}
@@ -447,7 +463,8 @@ def run(cached: bool = False) -> dict:
                                    for b, g in sel.groupby(pd.cut(sel["p_cal"], [0, .55, .58, .61, 1], labels=["<55", "55-58", "58-61", "61+"]), observed=True)}}
     model = {"version": 1, "fitted": res["built"], "rule": RULE,
              "rule_text": ("UNDER only, in receptions / receiving yards (lines 16+) / rushing yards (lines up to 50.5); DraftKings under price -149 to -105; "
-                           "and the app's projection (median) below DraftKings' line by 0 to 0.5 outcome SDs."),
+                           "the app's projection (median) below DraftKings' line by 0 to 0.5 outcome SDs; and no receptions UNDER when teammates "
+                           "listed Out / Doubtful take more than 8% of the team's targets with them."),
              "coef": coefs, "evidence": {"rule": res["rule"]["all"], "rule_no_model": res["rule_no_model"]}}
     MODEL_PATH.write_text(json.dumps(model, indent=1, default=float), encoding="utf-8")
     REPORT_PATH.write_text(report(res), encoding="utf-8")
@@ -498,7 +515,16 @@ def report(res: dict) -> str:
     for s, v in res["rule_no_model"].items():
         lines.append(f"- Price part alone (with the line limits), {s}: {_f(v)}; without the line limits {_f(res['rule_no_model_no_limits'][s])}")
     r = res["rule"]
-    lines += [f"- With the projection filter, 2026 weeks 6-12: {_f(r['all'])} (without the line limits {_f(r['without the line limits'])})",
+    lines += ["", "### 4b. Teammates out (added 2026-12-02)", "",
+              "Receptions UNDERs in the price window, split by the share of the team's targets that teammates listed Out or Doubtful take with them "
+              f"(over {100 * RULE['max_vac_tgt']['receptions']:.0f}% = skipped). The cut-off was read off 2025 (anything from 5% to 12% gives the same "
+              "split there) and 2026 repeated the direction. Receiving and rushing yards UNDERs show no such drop (logistic per 10 points of vacated "
+              "share: receptions -3.1 pts of P(under) [-6.0, -0.3] over both seasons; rec yds -0.2, rush yds +0.9, both inside noise). Our projection is "
+              "not biased on these players; the book simply stops shading the over when a teammate is out.", ""]
+    for s, v in res["vac"].items():
+        lines.append(f"- {s}: kept {_f(v['kept'])} ({v['edge_kept']:+.1f} pts over the price); skipped {_f(v['skipped'])} ({v['edge_skipped']:+.1f} pts)")
+    lines += ["", f"- With the projection filter, 2026 weeks 6-12: {_f(r['all'])} (without the line limits {_f(r['without the line limits'])}; "
+              f"without the teammates-out limit {_f(r['without the teammates-out limit'])}; the bets it skips {_f(r['skipped by the teammates-out limit'])})",
               f"  - v4 weeks 6-9: {_f(r['v4 (weeks 6-9)'])}; v5 weeks 10-12: {_f(r['v5 (weeks 10-12)'])}",
               f"  - same price window where the projection disagrees: {_f(r['model disagrees'])}",
               "  - week by week: " + "; ".join(f"wk{w} {v['win']:.0f}% ({v['n']})" for w, v in r["weeks"].items()),

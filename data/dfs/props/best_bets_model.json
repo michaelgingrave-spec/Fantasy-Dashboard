@@ -1,6 +1,6 @@
 {
  "version": 1,
- "fitted": "2026-12-02 18:01 UTC",
+ "fitted": "2026-12-02 19:58 UTC",
  "rule": {
   "markets": [
    "rec yds",
@@ -17,9 +17,12 @@
   },
   "max_line": {
    "rush yds": 50.5
+  },
+  "max_vac_tgt": {
+   "receptions": 0.08
   }
  },
- "rule_text": "UNDER only, in receptions / receiving yards (lines 16+) / rushing yards (lines up to 50.5); DraftKings under price -149 to -105; and the app's projection (median) below DraftKings' line by 0 to 0.5 outcome SDs.",
+ "rule_text": "UNDER only, in receptions / receiving yards (lines 16+) / rushing yards (lines up to 50.5); DraftKings under price -149 to -105; the app's projection (median) below DraftKings' line by 0 to 0.5 outcome SDs; and no receptions UNDER when teammates listed Out / Doubtful take more than 8% of the team's targets with them.",
  "coef": {
   "const": 0.05470173164828411,
   "x_mkt": 0.9327762806245677,
@@ -30,28 +33,28 @@
  },
  "evidence": {
   "rule": {
-   "n": 881,
-   "win": 60.04540295119183,
-   "lo": 56.774141782118384,
-   "hi": 63.22943851971191,
-   "roi": 11.100190666015376,
-   "med_price": -114
+   "n": 807,
+   "win": 60.470879801734824,
+   "lo": 57.05563635554572,
+   "hi": 63.78690551699757,
+   "roi": 12.332421822285866,
+   "med_price": -113
   },
   "rule_no_model": {
    "2025": {
-    "n": 3388,
-    "win": 56.08028335301063,
-    "lo": 54.40316464670939,
-    "hi": 57.74362900072981,
-    "roi": 4.372443409296789,
+    "n": 3116,
+    "win": 55.93709884467266,
+    "lo": 54.18765992873317,
+    "hi": 57.67191653181535,
+    "roi": 4.489277319776752,
     "med_price": -113
    },
    "2026": {
-    "n": 1850,
-    "win": 56.97297297297297,
-    "lo": 54.704627718016,
-    "hi": 59.21241891638901,
-    "roi": 5.866756828765474,
+    "n": 1724,
+    "win": 57.19257540603249,
+    "lo": 54.84342826801048,
+    "hi": 59.509739290867614,
+    "roi": 6.6160143614593325,
     "med_price": -113
    }
   }

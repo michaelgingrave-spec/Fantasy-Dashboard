@@ -64,6 +64,16 @@ def test_rule_edges():
     assert BB.in_rule("receptions", -120, -0.2, limited, line=1.5)
 
 
+def test_rule_skips_receptions_when_teammates_out_free_up_targets():
+    rule = {**RULE, "max_vac_tgt": {"receptions": 0.08}}
+    assert BB.in_rule("receptions", -120, -0.2, rule, line=2.5, vac_tgt=0.0)
+    assert BB.in_rule("receptions", -120, -0.2, rule, line=2.5, vac_tgt=0.08)        # at the cut-off: kept
+    assert not BB.in_rule("receptions", -120, -0.2, rule, line=2.5, vac_tgt=0.15)    # a starter out: skipped
+    assert BB.in_rule("receptions", -120, -0.2, rule, line=2.5, vac_tgt=None)        # unknown = nobody out
+    assert BB.in_rule("rec yds", -120, -0.2, rule, line=40.5, vac_tgt=0.30)          # yards markets are not limited
+    assert BB.in_rule("rush yds", -120, -0.2, rule, line=40.5, vac_tgt=0.30)
+
+
 def test_probability_moves_with_the_price_and_the_projection():
     lo = BB.p_under(0.50, -0.2, "receptions", COEF)
     hi = BB.p_under(0.58, -0.2, "receptions", COEF)
