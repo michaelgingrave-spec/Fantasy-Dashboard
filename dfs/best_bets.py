@@ -1,17 +1,20 @@
 """Recommended bets: score every DraftKings player prop with the audited rule, keep the ones that clear it, and build the weekend tickets.
 
-    python -m dfs.best_bets                  # the current week: pull DraftKings + FanDuel lines (1 credit per market per game), score, pick, save
+    python -m dfs.best_bets                  # the current week: pull ten books' lines (1 credit per market per game), score, pick, save
     python -m dfs.best_bets 13 --no-pull     # re-score the last saved pull without buying anything
     python -m dfs.best_bets 13 --floor=5000  # never let the Odds API balance fall below this (default 5,000)
+    python -m dfs.best_bets --grade 13       # after the week: grade the singles, the tickets and the forward-check rows
 
 Writes data/dfs/props/best_bets_week{N}.json, which the "Recommended Bets" screen (dfs/best_bets_view.py) reads. The rule and the calibration come from
 data/dfs/props/best_bets_model.json, written by `python -m matchup_model.opp.best_bets_study` (the audit; its findings are in
-matchup_model/best_bets_report.md). Nothing here needs scikit-learn, and the screen only uses the light helpers at the top (loading a saved week,
-parlay arithmetic), so the deployed app needs no Odds API key.
+matchup_model/best_bets_report.md). Nothing here needs scikit-learn, and the screen only uses the light helpers at the top (loading saved weeks,
+parlay arithmetic, the live record), so the deployed app needs no Odds API key.
 
 The rule (see the report): UNDER only, in receptions / receiving yards / rushing yards, DraftKings under price -149 to -105, and the app's
 projection (median) below DraftKings' line by 0 to 0.5 outcome SDs. Recent form, the matchup, the game environment and injuries are shown per bet
-as context; none of them improved on the closing price out of sample, so they do not move the probability.
+as context; none of them improved on the closing price out of sample, so they do not move the probability. Bets are on DraftKings; the other
+nine books (same credits) give the consensus shown beside each bet, and the game forecast gives the weather flag. Neither moves the win chance:
+both are forward checks registered in FORWARD (the 2026-12-02 research, matchup_model/research/ds_projection_tests/README.md rounds 4-5).
 """
 from __future__ import annotations
 
@@ -29,6 +32,24 @@ PULL_DIR = DATA / ".cache" / "best_bets"            # raw Odds API payloads of e
 DEFAULT_FLOOR = 5_000
 PULL_MARKETS = ["player_receptions", "player_reception_yds", "player_rush_yds"]
 TIERS = ((0.61, "A"), (0.58, "B"), (0.0, "C"))
+
+# Live tracking and the forward checks, registered 2026-12-02 before any week-13 result (README round 5).
+FORWARD_START_WEEK = 13
+FORWARD = {
+    "live": "Every recommended single from week 13 on, graded, with 95% ranges that stay valid however often they are checked "
+            "(confidence sequences). Confirmed if the return's range is above 0; pause the rule and re-audit if it is below 0; "
+            "the 55% bar is met when the win rate's range is above 55%.",
+    "weather": "Receiving UNDERs (rec yds, receptions) inside the rule's price part, in outdoor games whose last forecast saved before "
+               "kickoff (at the pull; re-checked hourly 10 AM-2 PM ET on Sundays) is windy (12.6+ mph average over the game window) or wet "
+               "(0.05+ in), against the rest; weeks 13-18. Passes if their edge over the price beats the rest's by 3+ pts with a 95% "
+               "interval (games resampled) above 0.",
+    "consensus": "Rule price-part UNDERs where the other books (moved to DraftKings' number) give the UNDER a higher chance than DraftKings' "
+                 "own price, against the rest; weeks 13-18. Same bar as the weather check.",
+}
+CS_ALPHA = 0.05
+CS_PLAN_N = 500             # the bet count the always-valid range is tuned to be tightest at (about a season and a half of singles)
+PLAN_DECIMAL = 1.885        # a -113 price, the rule's typical one: a bet's return ranges over 1.885 units (-1 to +0.885)
+SAME_GAME_CORR = 0.03       # results of bets in one game after the price: +0.019 same team, +0.009 opposite teams (2025-26), rounded up
 
 
 def week_path(week: int) -> Path:
@@ -88,11 +109,10 @@ def is_big_dog(spread_fav: float | None, rule: dict) -> bool:
     return ("dog_spread" in rule and spread_fav is not None and spread_fav == spread_fav and float(spread_fav) <= rule["dog_spread"])
 
 
-def in_rule(market: str, under_price: float, z_model: float | None, rule: dict, line: float | None = None,
-            vac_tgt: float | None = None, spread_fav: float | None = None) -> bool:
-    """`vac_tgt`: the share of the team's targets that teammates listed Out / Doubtful take with them (None = unknown, treated as nobody out).
-    `spread_fav`: the player's team's point spread, positive = favored; a big underdog does not need the projection to agree (it still needs one)."""
-    if market not in rule["markets"] or under_price is None or z_model is None or z_model != z_model:
+def in_price_part(market: str, under_price: float | None, rule: dict, line: float | None = None, vac_tgt: float | None = None) -> bool:
+    """The rule without the projection: market, DraftKings' price window, the line limits and the teammates-out limit. This is the
+    population of the forward checks (and of the audit's price-only rows)."""
+    if market not in rule["markets"] or under_price is None:
         return False
     if line is not None:
         if market in rule.get("min_line", {}) and float(line) < rule["min_line"][market]:
@@ -102,8 +122,16 @@ def in_rule(market: str, under_price: float, z_model: float | None, rule: dict, 
     cap = rule.get("max_vac_tgt", {}).get(market)
     if cap is not None and vac_tgt is not None and vac_tgt == vac_tgt and float(vac_tgt) > cap:
         return False
-    agrees = rule["z_lo"] <= float(z_model) < rule["z_hi"] or is_big_dog(spread_fav, rule)
-    return rule["price_lo"] <= float(under_price) <= rule["price_hi"] and agrees
+    return rule["price_lo"] <= float(under_price) <= rule["price_hi"]
+
+
+def in_rule(market: str, under_price: float, z_model: float | None, rule: dict, line: float | None = None,
+            vac_tgt: float | None = None, spread_fav: float | None = None) -> bool:
+    """`vac_tgt`: the share of the team's targets that teammates listed Out / Doubtful take with them (None = unknown, treated as nobody out).
+    `spread_fav`: the player's team's point spread, positive = favored; a big underdog does not need the projection to agree (it still needs one)."""
+    if z_model is None or z_model != z_model or not in_price_part(market, under_price, rule, line=line, vac_tgt=vac_tgt):
+        return False
+    return rule["z_lo"] <= float(z_model) < rule["z_hi"] or is_big_dog(spread_fav, rule)
 
 
 def p_under(p_market: float, z_model: float | None, market: str, coef: dict, big_dog: bool = False) -> float:
@@ -115,6 +143,136 @@ def p_under(p_market: float, z_model: float | None, market: str, coef: dict, big
     s = (coef["const"] + coef["x_mkt"] * math.log(p / (1 - p)) + coef["agree"] * agree + coef["strong_under"] * strong
          + coef["m_rec"] * (market == "receptions") + coef["m_rush"] * (market == "rush yds") + coef.get("big_dog", 0.0) * float(big_dog))
     return 1 / (1 + math.exp(-s))
+
+
+def consensus_under(dk_point: float, others: list[tuple[str, float, float, float]], sigma: float) -> dict:
+    """What the other books say about DraftKings' UNDER: each book's no-vig chance at its own main line, moved to DraftKings' number with a
+    normal step of the outcome SD, averaged on the log-odds scale (Kaunitz, Zhong & Kreiner 2017 bet against such a consensus). `others`:
+    (book, point, over price, under price). Pinnacle, the sharpest book, is also given on its own. Context only: at the close it did not
+    predict results better than DraftKings' own price (2026 weeks 6-12, README round 5)."""
+    from statistics import NormalDist
+    nd = NormalDist()
+    los, pin = [], None
+    for book, point, op, up in others:
+        p = min(max(no_vig_under(op, up), 1e-6), 1 - 1e-6)
+        q = min(max(nd.cdf(nd.inv_cdf(p) + (float(dk_point) - float(point)) / sigma), 1e-4), 1 - 1e-4)
+        los.append(math.log(q / (1 - q)))
+        if book == "pinnacle":
+            pin = q
+    if not los:
+        return {"p_cons": None, "n_books": 0, "p_pin": None}
+    m = sum(los) / len(los)
+    return {"p_cons": 1 / (1 + math.exp(-m)), "n_books": len(los), "p_pin": pin}
+
+
+# ------------------------------------------------------------------ live tracking (light: reads the saved week files only)
+def _rho(plan_v: float, alpha: float) -> float:
+    """The normal mixture's tuning constant that makes the range tightest when the summed variance reaches `plan_v` (fixed point of the
+    first-order condition; about 0.12 x plan_v at alpha = 0.05)."""
+    r = 0.12
+    for _ in range(60):
+        r = 1 / (math.log((1 + r) / r) - 2 * math.log(alpha))
+    return r * plan_v
+
+
+def confidence_sequence(xs: list[float], ranges: list[float], plan_range: float, groups: list | None = None, corr: float = 0.0,
+                        alpha: float = CS_ALPHA, plan_n: int = CS_PLAN_N) -> dict:
+    """The mean of bounded outcomes with a range that holds with probability 1 - alpha at every look at once: a confidence sequence
+    (Robbins' normal mixture; Howard, Ramdas, McAuliffe & Sekhon 2021, Annals of Statistics). Checking a live record every week with ordinary
+    95% intervals finds a 'significant' streak far more than 5% of the time; this range does not, so it can be looked at as often as wanted.
+
+    `ranges`: each outcome's max minus min, known before the game (a bounded outcome is sub-Gaussian with variance range^2 / 4). `groups` and
+    `corr`: outcomes in one group (game) move together with this correlation, which widens the range. Tuned to be tightest at `plan_n`
+    outcomes of `plan_range` each."""
+    n = len(xs)
+    if n == 0:
+        return {"n": 0, "mean": None, "lo": None, "hi": None}
+    sd = [r / 2 for r in ranges]
+    v = sum(s * s for s in sd)
+    if groups is not None and corr:
+        by: dict = {}
+        for s, g in zip(sd, groups):
+            by.setdefault(g, []).append(s)
+        v += corr * sum(sum(b) ** 2 - sum(s * s for s in b) for b in by.values())
+    rho = _rho(plan_n * (plan_range / 2) ** 2, alpha)
+    half = math.sqrt((v + rho) * math.log((v + rho) / (rho * alpha ** 2))) / n
+    mean = sum(xs) / n
+    return {"n": n, "mean": mean, "lo": mean - half, "hi": mean + half}
+
+
+def _graded(weeks: list[int] | None, key: str, start_week: int) -> list[tuple[int, dict]]:
+    out = []
+    for w in (saved_weeks() if weeks is None else weeks):
+        if w < start_week:
+            continue
+        d = load_week(w)
+        for r in (d or {}).get(key) or []:
+            if r.get("result") in ("win", "loss") and r.get("price") is not None:
+                out.append((w, r))
+    return out
+
+
+def live_record(weeks: list[int] | None = None, start_week: int = FORWARD_START_WEEK) -> dict:
+    """The recommended singles from `start_week` on that have been graded (pushes and voids left out): win rate and return per $1 at the DK
+    price, each with its always-valid 95% range, the status under the rule registered in FORWARD['live'], and a row per week."""
+    bets = _graded(weeks, "singles", start_week)
+    if not bets:
+        return {"n": 0, "weeks": []}
+    win = [1.0 if r["result"] == "win" else 0.0 for _, r in bets]
+    dec = [american_to_decimal(r["price"]) for _, r in bets]
+    profit = [d - 1 if x else -1.0 for d, x in zip(dec, win)]
+    games = [f"{w}|{r.get('game')}" for w, r in bets]
+    cs_win = confidence_sequence(win, [1.0] * len(win), 1.0, games, SAME_GAME_CORR)
+    cs_roi = confidence_sequence(profit, dec, PLAN_DECIMAL, games, SAME_GAME_CORR)
+    if cs_roi["lo"] > 0:
+        status = ("confirmed", "Confirmed: the return's always-valid range is above 0, so the rule beats DraftKings' prices.")
+    elif cs_roi["hi"] < 0:
+        status = ("stop", "Stop: the return's always-valid range is below 0. Pause the rule and re-run the audit.")
+    else:
+        status = ("open", "Not decided yet: the range still includes both a profit and a loss. Keep stakes flat and small; "
+                          "a 10% edge usually takes 800+ bets to confirm.")
+    if cs_win["lo"] > 0.55:
+        bar = "met (the win rate's range is above 55%)"
+    elif cs_win["hi"] < 0.55:
+        bar = "missed (the win rate's range is below 55%)"
+    else:
+        bar = "not decided yet"
+    per_week = []
+    for w in sorted({w for w, _ in bets}):
+        b = [(x, p) for (ww, _), x, p in zip(bets, win, profit) if ww == w]
+        per_week.append({"Week": w, "Bets": len(b), "Won": int(sum(x for x, _ in b)), "Win %": round(100 * sum(x for x, _ in b) / len(b), 1),
+                         "Units won (1 per bet)": round(sum(p for _, p in b), 2)})
+    pm = [r.get("p_model") for _, r in bets if r.get("p_model") is not None]
+    pk = [r.get("p_market") for _, r in bets if r.get("p_market") is not None]
+    return {"n": len(bets), "wins": int(sum(win)), "units": round(sum(profit), 2), "win": cs_win, "roi": cs_roi, "status": status[0],
+            "status_text": status[1], "bar55": bar, "expected_win": sum(pm) / len(pm) if pm else None,
+            "fair_win": sum(pk) / len(pk) if pk else None, "weeks": per_week}
+
+
+def forward_checks(weeks: list[int] | None = None, start_week: int = FORWARD_START_WEEK) -> list[dict]:
+    """The registered forward checks (FORWARD['weather'], FORWARD['consensus']) on the graded price-part rows of each saved week: bets, win
+    rate, the price's fair chance, the edge over it and the return at DraftKings. Descriptive; the pass / fail call is made after week 18
+    with games resampled (README round 5)."""
+    rows = [r for _, r in _graded(weeks, "tracked", start_week)]
+    recv = lambda r: r["market"] in ("rec yds", "receptions")  # noqa: E731
+    flagged = lambda r: bool(r.get("windy") or r.get("wet"))  # noqa: E731
+    has_cons = lambda r: r.get("p_cons") is not None and r.get("p_market") is not None  # noqa: E731
+    groups = [("Weather: receiving UNDERs, forecast windy or wet", lambda r: recv(r) and flagged(r)),
+              ("Weather: receiving UNDERs, the rest", lambda r: recv(r) and not flagged(r)),
+              ("Consensus: other books like the UNDER more than DK", lambda r: has_cons(r) and r["p_cons"] > r["p_market"]),
+              ("Consensus: other books like it less or the same", lambda r: has_cons(r) and r["p_cons"] <= r["p_market"])]
+    out = []
+    for name, f in groups:
+        g = [r for r in rows if f(r)]
+        row = {"Check": name, "Bets": len(g)}
+        if g:
+            w = sum(r["result"] == "win" for r in g) / len(g)
+            fair = sum(r["p_market"] for r in g) / len(g)
+            roi = sum((american_to_decimal(r["price"]) - 1) if r["result"] == "win" else -1.0 for r in g) / len(g)
+            row.update({"Win %": round(100 * w, 1), "Price's fair %": round(100 * fair, 1), "Edge (pts)": round(100 * (w - fair), 1),
+                        "Return at DK %": round(100 * roi, 1)})
+        out.append(row)
+    return out
 
 
 # ------------------------------------------------------------------ parlays
@@ -150,40 +308,67 @@ def _rank_key(objective: str, tgt: float):
 
 
 def build_parlays(pool: list[dict], target_american: int, tol: float = 0.20, max_legs: int = 8, top: int = 3,
-                  beam: int = 400, min_legs: int = 1, objective: str = "chance") -> list[dict]:
+                  min_legs: int = 1, objective: str = "chance", step: float = 0.001) -> list[dict]:
     """Combinations of pool legs whose DraftKings price lands within +-`tol` (relative, on the decimal payout) of `target_american`, at most one
-    leg per game and per player, ranked by `objective` (see OBJECTIVES; the default is the highest model hit chance). Legs on different games
-    are priced by the book as a plain product of their prices, which is what this computes. Beam search on log price, so it stays fast with a
-    pool of 40+ legs and up to ~12 legs."""
-    legs = [l for l in pool if l.get("decimal", 0) > 1.0]
-    if not legs:
+    leg per game (so one per player), ranked by `objective` (see OBJECTIVES; the default is the highest model hit chance). Legs on different
+    games are priced by the book as a plain product of their prices, which is what this computes.
+
+    Exact search: dynamic programming over the games on the log of the payout (in steps of `step`, 0.1%), keeping for every leg count and payout
+    the most likely combination, so the best ticket by any of the three objectives is found, not just a good one (the beam search this replaced
+    missed better tickets, 2026-12-02). Fast for any pool the screen allows (80 legs, 12 legs per ticket, +100000)."""
+    import numpy as np
+    legs = [l for l in pool if l.get("decimal", 0) > 1.0 and (l.get("p_model") or 0) > 0 and l.get("game")]
+    if not legs or max_legs < 1:
         return []
     tgt = american_to_decimal(target_american)
     lo, hi = math.log(tgt * (1 - tol)), math.log(tgt * (1 + tol))
-    states = [(0.0, 0.0, ())]
+    if hi <= 0:
+        return []
+    K = int(max_legs)
+    slack = K * step / 2                              # the most the rounded payouts can drift from the exact one
+    B = int(math.ceil((hi + slack) / step)) + 1
+    by_game: dict = {}
+    for i, l in enumerate(legs):
+        by_game.setdefault(l["game"], []).append(i)
+    lb = [int(round(math.log(l["decimal"]) / step)) for l in legs]
+    lp = [math.log(l["p_model"]) for l in legs]
+    best = np.full((K + 1, B), -np.inf)               # best[k, b]: highest log hit chance with k legs and a log payout of b steps
+    best[0, 0] = 0.0
+    choices = []
+    for idx in by_game.values():
+        new = best.copy()
+        pick = np.full((K + 1, B), -1, dtype=np.int32)
+        for i in idx:                                 # each leg of this game extends the states from before this game: one leg per game
+            d = lb[i]
+            if d >= B:
+                continue
+            cand = np.full((K + 1, B), -np.inf)
+            cand[1:, d:] = best[:-1, :B - d] + lp[i]
+            m = cand > new
+            new[m] = cand[m]
+            pick[m] = i
+        best = new
+        choices.append(pick)
+
+    def rebuild(k: int, b: int) -> tuple:
+        out = []
+        for pick in reversed(choices):
+            i = int(pick[k, b])
+            if i >= 0:
+                out.append(i)
+                k, b = k - 1, b - lb[i]
+        return tuple(sorted(out))
+
+    b_lo = max(0, int(math.floor((lo - slack) / step)))
     found: dict[tuple, dict] = {}
-    for _ in range(max_legs):
-        nxt = []
-        for lp, ld, idx in states:
-            start = idx[-1] + 1 if idx else 0
-            games = {legs[i]["game"] for i in idx}
-            players = {legs[i]["player"] for i in idx}
-            for j in range(start, len(legs)):
-                l = legs[j]
-                if l["game"] in games or l["player"] in players:
-                    continue
-                nld = ld + math.log(l["decimal"])
-                if nld > hi + 1e-9:
-                    continue
-                nidx = idx + (j,)
-                nlp = lp + math.log(max(l["p_model"], 1e-9))
-                nxt.append((nlp, nld, nidx))
-                if len(nidx) >= min_legs and lo - 1e-9 <= nld <= hi + 1e-9:
-                    found[nidx] = ticket([legs[i] for i in nidx])
-        if not nxt:
-            break
-        nxt.sort(key=lambda s: -s[0])
-        states = nxt[:beam]
+    for k in range(max(1, int(min_legs)), K + 1):
+        for b in np.nonzero(np.isfinite(best[k, b_lo:]))[0] + b_lo:
+            idx = rebuild(k, int(b))
+            if idx in found:
+                continue
+            t = ticket([legs[i] for i in idx])
+            if lo - 1e-9 <= math.log(t["decimal"]) <= hi + 1e-9:
+                found[idx] = t
     out = sorted(found.values(), key=_rank_key(objective, tgt))
     kept: list[dict] = []
     for t in out:                                   # options that differ by at least two legs from every better one already kept
@@ -220,8 +405,15 @@ def _week_events(season: int, week: int) -> list[dict]:
     return out
 
 
+def _event_weather(season: int, week: int, e: dict) -> dict:
+    from dfs import weather as WX
+    from matchup_model.opp.best_bets_study import FULL
+    return WX.event_weather(season, week, FULL.get(e["away_team"]), FULL.get(e["home_team"]), e["commence_time"])
+
+
 def pull(season: int, week: int, floor: int = DEFAULT_FLOOR, markets: list[str] | None = None, say=print) -> dict:
-    """Buy this week's DraftKings + FanDuel prop lines for every game not yet kicked off (1 credit per market per game). Refuses to go below `floor`."""
+    """Buy this week's prop lines from ten books (dfs.props.MULTI_BOOKS; up to ten books cost the same as two: 1 credit per market per game)
+    for every game not yet kicked off, and save each game's weather forecast with them (Open-Meteo, free). Refuses to go below `floor`."""
     from dfs import props
     markets = markets or PULL_MARKETS
     events = _week_events(season, week)
@@ -235,9 +427,9 @@ def pull(season: int, week: int, floor: int = DEFAULT_FLOOR, markets: list[str] 
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     saved = []
     for e in events:
-        raw, rem = props.fetch_event_odds(e["id"], markets)
+        raw, rem = props.fetch_event_odds(e["id"], markets, books=props.MULTI_BOOKS)
         f = PULL_DIR / f"{season}_wk{week}_{e['id']}.json"
-        f.write_text(json.dumps({"event": e, "pulled_at": stamp, "odds": raw}), encoding="utf-8")
+        f.write_text(json.dumps({"event": e, "pulled_at": stamp, "odds": raw, "weather": _event_weather(season, week, e)}), encoding="utf-8")
         saved.append(f)
         balance = int(rem) if rem is not None else balance
     say(f"bought {len(saved)} games; balance now {balance}")
@@ -279,11 +471,18 @@ def score(season: int, week: int, model: dict, say=print) -> tuple[list[dict], d
     if not files:
         raise RuntimeError(f"no saved pull for week {week}; run without --no-pull")
     ctx = Context(season)
-    rows, pulled = [], []
+    rows, pulled, books_seen, wx_at = [], [], set(), []
+    now = datetime.now(timezone.utc)
     for f in files:
         blob = json.loads(f.read_text(encoding="utf-8"))
         e, raw = blob["event"], blob["odds"]
         pulled.append(blob["pulled_at"])
+        wx = blob.get("weather")
+        if wx is None and datetime.strptime(e["commence_time"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) > now:
+            wx = _event_weather(season, week, e)          # a pull saved before the weather flag existed: forecast now, keep it with the pull
+            f.write_text(json.dumps({**blob, "weather": wx}), encoding="utf-8")
+        if wx and wx.get("fetched_at"):
+            wx_at.append(wx["fetched_at"])
         edges = edges_from_raw(raw, week)
         ours = {} if edges.empty else {(r["player"], r["market"]): r for r in edges.to_dict("records")}
         books = HL.parse_event_books(raw)
@@ -293,20 +492,27 @@ def score(season: int, week: int, model: dict, say=print) -> tuple[list[dict], d
                 continue
             k = (b["player"], b["market"], b["book"])
             bal = abs(implied(b["over_price"]) - implied(b["under_price"]))
-            if k not in by_key or bal < by_key[k][0]:
+            if k not in by_key or bal < by_key[k][0]:      # each book's main line: its most balanced pair
                 by_key[k] = (bal, b)
+        by_pm: dict = {}
+        for (player, market, book), (_, b) in by_key.items():
+            by_pm.setdefault((player, market), {})[book] = b
+            books_seen.add(book)
         game = f"{e['away_team']} @ {e['home_team']}"
         teams = {FULL.get(e["away_team"]), FULL.get(e["home_team"])}
-        for (player, market, book), (_, b) in by_key.items():
-            if book != "draftkings":
+        for (player, market), bks in by_pm.items():
+            b = bks.get("draftkings")
+            if b is None:
                 continue
-            fd = by_key.get((player, market, "fanduel"), (None, None))[1]
+            fd = bks.get("fanduel")
             point, op, up = float(b["point"]), int(b["over_price"]), int(b["under_price"])
             o = ours.get((player, market))
             our_med = (o.get("our med") if o is not None and o.get("our med") == o.get("our med") else (o.get("our proj") if o is not None else None))
             sig = _sigma(MARKET_COMP[market], point)
             z = (float(our_med) - point) / sig if our_med is not None else None
             pm = no_vig_under(op, up)
+            cons = consensus_under(point, [(bk, float(x["point"]), int(x["over_price"]), int(x["under_price"])) for bk, x in bks.items()
+                                           if bk != "draftkings"], sig)
             nk = normalize_name(player)
             team = ctx.player_team(nk, week, teams)
             opp = (next(iter(teams - {team})) if team in teams else None) if team else None
@@ -318,11 +524,14 @@ def score(season: int, week: int, model: dict, say=print) -> tuple[list[dict], d
                          "market": market, "side": "under", "line": point, "price": up, "over_price": op,
                          "fd_line": float(fd["point"]) if fd else None, "fd_under_price": int(fd["under_price"]) if fd else None,
                          "p_market": pm, "p_model": p, "ev": p * american_to_decimal(up) - 1, "our_proj": None if o is None else o.get("our proj"),
-                         "our_med": our_med, "z_model": z, "big_dog": dog,
+                         "our_med": our_med, "z_model": z, "big_dog": dog, **cons, "wx": wx,
+                         "price_part": in_price_part(market, up, model["rule"], line=point, vac_tgt=c.get("vac_tgt")),
                          "in_rule": in_rule(market, up, z, model["rule"], line=point, vac_tgt=c.get("vac_tgt"), spread_fav=sf),
                          "ctx": _ctx_fields(c)})
-    meta = {"lines_pulled_at": _fmt_ts(min(pulled)) if pulled else "?", "n_lines": len(rows), "n_games": len(files)}
-    say(f"scored {len(rows)} DraftKings props from {len(files)} games; {sum(r['in_rule'] for r in rows)} clear the rule")
+    meta = {"lines_pulled_at": _fmt_ts(min(pulled)) if pulled else "?", "n_lines": len(rows), "n_games": len(files),
+            "books": sorted(books_seen), **({"weather_at": _fmt_ts(max(wx_at))} if wx_at else {})}
+    say(f"scored {len(rows)} DraftKings props from {len(files)} games ({len(books_seen)} books quoted); "
+        f"{sum(r['in_rule'] for r in rows)} clear the rule, {sum(r['price_part'] for r in rows)} in its price part")
     return rows, meta
 
 
@@ -352,17 +561,35 @@ def why(r: dict) -> str:
     if r.get("big_dog"):
         bits.append(f"{r.get('team') or 'his team'} a {abs(float(c['spread_fav'])):g}-pt underdog")
     ctx = []
+    if r.get("p_cons") is not None:
+        ctx.append(f"{r['n_books']} other book{'s say' if r['n_books'] != 1 else ' says'} {100 * r['p_cons']:.0f}% at this number"
+                   + (f" (Pinnacle {100 * r['p_pin']:.0f}%)" if r.get("p_pin") is not None else ""))
     if "L3" in c:
         ctx.append(f"last 3 avg {c['L3']:.1f}" + (f", season {c['season_avg']:.1f}" if "season_avg" in c else ""))
     if "opp_rank" in c and c.get("pos"):
         ctx.append(f"opp #{int(c['opp_rank'])} of 32 vs {c['pos']}s (1 = stingiest)")
     if "team_total" in c:
         ctx.append(f"team total {c['team_total']:.1f}")
+    w = r.get("wx") or {}
+    if w.get("windy") or w.get("wet") or w.get("freezing"):
+        ctx.append("forecast " + ", ".join(t for t, on in ((f"wind {w.get('wind', 0):.0f} mph", w.get("windy")),
+                                                        (f"rain {w.get('rain', 0):.2f} in", w.get("wet")),
+                                                        (f"{w.get('temp', 0):.0f}°F", w.get("freezing"))) if on))
     if c.get("teammates_out"):
         ctx.append(f"out: {c['teammates_out']}")
     if c.get("own_status"):
         ctx.append(f"listed {c['own_status']}")
     return " · ".join(bits) + (" | context: " + "; ".join(ctx) if ctx else "")
+
+
+def _tracked(r: dict) -> dict:
+    """A compact copy of a price-part row for the forward checks (graded after the week)."""
+    w = r.get("wx") or {}
+    rnd = lambda v, k=4: None if v is None else round(float(v), k)  # noqa: E731
+    return {"player": r["player"], "team": r["team"], "game": r["game"], "commence": r["commence"], "market": r["market"], "line": r["line"],
+            "price": r["price"], "p_market": rnd(r["p_market"]), "p_cons": rnd(r.get("p_cons")), "n_books": r.get("n_books", 0),
+            "p_pin": rnd(r.get("p_pin")), "z_model": rnd(r.get("z_model"), 2), "in_rule": r["in_rule"],
+            "windy": bool(w.get("windy")), "wet": bool(w.get("wet")), "outdoor": w.get("outdoor")}
 
 
 def build(season: int, week: int, model: dict, rows: list[dict], meta: dict, weekend_only: bool = True) -> dict:
@@ -386,7 +613,7 @@ def build(season: int, week: int, model: dict, rows: list[dict], meta: dict, wee
         tickets[key] = opts[0] if opts else None
     return {"season": season, "week": week, "meta": {**meta, "generated_at": _fmt_ts(now.strftime("%Y-%m-%dT%H:%M:%SZ"))},
             "rule": {"text": model.get("rule_text", ""), **model["rule"]}, "singles": singles, "pool": [dict(l) for l in pool], "tickets": tickets,
-            "record": record_section(model)}
+            "record": record_section(model), "forward": FORWARD, "tracked": [_tracked(r) for r in rows if r.get("price_part")]}
 
 
 def record_section(model: dict) -> dict:
@@ -422,8 +649,7 @@ def grade(week: int, season: int = 2026) -> dict | None:
     pw = pw[(pw["season"] == season) & (pw["week"] == week)].assign(nk=lambda d: d["player_display_name"].map(normalize_name))
     if pw.empty:
         return None
-    res_by = {}
-    for r in data["singles"]:
+    def settle(r: dict) -> str:
         hit = pw[(pw["nk"] == normalize_name(r["player"])) & (pw["team"] == r["team"])]
         if hit.empty:
             r["result"] = "void"
@@ -431,7 +657,11 @@ def grade(week: int, season: int = 2026) -> dict | None:
             a = float(hit[MARKET_STAT[r["market"]]].iloc[0] or 0)
             r["actual"] = a
             r["result"] = "push" if a == r["line"] else ("win" if a < r["line"] else "loss")
-        res_by[(r["player"], r["market"])] = r["result"]
+        return r["result"]
+
+    res_by = {(r["player"], r["market"]): settle(r) for r in data["singles"]}
+    for r in data.get("tracked") or []:                 # the forward checks' rows (FORWARD)
+        settle(r)
     for t in (data.get("tickets") or {}).values():
         if t:
             outs = [res_by.get((l["player"], l["market"]), "void") for l in t["legs"]]
@@ -446,11 +676,90 @@ def grade(week: int, season: int = 2026) -> dict | None:
     return data.get("graded")
 
 
+def refresh_weather(season: int, week: int, say=print) -> dict:
+    """Re-fetch the forecast of this week's games that have not kicked off, into the saved pull files and the week file. Only the weather
+    and the 'why' text change: the lines, picks, chances and tickets stay as built (a ticket already bet must not change under the user).
+    Free (Open-Meteo); no Odds API credits. Returns {'games': forecasts refreshed, 'changed': games whose screen label changed}."""
+    from dfs import weather as WX
+    data = load_week(week)
+    if data is None:
+        raise RuntimeError(f"no saved week {week}: build it first (python -m dfs.best_bets {week})")
+    now = datetime.now(timezone.utc)
+    fresh, changed = {}, []
+    for f in sorted(PULL_DIR.glob(f"{season}_wk{week}_*.json")):
+        blob = json.loads(f.read_text(encoding="utf-8"))
+        e = blob["event"]
+        if datetime.strptime(e["commence_time"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) <= now:
+            continue                                     # kicked off: its forecast stays the last one saved before kickoff
+        game = f"{e['away_team']} @ {e['home_team']}"
+        old, wx = blob.get("weather"), _event_weather(season, week, e)
+        if wx.get("error") and old and not old.get("error"):
+            say(f"  {game}: forecast failed ({wx['error']}); keeping the one from {old.get('fetched_at')}")
+            continue
+        f.write_text(json.dumps({**blob, "weather": wx}), encoding="utf-8")
+        fresh[game] = wx
+        if WX.label(old) != WX.label(wx):
+            changed.append(f"{game}: {WX.label(old) or 'no flag'} -> {WX.label(wx) or 'no flag'}")
+    legs = list(data.get("singles", [])) + list(data.get("pool", [])) + [l for t in (data.get("tickets") or {}).values() if t for l in t["legs"]]
+    for r in legs:
+        if r.get("game") in fresh:
+            r["wx"] = fresh[r["game"]]
+            r["why"] = why(r)
+    for r in data.get("tracked") or []:
+        w = fresh.get(r.get("game"))
+        if w is not None:
+            r.update(windy=bool(w.get("windy")), wet=bool(w.get("wet")), outdoor=w.get("outdoor"))
+    data.setdefault("meta", {})["weather_at"] = _fmt_ts(now.strftime("%Y-%m-%dT%H:%M:%SZ"))
+    week_path(week).write_text(json.dumps(data, indent=1, default=float), encoding="utf-8")
+    say(f"week {week}: {len(fresh)} forecasts refreshed; screen changes: {'; '.join(changed) if changed else 'none'}")
+    return {"games": len(fresh), "changed": changed}
+
+
+def _git(args: list[str], check: bool = True):
+    import subprocess
+    from dfs.config import ROOT
+    return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, check=check,
+                          creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))     # no console window from the scheduled (windowless) run
+
+
+def push_week_file(week: int, message: str) -> str:
+    """Commit only this week's file and push it, if that is all that would go out: on main, nothing else staged, no other local commits
+    waiting, GitHub not ahead. Anything else is left for the user to sort out (the file stays updated on disk)."""
+    from dfs.config import ROOT
+    rel = week_path(week).relative_to(ROOT).as_posix()
+    if _git(["rev-parse", "--abbrev-ref", "HEAD"]).stdout.strip() != "main":
+        return "not on main: left uncommitted"
+    if _git(["diff", "--cached", "--name-only"]).stdout.strip():
+        return "other files are staged: left uncommitted"
+    _git(["fetch", "--quiet", "origin", "main"])
+    if _git(["rev-list", "--count", "HEAD..origin/main"]).stdout.strip() != "0":
+        return "GitHub has commits this PC does not: left uncommitted (git pull first)"
+    if _git(["rev-list", "--count", "origin/main..HEAD"]).stdout.strip() != "0":
+        return "other local commits are not pushed yet: left uncommitted rather than push them"
+    if _git(["diff", "--quiet", "--", rel], check=False).returncode == 0:
+        return "nothing to commit"
+    _git(["commit", "--quiet", "-m", message, "--", rel])
+    _git(["push", "--quiet", "origin", "HEAD:main"])
+    return "committed + pushed"
+
+
 def main(argv: list[str]) -> int:
+    log = next((a.split("=", 1)[1] for a in argv if a.startswith("--log=")), None)
+    if log:                                              # the scheduled run has no console (pythonw): keep a log instead
+        sys.stdout = sys.stderr = open(log, "a", encoding="utf-8")
+        print(f"\n=== {datetime.now().strftime('%a %Y-%m-%d %H:%M')} {' '.join(argv)}")
     from matchup_model.opp.blend import current_season, current_week
     args = [a for a in argv if not a.startswith("--")]
     week = int(args[0]) if args else current_week()
     season = current_season()
+    if "--weather" in argv:                              # free: the forecast only (scheduled hourly 10 AM-2 PM ET on Sundays)
+        res = refresh_weather(season, week)
+        if "--push" in argv and res["changed"]:
+            print(push_week_file(week, f"Week {week} weather refresh: {'; '.join(res['changed'])}"[:400]))
+        return 0
+    if "--grade" in argv:
+        print(grade(week, season))
+        return 0
     floor = int(next((a.split("=")[1] for a in argv if a.startswith("--floor=")), DEFAULT_FLOOR))
     model = load_model()
     meta = {}
@@ -474,5 +783,6 @@ def main(argv: list[str]) -> int:
 
 
 if __name__ == "__main__":
-    sys.stdout.reconfigure(encoding="utf-8")
+    if sys.stdout is not None:                           # None under pythonw (the scheduled weather refresh)
+        sys.stdout.reconfigure(encoding="utf-8")
     sys.exit(main(sys.argv[1:]))

@@ -1,9 +1,10 @@
 """Recommended Bets screen: only the bets the audited model recommends this week, the weekend's three tickets, and a parlay builder.
 
-Everything shown is read from data/dfs/props/best_bets_week{N}.json, written by `python -m dfs.best_bets` (pull DraftKings + FanDuel lines, score every
-prop, pick, build the tickets). The screen does no betting and no paid pulls; it only reads that file and does parlay arithmetic, so it runs on the
-deployed app without the Odds API key or any heavy library. How the model was chosen, and its out-of-sample record, is in
-matchup_model/best_bets_report.md and in the "Track record" section at the bottom of the screen.
+Everything shown is read from data/dfs/props/best_bets_week{N}.json, written by `python -m dfs.best_bets` (pull ten books' lines, score every
+DraftKings prop, pick, build the tickets; the weather is re-checked hourly 10 AM-2 PM ET on Sundays). The screen does no betting and no paid
+pulls; it only reads those files and does parlay arithmetic, so it runs on the deployed app without the Odds API key or any heavy library. How the
+model was chosen, and its out-of-sample record, is in matchup_model/best_bets_report.md and in the "Track record" section at the bottom of the
+screen, which also follows the live record since week 13 with ranges that stay valid however often they are checked.
 """
 from __future__ import annotations
 
@@ -11,6 +12,18 @@ import pandas as pd
 import streamlit as st
 
 from dfs import best_bets as BB
+from dfs import weather as WX
+
+
+def _pct(x) -> str:
+    return "" if x is None else f"{100 * x:.1f}%"
+
+
+def _cons(r: dict) -> str:
+    p, n = r.get("p_cons"), r.get("n_books")
+    if p is None or p != p:                      # missing, or NaN after a round trip through a DataFrame
+        return ""
+    return f"{100 * p:.0f}% ({int(n) if n == n and n is not None else '?'})"
 
 
 def _fmt_price(p) -> str:
@@ -55,7 +68,8 @@ def render(week: int) -> None:
     meta = data.get("meta", {})
     st.caption(f"Week {data['week']} · lines pulled {meta.get('lines_pulled_at', '?')} · built {meta.get('generated_at', '?')} · "
                f"{meta.get('n_lines', 0)} DraftKings props scored, {len(data.get('singles', []))} recommended. "
-               "Bets are on DraftKings; injury news after the pull is not in these numbers.")
+               "Bets are on DraftKings; injury news after the pull is not in these numbers."
+               + (f" Weather forecast as of {meta['weather_at']} (re-checked hourly 10 AM-2 PM ET on Sundays)." if meta.get("weather_at") else ""))
     rule = data.get("rule", {})
     if rule:
         st.caption(f"Rule: {rule.get('text', '')}")
@@ -79,14 +93,19 @@ def render(week: int) -> None:
     if singles.empty:
         st.info("No prop clears the rule this week (yet).")
     else:
+        recs = singles.to_dict("records")
         show = pd.DataFrame({
             "Bet": singles.apply(_leg_text, axis=1), "Game": singles["game"], "Kickoff": singles.get("kickoff", ""),
             "DK price": singles["price"].map(_fmt_price), "Model %": (100 * singles["p_model"]).round(1),
-            "Market %": (100 * singles["p_market"]).round(1), "Edge (EV %)": (100 * singles["ev"]).round(1),
-            "Confidence": singles.get("tier", ""), "Why": singles.get("why", ""),
+            "Market %": (100 * singles["p_market"]).round(1), "Other books %": [_cons(r) for r in recs],
+            "Weather": [WX.label(r.get("wx") if isinstance(r.get("wx"), dict) else None) for r in recs],
+            "Edge (EV %)": (100 * singles["ev"]).round(1), "Confidence": singles.get("tier", ""), "Why": singles.get("why", ""),
         })
         st.dataframe(show, hide_index=True, width="stretch")
-        st.caption("Model % = this model's chance the bet wins; Market % = DraftKings' own no-vig chance; Edge = expected return per $1 at the DK price.")
+        st.caption("Model % = this model's chance the bet wins; Market % = DraftKings' own no-vig chance; Other books % = the other books' "
+                   "average chance at DraftKings' number (how many books); Weather = the game's forecast when windy (12.6+ mph), wet "
+                   "(0.05+ in) or freezing; Edge = expected return per $1 at the DK price. The other books and the weather are context and "
+                   "forward checks only: neither has earned a place in Model % yet.")
 
     st.subheader("Build a parlay to a target price")
     a, b, c, d, e = st.columns(5)
@@ -110,3 +129,28 @@ def render(week: int) -> None:
         tbl = rec.get("table")
         if tbl:
             st.dataframe(pd.DataFrame(tbl), hide_index=True, width="stretch")
+    _live_section()
+
+
+def _live_section() -> None:
+    st.markdown(f"#### Live record since week {BB.FORWARD_START_WEEK}")
+    live = BB.live_record()
+    if not live.get("n"):
+        st.info(f"No graded week since week {BB.FORWARD_START_WEEK} yet. After each week: `python -m dfs.best_bets --grade <week>`.")
+    else:
+        w, r = live["win"], live["roi"]
+        st.markdown(f"**{live['n']} bets, {live['wins']} won ({_pct(w['mean'])}), {live['units']:+.2f} units** at 1 unit per bet "
+                    f"({100 * r['mean']:+.1f}% per bet). The model expected {_pct(live.get('expected_win'))}; DraftKings' prices "
+                    f"{_pct(live.get('fair_win'))}.")
+        st.markdown(f"95% range that holds however often it is checked: win rate {_pct(max(0.0, w['lo']))} to {_pct(min(1.0, w['hi']))}, "
+                    f"return {100 * r['lo']:+.1f}% to {100 * r['hi']:+.1f}% per bet. The 55% bar: {live['bar55']}.")
+        (st.success if live["status"] == "confirmed" else st.error if live["status"] == "stop" else st.info)(live["status_text"])
+        st.dataframe(pd.DataFrame(live["weeks"]), hide_index=True, width="stretch")
+    checks = BB.forward_checks()
+    if any(c.get("Bets") for c in checks):
+        st.markdown("**Forward checks (registered 2026-12-02, decided after week 18)**")
+        st.dataframe(pd.DataFrame(checks), hide_index=True, width="stretch")
+    st.caption("Why these ranges are wide: a bet that wins 58% of the time at -113 returns about +9% on average, but each bet swings -100% "
+               "to +88%, so a few hundred bets cannot yet tell +9% from 0. The range is a confidence sequence (Howard, Ramdas, McAuliffe & "
+               "Sekhon 2021): unlike an ordinary 95% interval, checking it every week does not raise the false-alarm rate. Rules: "
+               + BB.FORWARD["live"] + " Weather check: " + BB.FORWARD["weather"] + " Consensus check: " + BB.FORWARD["consensus"])

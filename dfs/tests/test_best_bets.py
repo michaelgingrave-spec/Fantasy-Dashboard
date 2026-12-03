@@ -97,6 +97,183 @@ def test_probability_moves_with_the_price_and_the_projection():
     assert BB.tier(0.62) == "A" and BB.tier(0.59) == "B" and BB.tier(0.55) == "C"
 
 
+def _brute_best(pool, target, tol, max_legs, objective, inner):
+    """Every combination with at most one leg per game, by brute force: the best one whose payout sits at least `inner` (log scale) inside
+    the price window."""
+    import itertools
+    tgt = BB.american_to_decimal(target)
+    lo, hi = math.log(tgt * (1 - tol)), math.log(tgt * (1 + tol))
+    games = sorted({l["game"] for l in pool})
+    choices = [[None] + [l for l in pool if l["game"] == g] for g in games]
+    score = {"chance": lambda t: t["p_model"], "bonus": lambda t: t["p_model"] * (t["decimal"] - 1)}[objective]
+    best_inner = None
+    for combo in itertools.product(*choices):
+        legs = [l for l in combo if l is not None]
+        if not 1 <= len(legs) <= max_legs:
+            continue
+        t = BB.ticket(legs)
+        x = math.log(t["decimal"])
+        if lo + inner <= x <= hi - inner and (best_inner is None or score(t) > score(best_inner)):
+            best_inner = t
+    return best_inner, score
+
+
+@pytest.mark.parametrize("seed", range(12))
+def test_parlay_search_is_exact(seed):
+    import random
+    rng = random.Random(seed)
+    legs = []
+    for g in range(9):
+        for k in range(1 + (g % 3 == 0)):                              # three games with two legs to choose from
+            legs.append(_leg(10 * g + k, price=rng.choice([rng.randint(-160, -101), rng.randint(100, 130)]), p=rng.uniform(0.42, 0.66),
+                             game=f"G{g}"))
+    pool = BB.legs_from_records(legs)
+    for target, tol, k in ((300, 0.15, 4), (1000, 0.2, 6), (2500, 0.2, 6)):
+        inner = k * 0.001                                             # payouts this close to the window's edge can round across it
+        for objective, slack in (("chance", 1e-12), ("bonus", 2 * k * 0.001)):
+            best, score = _brute_best(pool, target, tol, k, objective, inner)
+            got = BB.build_parlays(pool, target, tol=tol, max_legs=k, top=1, objective=objective)
+            if best is None:
+                continue
+            assert got, (seed, target, objective)
+            tgt = BB.american_to_decimal(target)
+            assert tgt * (1 - tol) - 1e-9 <= got[0]["decimal"] <= tgt * (1 + tol) + 1e-9
+            assert score(got[0]) >= score(best) * (1 - slack), (seed, target, objective, score(got[0]), score(best))
+
+
+def test_confidence_sequence_formula_and_coverage():
+    np = pytest.importorskip("numpy")
+    cs = BB.confidence_sequence([1.0, 0.0] * 50, [1.0] * 100, plan_range=1.0)
+    rho = BB._rho(BB.CS_PLAN_N * 0.25, 0.05)
+    assert 0.11 * BB.CS_PLAN_N * 0.25 < rho < 0.13 * BB.CS_PLAN_N * 0.25
+    half = math.sqrt((25 + rho) * math.log((25 + rho) / (rho * 0.05 ** 2))) / 100
+    assert math.isclose(cs["mean"], 0.5) and math.isclose(cs["hi"] - cs["mean"], half) and math.isclose(cs["mean"] - cs["lo"], half)
+    wider = BB.confidence_sequence([1.0, 0.0] * 50, [1.0] * 100, plan_range=1.0, groups=[i // 4 for i in range(100)], corr=0.03)
+    assert wider["hi"] - wider["lo"] > cs["hi"] - cs["lo"]
+    assert BB.confidence_sequence([], [], 1.0)["mean"] is None
+    # coverage at every look at once: 400 seasons of 300 bets winning 55%; the range may miss 0.55 at any look in at most ~5% of them
+    rng = np.random.default_rng(7)
+    t = np.arange(1, 301)
+    v = 0.25 * t
+    h = np.sqrt((v + rho) * np.log((v + rho) / (rho * 0.05 ** 2))) / t
+    misses = 0
+    for _ in range(400):
+        m = np.cumsum(rng.random(300) < 0.55) / t
+        misses += bool(np.any(np.abs(m - 0.55) > h))
+    assert misses / 400 <= 0.05
+    one = BB.confidence_sequence(list((rng.random(300) < 0.55).astype(float)), [1.0] * 300, 1.0)
+    assert math.isclose(one["hi"] - one["mean"], h[-1])
+
+
+def test_consensus_moves_other_books_to_dk_number():
+    same = BB.consensus_under(4.5, [("fanduel", 4.5, -105, -125)], sigma=1.4)
+    assert math.isclose(same["p_cons"], BB.no_vig_under(-105, -125), rel_tol=1e-6) and same["n_books"] == 1 and same["p_pin"] is None
+    higher = BB.consensus_under(4.5, [("pinnacle", 5.5, -110, -110)], sigma=1.4)     # 50% to stay under 5.5: under 4.5 is less likely
+    assert higher["p_cons"] < 0.5 and math.isclose(higher["p_pin"], higher["p_cons"], rel_tol=1e-6)
+    lower = BB.consensus_under(4.5, [("betmgm", 3.5, -110, -110)], sigma=1.4)
+    assert lower["p_cons"] > 0.5
+    two = BB.consensus_under(4.5, [("pinnacle", 5.5, -110, -110), ("betmgm", 3.5, -110, -110)], sigma=1.4)
+    assert math.isclose(two["p_cons"], 0.5, abs_tol=1e-6) and two["n_books"] == 2     # symmetric moves cancel on the log-odds scale
+    assert BB.consensus_under(4.5, [], sigma=1.4) == {"p_cons": None, "n_books": 0, "p_pin": None}
+
+
+def test_weather_window_and_flags():
+    from datetime import datetime, timezone
+
+    from dfs import weather as WX
+    times = [f"2026-12-06T{h:02d}:00" for h in range(15, 24)]
+    wind = [5, 6, 7, 10, 12, 14, 16, 30, 30]                       # 18:00-21:00 UTC: 10, 12, 14, 16 -> 13.0
+    rain = [0.5, 0.5, 0.5, 0.0, 0.02, 0.03, 0.01, 0.4, 0.4]       # -> 0.06
+    temp = [40, 40, 40, 31.6, 33, 34, 35, 36, 37]
+    w = WX.window_summary(times, temp, rain, wind, datetime(2026, 12, 6, 18, 25, tzinfo=timezone.utc))
+    assert w == {"wind": 13.0, "rain": 0.06, "temp": 32.0}
+    assert WX.flags(w) == {"windy": True, "wet": True, "freezing": True}
+    assert WX.flags({"wind": 12.5, "rain": 0.04, "temp": 33}) == {"windy": False, "wet": False, "freezing": False}
+    assert WX.flags({"wind": 12.6, "rain": None, "temp": None})["windy"]
+    assert WX.window_summary(times, temp, rain, wind, datetime(2026, 12, 7, 18, 0, tzinfo=timezone.utc)) is None
+    assert WX.label({"outdoor": False, "roof": "dome"}) == "dome" and WX.label(None) == ""
+    assert WX.label({"outdoor": True, **w, **WX.flags(w)}) == "\U0001f4a8 13 mph \U0001f327 0.06 in \U0001f976 32°F"
+    assert WX.label({"outdoor": True, "wind": 5.0, "rain": 0.0, "temp": 50.0, "windy": False, "wet": False, "freezing": False}) == ""
+
+
+def _graded_single(i, result, price=-113, game=None):
+    return {**_leg(i, price=price, game=game), "team": "KC", "result": result, "p_model": 0.58, "p_market": 0.53}
+
+
+def test_live_record_status_and_weeks(monkeypatch):
+    weeks = {12: {"singles": [_graded_single(0, "win")] * 50},          # before the start week: not counted
+             13: {"singles": [_graded_single(i, "win" if i % 5 < 3 else "loss", game=f"G{i // 3}") for i in range(40)]
+                  + [_graded_single(99, "push"), _graded_single(98, "void")]},
+             14: {"singles": [_graded_single(i, "win" if i % 2 else "loss", game=f"H{i // 3}") for i in range(30)]}}
+    monkeypatch.setattr(BB, "load_week", lambda w: weeks.get(w))
+    rec = BB.live_record(weeks=[12, 13, 14])
+    assert rec["n"] == 70 and rec["wins"] == 24 + 15
+    assert [w["Week"] for w in rec["weeks"]] == [13, 14] and rec["weeks"][0]["Bets"] == 40
+    assert rec["win"]["lo"] < rec["win"]["mean"] < rec["win"]["hi"] and rec["status"] == "open" and rec["bar55"] == "not decided yet"
+    assert math.isclose(rec["units"], 39 * 100 / 113 - 31, abs_tol=0.01)
+    lose = {13: {"singles": [_graded_single(i, "loss", game=f"G{i}") for i in range(300)]}}
+    monkeypatch.setattr(BB, "load_week", lambda w: lose.get(w))
+    assert BB.live_record(weeks=[13])["status"] == "stop" and BB.live_record(weeks=[13])["bar55"].startswith("missed")
+    good = {13: {"singles": [_graded_single(i, "win" if i % 10 < 7 else "loss", game=f"G{i}") for i in range(1500)]}}
+    monkeypatch.setattr(BB, "load_week", lambda w: good.get(w))
+    assert BB.live_record(weeks=[13])["status"] == "confirmed" and BB.live_record(weeks=[13])["bar55"].startswith("met")
+    assert BB.live_record(weeks=[]) == {"n": 0, "weeks": []}
+
+
+def test_forward_checks_split_the_tracked_rows(monkeypatch):
+    def row(i, market, result, windy=False, wet=False, p_cons=None):
+        return {"player": f"P{i}", "team": "KC", "game": f"G{i}", "market": market, "line": 4.5, "price": -113, "p_market": 0.53,
+                "p_cons": p_cons, "windy": windy, "wet": wet, "result": result}
+    tracked = ([row(0, "rec yds", "win", windy=True), row(1, "receptions", "loss", wet=True), row(2, "receptions", "win"),
+                row(3, "rush yds", "win", windy=True), row(4, "rec yds", "void", windy=True)]
+               + [row(10 + i, "rec yds", "win", p_cons=0.56) for i in range(3)] + [row(20, "rec yds", "loss", p_cons=0.50)])
+    monkeypatch.setattr(BB, "load_week", lambda w: {"tracked": tracked} if w == 13 else None)
+    out = {c["Check"]: c for c in BB.forward_checks(weeks=[13])}
+    flagged = out["Weather: receiving UNDERs, forecast windy or wet"]
+    assert flagged["Bets"] == 2 and flagged["Win %"] == 50.0 and flagged["Price's fair %"] == 53.0
+    assert out["Weather: receiving UNDERs, the rest"]["Bets"] == 5                  # rush yds and the void are left out
+    assert out["Consensus: other books like the UNDER more than DK"]["Bets"] == 3
+    assert out["Consensus: other books like it less or the same"]["Win %"] == 0.0
+
+
+def test_refresh_weather_changes_only_the_weather(monkeypatch, tmp_path):
+    from datetime import datetime, timedelta, timezone
+    iso = lambda t: t.strftime("%Y-%m-%dT%H:%M:%SZ")  # noqa: E731
+    now = datetime.now(timezone.utc)
+    games = {"later": ("Away Team", "Home Team", iso(now + timedelta(hours=5))), "earlier": ("Old Away", "Old Home", iso(now - timedelta(hours=1)))}
+    monkeypatch.setattr(BB, "PULL_DIR", tmp_path)
+    calm = {"outdoor": True, "wind": 5.0, "rain": 0.0, "temp": 50.0, "windy": False, "wet": False, "freezing": False}
+    for gid, (a, h, ct) in games.items():
+        (tmp_path / f"2026_wk13_{gid}.json").write_text(json.dumps({"event": {"id": gid, "away_team": a, "home_team": h, "commence_time": ct},
+                                                                    "pulled_at": iso(now), "odds": {}, "weather": calm}))
+    windy = {"outdoor": True, "roof": "outdoors", "wind": 16.0, "rain": 0.0, "temp": 45.0, "windy": True, "wet": False, "freezing": False}
+    monkeypatch.setattr(BB, "_event_weather", lambda s, w, e: dict(windy))
+    single = lambda i, g: {**_leg(i, game=g), "team": "KC", "p_market": 0.53, "ctx": {}, "big_dog": False, "our_med": 3.9}  # noqa: E731
+    week = {"week": 13, "meta": {}, "singles": [single(0, "Away Team @ Home Team"), single(1, "Old Away @ Old Home")],
+            "pool": [single(0, "Away Team @ Home Team")], "tickets": {"single": {"legs": [single(0, "Away Team @ Home Team")]}, "p300": None},
+            "tracked": [{"game": "Away Team @ Home Team", "windy": False, "wet": False}, {"game": "Old Away @ Old Home", "windy": False}]}
+    path = tmp_path / "best_bets_week13.json"
+    path.write_text(json.dumps(week))
+    monkeypatch.setattr(BB, "week_path", lambda w: path)
+    res = BB.refresh_weather(2026, 13, say=lambda *a: None)
+    assert res["games"] == 1 and len(res["changed"]) == 1 and "16 mph" in res["changed"][0]
+    out = json.loads(path.read_text())
+    assert out["singles"][0]["wx"]["windy"] and "forecast wind 16 mph" in out["singles"][0]["why"]
+    assert "wx" not in out["singles"][1]                                             # kicked off: left as it was
+    assert out["tickets"]["single"]["legs"][0]["wx"]["windy"] and out["pool"][0]["wx"]["windy"]
+    assert out["tracked"][0]["windy"] and not out["tracked"][1]["windy"]
+    assert [s["p_model"] for s in out["singles"]] == [0.58, 0.58] and out["meta"].get("weather_at")
+    assert BB.refresh_weather(2026, 13, say=lambda *a: None)["changed"] == []         # the same forecast again: nothing to push
+
+
+def test_in_price_part_is_the_rule_without_the_projection():
+    rule = {**RULE, "min_line": {"rec yds": 16.0}, "max_vac_tgt": {"receptions": 0.08}}
+    assert BB.in_price_part("receptions", -120, rule, line=3.5) and not BB.in_price_part("receptions", -160, rule, line=3.5)
+    assert not BB.in_price_part("rec yds", -120, rule, line=15.5) and not BB.in_price_part("receptions", -120, rule, line=3.5, vac_tgt=0.2)
+    for z in (-0.6, -0.2, 0.3):
+        assert BB.in_rule("receptions", -120, z, rule, line=3.5) == (BB.in_price_part("receptions", -120, rule, line=3.5) and -0.5 <= z < 0)
+
+
 def test_best_single_needs_positive_value():
     pool = BB.legs_from_records([_leg(0, price=-200, p=0.6), _leg(1, price=-115, p=0.59)])
     t = BB.best_single(pool)
@@ -107,13 +284,23 @@ def test_best_single_needs_positive_value():
 AppTest = pytest.importorskip("streamlit.testing.v1").AppTest
 
 
-def _week() -> dict:
-    legs = [dict(_leg(i), team="KC", opp="LA", tier="B", why="DK -115", p_market=0.52, ev=0.08, kickoff="Sun 1:00 PM ET") for i in range(8)]
+def _week(graded: bool = False) -> dict:
+    wx = {"outdoor": True, "wind": 15.0, "rain": 0.0, "temp": 40.0, "windy": True, "wet": False, "freezing": False}
+    legs = [dict(_leg(i), team="KC", opp="LA", tier="B", why="DK -115", p_market=0.52, ev=0.08, kickoff="Sun 1:00 PM ET",
+                 p_cons=0.55 if i % 2 else None, n_books=6 if i % 2 else 0, wx=wx if i < 4 else {"outdoor": False, "roof": "dome"})
+            for i in range(8)]
+    if graded:
+        for i, l in enumerate(legs):
+            l["result"] = "win" if i % 3 else "loss"
     pool = BB.legs_from_records(legs)
-    return json.loads(json.dumps({"season": 2026, "week": 13, "meta": {"lines_pulled_at": "Wed", "generated_at": "Wed", "n_lines": 200},
+    tracked = [{"player": l["player"], "team": "KC", "game": l["game"], "market": "rec yds", "line": 40.5, "price": -113, "p_market": 0.53,
+                "p_cons": l["p_cons"], "windy": i < 4, "wet": False, **({"result": l["result"]} if graded else {})} for i, l in enumerate(legs)]
+    return json.loads(json.dumps({"season": 2026, "week": 13, "meta": {"lines_pulled_at": "Wed", "generated_at": "Wed", "n_lines": 200,
+                                                                     "weather_at": "Sun Dec 6, 11:00 AM ET"},
                                   "rule": {"text": "UNDER only"}, "singles": legs, "pool": pool,
                                   "tickets": {"single": BB.best_single(pool), "p300": BB.build_parlays(pool, 300, top=1)[0], "p5000": None},
-                                  "record": {"summary_md": "audit", "table": [{"Test": "x", "Bets": 10, "Win %": 60.0}]}}))
+                                  "record": {"summary_md": "audit", "table": [{"Test": "x", "Bets": 10, "Win %": 60.0}]},
+                                  "forward": BB.FORWARD, "tracked": tracked}))
 
 
 def _screen():
@@ -123,7 +310,7 @@ def _screen():
     from dfs import best_bets as _BB
     from dfs import best_bets_view as V
     _BB.load_week = lambda w: _json.loads(os.environ["BB_WEEK"]) if os.environ.get("BB_WEEK") else None
-    _BB.saved_weeks = lambda: []
+    _BB.saved_weeks = lambda: [int(w) for w in os.environ.get("BB_SAVED", "").split(",") if w]
     V.render(13)
 
 
@@ -135,6 +322,29 @@ def test_screen_renders_a_saved_week(monkeypatch):
     assert "Highest-confidence single" in text and "Parlay near +300" in text
     assert any("Nothing fits" in i.value for i in at.info)            # the +5000 ticket is empty in this fixture
     assert len(at.dataframe) >= 3
+
+
+def test_screen_shows_the_new_columns_and_an_empty_live_record(monkeypatch):
+    monkeypatch.setenv("BB_WEEK", json.dumps(_week()))
+    monkeypatch.delenv("BB_SAVED", raising=False)
+    at = AppTest.from_function(_screen).run(timeout=30)
+    assert not at.exception
+    cols = set().union(*[set(d.value.columns) for d in at.dataframe])
+    assert {"Other books %", "Weather"} <= cols
+    singles = next(d.value for d in at.dataframe if "Weather" in d.value.columns)
+    assert "\U0001f4a8 15 mph" in set(singles["Weather"]) and "dome" in set(singles["Weather"]) and "55% (6)" in set(singles["Other books %"])
+    assert any("No graded week since week 13" in i.value for i in at.info)
+    assert any("Weather forecast as of Sun Dec 6" in c.value for c in at.caption)
+
+
+def test_screen_shows_the_live_record_once_graded(monkeypatch):
+    monkeypatch.setenv("BB_WEEK", json.dumps(_week(graded=True)))
+    monkeypatch.setenv("BB_SAVED", "13")
+    at = AppTest.from_function(_screen).run(timeout=30)
+    assert not at.exception
+    text = " ".join(m.value for m in at.markdown)
+    assert "Live record since week 13" in text and "8 bets, 5 won" in text and "Forward checks" in text
+    assert any("Not decided yet" in i.value for i in at.info)
 
 
 def test_screen_without_a_saved_week(monkeypatch):
