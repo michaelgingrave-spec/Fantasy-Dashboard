@@ -6,6 +6,7 @@ the market actually closed on.
 
     python -m dfs.historical_lines 2025 5 18                         # dry run: games per week and the credit estimate (event lists ~1 credit each)
     python -m dfs.historical_lines 2025 5 18 --execute --floor=8335  # pull; never lets the balance fall below --floor
+    python -m dfs.historical_lines 2026 6 12 --multibook --execute --floor=5000   # ten books (same cost): the consensus-price test
 
 Cost: 10 credits per market per game (DraftKings + FanDuel count as one region), so the three markets below are 30 per game. Every paid
 payload (event lists too) is kept in data/dfs/.cache/historical_raw/ (git-ignored) and nothing already on disk is bought twice, so a run can
@@ -23,7 +24,7 @@ import pandas as pd
 import requests
 
 from dfs.config import DATA, ODDS_API_KEY
-from dfs.props import _NICE, BOOKS, MARKETS
+from dfs.props import _NICE, BOOKS, MARKETS, MULTI_BOOKS
 
 HBASE = "https://api.the-odds-api.com/v4/historical/sports/americanfootball_nfl"
 MARKET_KEYS = ["player_reception_yds", "player_receptions", "player_rush_yds"]
@@ -31,11 +32,13 @@ CREDITS_PER_MARKET_GAME = 10
 WINDOW_DAYS = 6.4                 # a week's slate runs Thursday night to Monday night
 CLOSE_MINUTES = 5                 # snapshot this long before kickoff: the book's last word before it suspends the prop
 RAW_DIR = DATA / ".cache" / "historical_raw"
+# --multibook buys the ten books of dfs.props.MULTI_BOOKS (same cost as two) for the consensus test; kept apart from the DraftKings + FanDuel files.
+MULTI_RAW_DIR = DATA / ".cache" / "historical_raw_multibook"
 OPENERS = {2023: (9, 7), 2024: (9, 5), 2025: (9, 4), 2026: (9, 10)}      # the Thursday of week 1
 
 
-def out_path(season: int) -> Path:
-    return DATA / "props" / f"historical_lines_{season}.csv"
+def out_path(season: int, multibook: bool = False) -> Path:
+    return DATA / "props" / f"historical_lines_{season}{'_multibook' if multibook else ''}.csv"
 
 
 def week_start(season: int, week: int) -> datetime:
@@ -87,13 +90,18 @@ def week_events(season: int, week: int, get=_get) -> tuple[list[dict], str, dict
     return out, iso(t0), hdr
 
 
-def pull(season: int, first: int, last: int, floor: int, execute: bool, get=_get, raw_dir: Path = RAW_DIR, say=print) -> dict:
+def pull(season: int, first: int, last: int, floor: int, execute: bool, get=_get, raw_dir: Path = RAW_DIR, say=print,
+         books: str = BOOKS, shared_dir: Path | None = None) -> dict:
     """Plan (always) and buy (only if `execute`) the closing odds of every game in weeks first..last, never letting the credit balance fall
-    below `floor`. Event lists and game payloads already on disk are not bought again. Returns {'plan', 'spent', 'balance', 'rows'}."""
+    below `floor`. Event lists and game payloads already on disk are not bought again; `shared_dir` is another pull's folder whose week
+    game lists are reused (the list is the same whatever the books). Returns {'plan', 'spent', 'balance', 'rows'}."""
     raw_dir.mkdir(parents=True, exist_ok=True)
     plan, spent, balance = [], 0, None
     for wk in range(first, last + 1):
         cache = raw_dir / f"{season}_wk{wk}_events.json"
+        shared = shared_dir / f"{season}_wk{wk}_events.json" if shared_dir is not None else None
+        if not cache.exists() and shared is not None and shared.exists():
+            cache.write_text(shared.read_text(encoding="utf-8"), encoding="utf-8")
         if cache.exists():
             events = json.loads(cache.read_text(encoding="utf-8"))
         else:
@@ -123,7 +131,7 @@ def pull(season: int, first: int, last: int, floor: int, execute: bool, get=_get
                 say("balance floor reached; stopping.")
                 return {"plan": plan, "spent": spent, "balance": balance, "rows": _collect(season, plan, raw_dir)}
             try:
-                payload, hdr = get(f"/events/{e['id']}/odds", date=closing_snapshot(e["commence_time"]), bookmakers=BOOKS, oddsFormat="american",
+                payload, hdr = get(f"/events/{e['id']}/odds", date=closing_snapshot(e["commence_time"]), bookmakers=books, oddsFormat="american",
                                    markets=",".join(MARKET_KEYS))
             except requests.HTTPError as exc:
                 say(f"  ! wk{wk} {e.get('away_team')} @ {e.get('home_team')}: {exc}")
@@ -147,26 +155,29 @@ def _collect(season: int, plan: list, raw_dir: Path) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def load(season: int) -> pd.DataFrame:
-    p = out_path(season)
+def load(season: int, multibook: bool = False) -> pd.DataFrame:
+    p = out_path(season, multibook)
     return pd.read_csv(p) if p.exists() else pd.DataFrame()
 
 
 def main(argv: list[str]) -> int:
     season, first, last = int(argv[0]), int(argv[1]), int(argv[2])
     execute = "--execute" in argv
+    multi = "--multibook" in argv
     floor = int(next((a.split("=")[1] for a in argv if a.startswith("--floor=")), -1))
     if execute and floor < 0:
         print("--execute needs an explicit --floor=<credit balance never to go below>.")
         return 2
-    res = pull(season, first, last, floor, execute)
+    res = pull(season, first, last, floor, execute, raw_dir=MULTI_RAW_DIR if multi else RAW_DIR, books=MULTI_BOOKS if multi else BOOKS,
+               shared_dir=RAW_DIR if multi else None)
     if execute and len(res["rows"]):
-        old = load(season)
+        old = load(season, multi)
         new = pd.concat([old, res["rows"]], ignore_index=True) if len(old) else res["rows"]
         new = new.drop_duplicates(["week", "event_id", "player", "market", "book", "point"], keep="last")
-        out_path(season).parent.mkdir(parents=True, exist_ok=True)
-        new.to_csv(out_path(season), index=False)
-        print(f"\nspent {res['spent']:,} credits this run; balance {res['balance']}; {len(new):,} lines saved to {out_path(season)}")
+        dest = out_path(season, multi)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        new.to_csv(dest, index=False)
+        print(f"\nspent {res['spent']:,} credits this run; balance {res['balance']}; {len(new):,} lines saved to {dest}")
     return 0
 
 

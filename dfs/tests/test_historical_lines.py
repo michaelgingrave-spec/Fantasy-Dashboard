@@ -71,3 +71,14 @@ def test_a_failed_call_is_skipped_not_retried_and_the_rest_continue(tmp_path):
         return real_call(path, **params)
     out = H.pull(2025, 5, 5, floor=0, execute=True, get=flaky, raw_dir=tmp_path, say=lambda *a, **k: None)
     assert len(out["rows"]) == 6 and not (tmp_path / "2025_wk5_g1.json").exists()
+
+
+def test_a_second_book_set_reuses_the_week_game_list_only_when_told_to(tmp_path):
+    api = FakeApi()
+    H.pull(2025, 5, 5, floor=0, execute=False, get=api, raw_dir=tmp_path / "two", say=lambda *a, **k: None)
+    assert api.calls.count("/events") == 1
+    H.pull(2025, 5, 5, floor=0, execute=False, get=api, raw_dir=tmp_path / "ten", say=lambda *a, **k: None, shared_dir=tmp_path / "two")
+    assert api.calls.count("/events") == 1                                       # the ten-book run copied the list instead of buying it
+    assert (tmp_path / "ten" / "2025_wk5_events.json").exists()
+    H.pull(2025, 5, 5, floor=0, execute=False, get=api, raw_dir=tmp_path / "other", say=lambda *a, **k: None)
+    assert api.calls.count("/events") == 2                                       # without shared_dir nothing is borrowed

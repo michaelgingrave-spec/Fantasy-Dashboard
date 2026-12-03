@@ -56,6 +56,9 @@ CORE_MARKETS = ["player_reception_yds", "player_receptions", "player_rush_yds",
 # folded into MARKETS/edges_from_raw.
 ATTD_MARKET = "player_anytime_td"
 BOOKS = "draftkings,fanduel"      # only pull these two books
+# Up to ten bookmakers cost the same as one region (verified 2026-12-03: a ten-book call cost 1 credit per market). The Recommended Bets
+# pull and the consensus study buy every US book that posts NFL player props, Pinnacle (the sharpest) included; bets stay on DraftKings.
+MULTI_BOOKS = "draftkings,fanduel,pinnacle,betmgm,williamhill_us,espnbet,fanatics,betrivers,bovada,betonlineag"
 _NICE = {"rec_yds": "rec yds", "rec": "receptions", "rush_yds": "rush yds",
          "rush_att": "rush att", "pass_yds": "pass yds", "pass_td": "pass TD",
          "pass_att": "pass att"}
@@ -290,9 +293,10 @@ def _norm_cdf(z: float) -> float:
     return 0.5 * (1 + math.erf(z / (2 ** 0.5)))
 
 
-def fetch_event_odds(event_id: str, markets: list[str]) -> tuple[dict, str | None]:
-    """Raw Odds API payload for one event, DraftKings + FanDuel only. 1 credit per market."""
-    return _get(f"/events/{event_id}/odds", bookmakers=BOOKS, oddsFormat="american",
+def fetch_event_odds(event_id: str, markets: list[str], books: str = BOOKS) -> tuple[dict, str | None]:
+    """Raw Odds API payload for one event, DraftKings + FanDuel unless `books` says otherwise (up to ten books cost the same).
+    1 credit per market."""
+    return _get(f"/events/{event_id}/odds", bookmakers=books, oddsFormat="american",
                 markets=",".join(markets))
 
 
