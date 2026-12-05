@@ -11,6 +11,16 @@ from dfs import best_bets as BB
 COEF = {"const": 0.05, "x_mkt": 0.93, "agree": 0.23, "strong_under": -0.40, "m_rec": 0.0, "m_rush": 0.03}
 RULE = {"markets": ["rec yds", "receptions", "rush yds"], "side": "under", "price_lo": -149, "price_hi": -105, "z_lo": -0.5, "z_hi": 0.0}
 
+_ORIGINAL = {"load_week": BB.load_week, "saved_weeks": BB.saved_weeks}     # captured at collection, before any test runs
+
+
+@pytest.fixture(autouse=True)
+def _real_week_loaders(monkeypatch):
+    """The screen tests' app script swaps BB.load_week / BB.saved_weeks for stubs in this process (AppTest runs in-process); put the real
+    ones back around every test so the order the tests run in does not matter."""
+    for name, f in _ORIGINAL.items():
+        monkeypatch.setattr(BB, name, f)
+
 
 def _leg(i, price=-115, p=0.58, game=None, player=None, market="receptions"):
     return {"player": player or f"P{i}", "market": market, "side": "under", "line": 4.5, "price": price, "p_model": p, "game": game or f"G{i}",

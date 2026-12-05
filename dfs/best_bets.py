@@ -3,7 +3,8 @@
     python -m dfs.best_bets                  # the current week: pull ten books' lines (1 credit per market per game), score, pick, save
     python -m dfs.best_bets 13 --no-pull     # re-score the last saved pull without buying anything
     python -m dfs.best_bets 13 --floor=5000  # never let the Odds API balance fall below this (default 5,000)
-    python -m dfs.best_bets --grade 13       # after the week: grade the singles, the tickets and the forward-check rows
+    python -m dfs.best_bets --grade 13       # after the week: grade the singles, the tickets, the forward-check rows and the WR2 picks
+    python -m dfs.best_bets 13 --wr2         # free: log the WR2-vs-defense tracking picks (dfs/wr2_watch.py) from the saved pull, nothing else
 
 Writes data/dfs/props/best_bets_week{N}.json, which the "Recommended Bets" screen (dfs/best_bets_view.py) reads. The rule and the calibration come from
 data/dfs/props/best_bets_model.json, written by `python -m matchup_model.opp.best_bets_study` (the audit; its findings are in
@@ -45,6 +46,14 @@ FORWARD = {
                "interval (games resampled) above 0.",
     "consensus": "Rule price-part UNDERs where the other books (moved to DraftKings' number) give the UNDER a higher chance than DraftKings' "
                  "own price, against the rest; weeks 13-18. Same bar as the weather check.",
+    # registered 2026-12-05 (dfs/wr2_watch.py; research matchup_model/research/defense_wr_rank_report.md + defense_wr_dk_check.md)
+    "wr2": "Defenses vs the WR2, tracked from the week-13 Sunday games on, separately from the recommended singles: UNDER on a team's WR2 "
+           "(its second-highest DraftKings receiving-yards line among WRs) when the defense has held 65%+ of WR2s under that market's line "
+           "this season (5+ games), OVER when 35% or fewer. Graded at DraftKings' price with the same always-valid ranges as the live record: "
+           "worth adding to the rule (after the usual all-lines log-loss test) only if the return's range clears 0; dropped if it falls "
+           "below 0. Secondary, registered the same day from the alignment check (matchup_model/research/defense_wr2_alignment.md): the "
+           "picks on slot WR2s (50%+ of routes from the slot this season) should beat those on outside WR2s, whose OVERs were about "
+           "break-even; decided after week 18 by the gap in return between the two.",
 }
 CS_ALPHA = 0.05
 CS_PLAN_N = 500             # the bet count the always-valid range is tuned to be tightest at (about a season and a half of singles)
@@ -273,6 +282,36 @@ def forward_checks(weeks: list[int] | None = None, start_week: int = FORWARD_STA
                         "Return at DK %": round(100 * roi, 1)})
         out.append(row)
     return out
+
+
+def wr2_record(weeks: list[int] | None = None, start_week: int = FORWARD_START_WEEK) -> dict:
+    """The graded WR2-vs-defense tracking picks (FORWARD['wr2']) of every saved week: record and return at DraftKings' prices with the
+    always-valid 95% range, by side, and a row per week. Pushes and voids left out."""
+    bets = []
+    for w in (saved_weeks() if weeks is None else weeks):
+        if w < start_week:
+            continue
+        for p in ((load_week(w) or {}).get("wr2") or {}).get("picks") or []:
+            if p.get("result") in ("win", "loss") and p.get("price") is not None:
+                bets.append((w, p))
+    if not bets:
+        return {"n": 0, "weeks": [], "sides": [], "spots": []}
+    win = [1.0 if p["result"] == "win" else 0.0 for _, p in bets]
+    dec = [american_to_decimal(p["price"]) for _, p in bets]
+    profit = [d - 1 if x else -1.0 for d, x in zip(dec, win)]
+    cs = confidence_sequence(profit, dec, PLAN_DECIMAL, [f"{w}|{p.get('game')}" for w, p in bets], SAME_GAME_CORR)
+    status = "confirmed" if cs["lo"] > 0 else ("stop" if cs["hi"] < 0 else "open")
+
+    def summ(idx: list[int]) -> dict:
+        return {"Bets": len(idx), "Won": int(sum(win[i] for i in idx)), "Win %": round(100 * sum(win[i] for i in idx) / len(idx), 1),
+                "Units won (1 per bet)": round(sum(profit[i] for i in idx), 2)}
+    sides = [{"Side": s.upper(), **summ([i for i, (_, p) in enumerate(bets) if p["side"] == s])}
+             for s in ("under", "over") if any(p["side"] == s for _, p in bets)]
+    spots = [{"Lines up": s, **summ([i for i, (_, p) in enumerate(bets) if p.get("spot") == s])}
+             for s in ("slot", "outside") if any(p.get("spot") == s for _, p in bets)]
+    per_week = [{"Week": w, **summ([i for i, (ww, _) in enumerate(bets) if ww == w])} for w in sorted({w for w, _ in bets})]
+    return {"n": len(bets), "wins": int(sum(win)), "units": round(sum(profit), 2), "roi": cs, "status": status, "sides": sides,
+            "spots": spots, "weeks": per_week}
 
 
 # ------------------------------------------------------------------ parlays
@@ -523,6 +562,7 @@ def score(season: int, week: int, model: dict, say=print) -> tuple[list[dict], d
             rows.append({"player": player, "team": team, "opp": opp, "game": game, "kickoff": _kickoff_et(e["commence_time"]), "commence": e["commence_time"],
                          "market": market, "side": "under", "line": point, "price": up, "over_price": op,
                          "fd_line": float(fd["point"]) if fd else None, "fd_under_price": int(fd["under_price"]) if fd else None,
+                         "fd_over_price": int(fd["over_price"]) if fd else None,
                          "p_market": pm, "p_model": p, "ev": p * american_to_decimal(up) - 1, "our_proj": None if o is None else o.get("our proj"),
                          "our_med": our_med, "z_model": z, "big_dog": dog, **cons, "wx": wx,
                          "price_part": in_price_part(market, up, model["rule"], line=point, vac_tgt=c.get("vac_tgt")),
@@ -656,11 +696,14 @@ def grade(week: int, season: int = 2026) -> dict | None:
         else:
             a = float(hit[MARKET_STAT[r["market"]]].iloc[0] or 0)
             r["actual"] = a
-            r["result"] = "push" if a == r["line"] else ("win" if a < r["line"] else "loss")
+            under = r.get("side", "under") == "under"    # everything is an UNDER except some WR2 tracking picks
+            r["result"] = "push" if a == r["line"] else ("win" if (a < r["line"]) == under else "loss")
         return r["result"]
 
     res_by = {(r["player"], r["market"]): settle(r) for r in data["singles"]}
     for r in data.get("tracked") or []:                 # the forward checks' rows (FORWARD)
+        settle(r)
+    for r in (data.get("wr2") or {}).get("picks") or []:   # the WR2-vs-defense tracking picks (FORWARD['wr2'])
         settle(r)
     for t in (data.get("tickets") or {}).values():
         if t:
@@ -743,6 +786,27 @@ def push_week_file(week: int, message: str) -> str:
     return "committed + pushed"
 
 
+def _wr2_section(season: int, week: int, rows: list[dict], old: dict | None) -> dict | None:
+    """The WR2 tracking block for the week file. A failure here (say the nflverse box scores are missing) must not stop the recommended
+    bets from being saved: it keeps whatever block was saved before."""
+    from dfs import wr2_watch as W2
+    try:
+        return W2.section(season, week, rows, old)
+    except Exception as e:                               # noqa: BLE001 - reported, and the rest of the build goes on
+        print(f"WR2 tracking picks NOT updated ({type(e).__name__}: {e})")
+        return (old or {}).get("wr2")
+
+
+def _print_wr2(block: dict) -> None:
+    from dfs import wr2_watch as W2
+    ps = block.get("picks") or []
+    print(f"WR2 tracking picks (not recommended bets): {len(ps)}")
+    for p in ps:
+        spot = f", {p['spot']}: {W2.slot_pct(p['slot_share'])}% of routes in the slot" if p.get("spot") else ""
+        print(f"  {p['player']} ({p['team']}{spot}) {p['side'].upper()} {p['line']:g} {p['market']} {p['price']:+d} vs {p['opp']} "
+              f"(held {p['def_unders']} of {p['def_n']} WR2s under)  {p['kickoff']}")
+
+
 def main(argv: list[str]) -> int:
     log = next((a.split("=", 1)[1] for a in argv if a.startswith("--log=")), None)
     if log:                                              # the scheduled run has no console (pythonw): keep a log instead
@@ -760,8 +824,17 @@ def main(argv: list[str]) -> int:
     if "--grade" in argv:
         print(grade(week, season))
         return 0
-    floor = int(next((a.split("=")[1] for a in argv if a.startswith("--floor=")), DEFAULT_FLOOR))
     model = load_model()
+    if "--wr2" in argv:                                  # free: (re)log only the WR2 tracking picks from the saved pull
+        data = load_week(week)
+        if data is None:
+            raise RuntimeError(f"no saved week {week}: build it first (python -m dfs.best_bets {week})")
+        rows, _ = score(season, week, model)
+        data["wr2"] = _wr2_section(season, week, rows, data)
+        week_path(week).write_text(json.dumps(data, indent=1, default=float), encoding="utf-8")
+        _print_wr2(data["wr2"])
+        return 0
+    floor = int(next((a.split("=")[1] for a in argv if a.startswith("--floor=")), DEFAULT_FLOOR))
     meta = {}
     if "--no-pull" not in argv:
         meta = pull(season, week, floor=floor)
@@ -770,8 +843,13 @@ def main(argv: list[str]) -> int:
         refresh_injuries(season)
     rows, m2 = score(season, week, model)
     out = build(season, week, model, rows, {**meta, **m2}, weekend_only="--all-games" not in argv)
+    wr2 = _wr2_section(season, week, rows, load_week(week))
+    if wr2 is not None:
+        out["wr2"] = wr2
     week_path(week).write_text(json.dumps(out, indent=1, default=float), encoding="utf-8")
     print(f"saved {week_path(week)}: {len(out['singles'])} recommended singles")
+    if wr2 is not None:
+        _print_wr2(wr2)
     for k, t in out["tickets"].items():
         if t:
             print(f"  {k}: {t['american']:+d}, {len(t['legs'])} legs, model hit chance {100 * t['p_model']:.1f}%")

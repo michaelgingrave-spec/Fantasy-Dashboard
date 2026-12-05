@@ -13,6 +13,7 @@ import streamlit as st
 
 from dfs import best_bets as BB
 from dfs import weather as WX
+from dfs import wr2_watch as W2
 
 
 def _pct(x) -> str:
@@ -122,6 +123,8 @@ def render(week: int) -> None:
     for i, t in enumerate(found, 1):
         _ticket_card(f"Option {i}", t, stake, bonus)
 
+    _wr2_section(data)
+
     rec = data.get("record")
     if rec:
         st.subheader("Track record")
@@ -130,6 +133,41 @@ def render(week: int) -> None:
         if tbl:
             st.dataframe(pd.DataFrame(tbl), hide_index=True, width="stretch")
     _live_section()
+
+
+def _wr2_section(data: dict) -> None:
+    """The WR2-vs-defense forward check (dfs/wr2_watch.py): this week's picks and their live record, kept apart from the recommended bets."""
+    block = data.get("wr2") or {}
+    live = BB.wr2_record()
+    if not block and not live.get("n"):
+        return
+    st.subheader("Tracking: defenses vs the WR2 (not recommended yet)")
+    logged = block.get("logged_at")
+    st.caption((block.get("rule") or BB.FORWARD["wr2"]) + (f" Logged {BB._fmt_ts(logged)}." if logged else ""))
+    picks = block.get("picks") or []
+    if picks:
+        graded = any(p.get("result") for p in picks)
+        rows = [{"Bet": _leg_text(p), "Game": p["game"], "Kickoff": p.get("kickoff") or "", "DK price": _fmt_price(p["price"]),
+                 "FanDuel": (f"{p['fd_line']:g} at {_fmt_price(p['fd_price'])}" if p.get("fd_line") is not None and p.get("fd_price") is not None
+                             else ""),
+                 "Defense vs WR2s this season": f"{p['opp']}: {p['def_unders']} of {p['def_n']} went under",
+                 "Lines up": f"{p['spot']} ({W2.slot_pct(p['slot_share'])}% slot)" if p.get("spot") else "",
+                 "Also a recommended single": "yes" if p.get("also_recommended") else "",
+                 **({"Result": p.get("result") or ""} if graded else {})} for p in picks]
+        st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
+        if any(p.get("spot") for p in picks):
+            st.caption("Lines up = where the WR2 has run his routes this season (in brackets, the share from the slot). Not part of the rule: "
+                       "the live record is split by it to check whether slot WR2s keep beating outside WR2s.")
+    else:
+        st.info("No team's WR2 faces a qualifying defense this week (or the lines are not posted yet).")
+    if live.get("n"):
+        r = live["roi"]
+        st.markdown(f"Since week {BB.FORWARD_START_WEEK}: **{live['n']} bets, {live['wins']} won, {live['units']:+.2f} units** at 1 unit per "
+                    f"bet ({100 * r['mean']:+.1f}% per bet; range that holds however often it is checked {100 * r['lo']:+.1f}% to "
+                    f"{100 * r['hi']:+.1f}%).")
+        st.dataframe(pd.DataFrame(live["sides"]), hide_index=True, width="stretch")
+        if live.get("spots"):
+            st.dataframe(pd.DataFrame(live["spots"]), hide_index=True, width="stretch")
 
 
 def _live_section() -> None:
