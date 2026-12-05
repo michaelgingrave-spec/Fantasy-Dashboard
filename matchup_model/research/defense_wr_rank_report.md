@@ -15,12 +15,12 @@ Sample: 4,509 graded WR lines, 2025 wk5 – 2026 wk12; 32 defenses; pushes dropp
 
 | Market | Rank | Lines | Under % | Market's implied under % |
 |---|---|---|---|---|
-| rec yds | WR1 | 753 | 52.5% | 50.0% |
-| rec yds | WR2 | 737 | 53.1% | 50.0% |
+| rec yds | WR1 | 753 | 52.3% | 50.0% |
+| rec yds | WR2 | 737 | 53.3% | 50.0% |
 | rec yds | WR3 | 614 | 52.4% | 50.0% |
 | receptions | WR1 | 744 | 53.0% | 50.4% |
-| receptions | WR2 | 729 | 55.1% | 51.2% |
-| receptions | WR3 | 574 | 55.7% | 51.8% |
+| receptions | WR2 | 729 | 55.3% | 51.2% |
+| receptions | WR3 | 575 | 55.8% | 51.9% |
 
 ## 2. Do defenses differ more than coin-flip noise?
 
@@ -28,14 +28,14 @@ Permutation test: shuffle the over/under outcomes across games (within season) 5
 
 | Market | Rank | Lines | Games / defense | Base under % | Observed SD of defense under % | SD if defense didn't matter | p | Signal share |
 |---|---|---|---|---|---|---|---|---|
-| rec yds | WR1 | 753 | 23.5 | 52.5% | 10.0% | 10.2% | 0.56 | 0% |
-| rec yds | WR2 | 737 | 23.0 | 53.1% | 13.1% | 10.3% | 0.02 | 37% |
-| rec yds | WR3 | 614 | 19.2 | 52.4% | 10.8% | 11.4% | 0.67 | 0% |
-| rec yds | WR1+WR2 | 1490 | 46.6 | 52.8% | 8.5% | 7.3% | 0.09 | 26% |
-| receptions | WR1 | 744 | 23.2 | 53.0% | 9.9% | 10.3% | 0.62 | 0% |
-| receptions | WR2 | 729 | 22.8 | 55.1% | 12.4% | 10.4% | 0.07 | 29% |
-| receptions | WR3 | 574 | 17.9 | 55.7% | 12.2% | 11.7% | 0.37 | 6% |
-| receptions | WR1+WR2 | 1473 | 46.0 | 54.0% | 7.9% | 7.3% | 0.24 | 14% |
+| rec yds | WR1 | 753 | 23.5 | 52.3% | 10.1% | 10.2% | 0.52 | 0% |
+| rec yds | WR2 | 737 | 23.0 | 53.3% | 12.8% | 10.3% | 0.03 | 33% |
+| rec yds | WR3 | 614 | 19.2 | 52.4% | 10.9% | 11.4% | 0.63 | 0% |
+| rec yds | WR1+WR2 | 1490 | 46.6 | 52.8% | 8.4% | 7.3% | 0.10 | 25% |
+| receptions | WR1 | 744 | 23.2 | 53.0% | 10.2% | 10.3% | 0.52 | 0% |
+| receptions | WR2 | 729 | 22.8 | 55.3% | 12.1% | 10.4% | 0.09 | 25% |
+| receptions | WR3 | 575 | 18.0 | 55.8% | 12.3% | 11.7% | 0.33 | 8% |
+| receptions | WR1+WR2 | 1473 | 46.0 | 54.1% | 7.9% | 7.3% | 0.27 | 13% |
 
 ## 3. Is a defense's record repeatable?
 
@@ -43,12 +43,12 @@ Correlation across defenses between their WR under rate in one part of the sampl
 
 | Market | Rank | Odd vs even weeks | 1st half vs 2nd half of season | 2025 → 2026 | 2025 → 2026, same DC only |
 |---|---|---|---|---|---|
-| rec yds | WR1 | -0.04 [-0.28, +0.21] (k=64) | -0.07 [-0.31, +0.17] (k=64) | +0.14 [-0.22, +0.46] (k=32) | -0.23 [-0.78, +0.51] (k=9) |
-| rec yds | WR2 | +0.27 [+0.03, +0.48] (k=64) | +0.14 [-0.11, +0.37] (k=64) | +0.01 [-0.34, +0.36] (k=32) | -0.29 [-0.80, +0.46] (k=9) |
-| rec yds | WR1+WR2 | +0.21 [-0.04, +0.43] (k=64) | +0.03 [-0.22, +0.27] (k=64) | +0.16 [-0.20, +0.48] (k=32) | -0.07 [-0.70, +0.62] (k=9) |
-| receptions | WR1 | -0.08 [-0.32, +0.17] (k=64) | +0.03 [-0.22, +0.27] (k=64) | -0.03 [-0.38, +0.32] (k=32) | +0.06 [-0.63, +0.70] (k=9) |
-| receptions | WR2 | +0.29 [+0.05, +0.50] (k=64) | +0.05 [-0.20, +0.29] (k=64) | -0.01 [-0.36, +0.34] (k=32) | -0.22 [-0.77, +0.52] (k=9) |
-| receptions | WR1+WR2 | +0.12 [-0.13, +0.36] (k=64) | -0.04 [-0.28, +0.21] (k=64) | +0.07 [-0.28, +0.41] (k=32) | +0.05 [-0.64, +0.69] (k=9) |
+| rec yds | WR1 | -0.04 [-0.28, +0.21] (k=64) | -0.06 [-0.30, +0.19] (k=64) | +0.16 [-0.20, +0.48] (k=32) | -0.23 [-0.78, +0.51] (k=9) |
+| rec yds | WR2 | +0.26 [+0.01, +0.47] (k=64) | +0.12 [-0.13, +0.36] (k=64) | -0.02 [-0.37, +0.33] (k=32) | -0.32 [-0.81, +0.44] (k=9) |
+| rec yds | WR1+WR2 | +0.20 [-0.05, +0.43] (k=64) | +0.03 [-0.22, +0.28] (k=64) | +0.17 [-0.19, +0.49] (k=32) | -0.06 [-0.70, +0.63] (k=9) |
+| receptions | WR1 | -0.06 [-0.30, +0.19] (k=64) | +0.05 [-0.20, +0.29] (k=64) | -0.00 [-0.35, +0.34] (k=32) | +0.07 [-0.62, +0.70] (k=9) |
+| receptions | WR2 | +0.29 [+0.04, +0.50] (k=64) | +0.06 [-0.19, +0.30] (k=64) | -0.04 [-0.38, +0.31] (k=32) | -0.21 [-0.77, +0.53] (k=9) |
+| receptions | WR1+WR2 | +0.11 [-0.14, +0.35] (k=64) | -0.03 [-0.28, +0.21] (k=64) | +0.07 [-0.28, +0.41] (k=32) | +0.07 [-0.63, +0.70] (k=9) |
 
 _Brackets: 95% interval. k = defenses (or defense-seasons) compared._
 
@@ -60,62 +60,62 @@ Each line uses only the defense's record from EARLIER weeks (2025 carries into 2
 
 | Rule | Bets | Win % | ± 1 SE | ROI |
 |---|---|---|---|---|
-| bet every UNDER (baseline) | 593 | 52.6% | 2.1% | +0.4% |
-| UNDER if prior under% >= 55% / OVER if <= 45% | 421 | 48.9% | 2.4% | -6.6% |
-| UNDER if prior under% >= 60% / OVER if <= 40% | 299 | 50.2% | 2.9% | -4.2% |
-| UNDER if prior under% >= 65% / OVER if <= 35% | 169 | 50.3% | 3.8% | -4.0% |
+| bet every UNDER (baseline) | 593 | 52.4% | 2.1% | +0.1% |
+| UNDER if prior under% >= 55% / OVER if <= 45% | 422 | 49.3% | 2.4% | -5.9% |
+| UNDER if prior under% >= 60% / OVER if <= 40% | 301 | 50.2% | 2.9% | -4.2% |
+| UNDER if prior under% >= 65% / OVER if <= 35% | 171 | 50.3% | 3.8% | -4.0% |
 | UNDER if prior under% >= 70% / OVER if <= 30% | 92 | 47.8% | 5.2% | -8.7% |
 
 **rec yds, WR2**
 
 | Rule | Bets | Win % | ± 1 SE | ROI |
 |---|---|---|---|---|
-| bet every UNDER (baseline) | 577 | 53.6% | 2.1% | +2.2% |
-| UNDER if prior under% >= 55% / OVER if <= 45% | 437 | 54.0% | 2.4% | +3.1% |
-| UNDER if prior under% >= 60% / OVER if <= 40% | 342 | 55.3% | 2.7% | +5.5% |
-| UNDER if prior under% >= 65% / OVER if <= 35% | 246 | 58.5% | 3.1% | +11.8% |
-| UNDER if prior under% >= 70% / OVER if <= 30% | 172 | 57.0% | 3.8% | +8.8% |
+| bet every UNDER (baseline) | 577 | 53.9% | 2.1% | +2.9% |
+| UNDER if prior under% >= 55% / OVER if <= 45% | 436 | 53.4% | 2.4% | +2.0% |
+| UNDER if prior under% >= 60% / OVER if <= 40% | 339 | 54.6% | 2.7% | +4.2% |
+| UNDER if prior under% >= 65% / OVER if <= 35% | 240 | 58.3% | 3.2% | +11.4% |
+| UNDER if prior under% >= 70% / OVER if <= 30% | 167 | 56.3% | 3.8% | +7.5% |
 
 **receptions, WR1**
 
 | Rule | Bets | Win % | ± 1 SE | ROI |
 |---|---|---|---|---|
 | bet every UNDER (baseline) | 584 | 53.3% | 2.1% | +1.7% |
-| UNDER if prior under% >= 55% / OVER if <= 45% | 423 | 49.9% | 2.4% | -4.8% |
-| UNDER if prior under% >= 60% / OVER if <= 40% | 291 | 49.5% | 2.9% | -5.5% |
-| UNDER if prior under% >= 65% / OVER if <= 35% | 152 | 48.7% | 4.1% | -7.1% |
-| UNDER if prior under% >= 70% / OVER if <= 30% | 76 | 47.4% | 5.7% | -9.6% |
+| UNDER if prior under% >= 55% / OVER if <= 45% | 424 | 50.5% | 2.4% | -3.6% |
+| UNDER if prior under% >= 60% / OVER if <= 40% | 295 | 50.5% | 2.9% | -3.6% |
+| UNDER if prior under% >= 65% / OVER if <= 35% | 163 | 49.7% | 3.9% | -5.1% |
+| UNDER if prior under% >= 70% / OVER if <= 30% | 83 | 48.2% | 5.5% | -8.0% |
 
 **receptions, WR2**
 
 | Rule | Bets | Win % | ± 1 SE | ROI |
 |---|---|---|---|---|
-| bet every UNDER (baseline) | 569 | 54.7% | 2.1% | +4.3% |
-| UNDER if prior under% >= 55% / OVER if <= 45% | 460 | 53.0% | 2.3% | +1.3% |
-| UNDER if prior under% >= 60% / OVER if <= 40% | 352 | 53.7% | 2.7% | +2.5% |
-| UNDER if prior under% >= 65% / OVER if <= 35% | 239 | 57.3% | 3.2% | +9.4% |
-| UNDER if prior under% >= 70% / OVER if <= 30% | 181 | 59.1% | 3.7% | +12.9% |
+| bet every UNDER (baseline) | 569 | 54.8% | 2.1% | +4.7% |
+| UNDER if prior under% >= 55% / OVER if <= 45% | 449 | 52.1% | 2.4% | -0.5% |
+| UNDER if prior under% >= 60% / OVER if <= 40% | 344 | 53.5% | 2.7% | +2.1% |
+| UNDER if prior under% >= 65% / OVER if <= 35% | 232 | 56.9% | 3.3% | +8.6% |
+| UNDER if prior under% >= 70% / OVER if <= 30% | 176 | 59.7% | 3.7% | +13.9% |
 
 **Robustness: WR2 at the 65% / 35% cut**, split by season and with the prior record restricted to the same season (defenses change between years).
 
 | Market | History | Season | Bets | Win % | ROI |
 |---|---|---|---|---|---|
-| rec yds | carries over | 2025 | 115 | 59.1% | +12.9% |
-| rec yds | carries over | 2026 | 131 | 58.0% | +10.8% |
-| rec yds | same season only | 2025 | 115 | 59.1% | +12.9% |
-| rec yds | same season only | 2026 | 104 | 58.7% | +12.0% |
-| receptions | carries over | 2025 | 129 | 56.6% | +8.0% |
-| receptions | carries over | 2026 | 110 | 58.2% | +11.1% |
-| receptions | same season only | 2025 | 129 | 56.6% | +8.0% |
-| receptions | same season only | 2026 | 96 | 61.5% | +17.3% |
+| rec yds | carries over | 2025 | 112 | 59.8% | +14.2% |
+| rec yds | carries over | 2026 | 128 | 57.0% | +8.9% |
+| rec yds | same season only | 2025 | 112 | 59.8% | +14.2% |
+| rec yds | same season only | 2026 | 103 | 58.3% | +11.2% |
+| receptions | carries over | 2025 | 128 | 56.2% | +7.4% |
+| receptions | carries over | 2026 | 104 | 57.7% | +10.1% |
+| receptions | same season only | 2025 | 128 | 56.2% | +7.4% |
+| receptions | same season only | 2026 | 95 | 61.1% | +16.6% |
 
 ## 5. Does taking away WR1 push the ball to WR2?
 
 Rec yds, 731 team-games with both a WR1 and WR2 line.
 
-- WR2 goes over: 47.1% overall
-- when WR1 went **under**: 48.2%
-- when WR1 went **over**: 45.8%
+- WR2 goes over: 46.8% overall
+- when WR1 went **under**: 47.8%
+- when WR1 went **over**: 45.7%
 - correlation of WR1 over and WR2 over in the same game: -0.02
 
 ## 6. Defense records vs WR1 rec yds (all seasons)
@@ -135,24 +135,24 @@ Shown for reference. Read section 2 and 3 before trusting any row: with ~20 game
 | NE | 13-9 (59.1%) | +4% | 11-11 (50.0%) | no |
 | LAC | 14-10 (58.3%) | +1% | 17-7 (70.8%) | no |
 | CIN | 14-10 (58.3%) | -9% | 13-11 (54.2%) | no |
-| MIN | 13-10 (56.5%) | +5% | 16-7 (69.6%) | yes |
+| MIN | 13-10 (56.5%) | +2% | 16-7 (69.6%) | yes |
 | MIA | 13-11 (54.2%) | +3% | 16-8 (66.7%) | no |
 | LAR | 13-11 (54.2%) | +5% | 10-12 (45.5%) | no |
 | WAS | 12-11 (52.2%) | +1% | 9-14 (39.1%) | no |
 | CAR | 12-12 (50.0%) | +16% | 13-10 (56.5%) | yes |
 | ATL | 12-12 (50.0%) | +19% | 13-10 (56.5%) | yes |
-| DEN | 11-11 (50.0%) | +7% | 13-8 (61.9%) | yes |
+| DEN | 11-11 (50.0%) | +4% | 13-8 (61.9%) | yes |
 | KC | 11-11 (50.0%) | -11% | 10-11 (47.6%) | yes |
-| CHI | 12-12 (50.0%) | +11% | 12-12 (50.0%) | yes |
+| CHI | 12-12 (50.0%) | +11% | 13-11 (54.2%) | yes |
 | PIT | 12-12 (50.0%) | +29% | 11-13 (45.8%) | no |
 | NO | 12-12 (50.0%) | +1% | 12-10 (54.5%) | no |
 | HOU | 11-11 (50.0%) | +12% | 11-12 (47.8%) | no |
 | JAX | 11-12 (47.8%) | +14% | 16-7 (69.6%) | no |
 | GB | 11-12 (47.8%) | +23% | 11-12 (47.8%) | no |
 | CLE | 11-13 (45.8%) | +8% | 13-9 (59.1%) | no |
-| TEN | 11-13 (45.8%) | +29% | 5-18 (21.7%) | no |
-| DAL | 11-14 (44.0%) | +9% | 8-16 (33.3%) | no |
+| TEN | 11-13 (45.8%) | +29% | 6-17 (26.1%) | no |
 | IND | 11-14 (44.0%) | +8% | 14-10 (58.3%) | yes |
 | BUF | 10-13 (43.5%) | +15% | 16-7 (69.6%) | no |
+| DAL | 10-15 (40.0%) | +14% | 8-16 (33.3%) | no |
 | BAL | 8-17 (32.0%) | +47% | 7-18 (28.0%) | no |
 | NYG | 5-18 (21.7%) | +40% | 16-7 (69.6%) | no |

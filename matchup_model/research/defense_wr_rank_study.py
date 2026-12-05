@@ -94,7 +94,11 @@ def build() -> pd.DataFrame:
     d = lines.merge(a, on=["season", "week", "name_key"], how="inner")
     # pregame rank from the rec-yds line
     yl = d[d.market.eq("rec yds")][["season", "week", "team", "name_key", "line"]]
-    yl = yl.sort_values("line", ascending=False)
+    rl = d[d.market.eq("receptions")][["season", "week", "name_key", "line"]].rename(columns={"line": "rec_line"})
+    yl = yl.merge(rl, on=["season", "week", "name_key"], how="left").fillna({"rec_line": -1.0})
+    # ties on the rec-yds line: the higher receptions line ranks first, then the name. A plain sort_values("line") leaves tied WRs in
+    # an order that changes between platforms, which moved WR2 / WR3 results by about a point (fixed 2026-12-05).
+    yl = yl.sort_values(["line", "rec_line", "name_key"], ascending=[False, False, True], kind="mergesort")
     yl["rank"] = yl.groupby(["season", "week", "team"]).cumcount() + 1
     d = d.merge(yl[["season", "week", "team", "name_key", "rank"]], on=["season", "week", "team", "name_key"], how="inner")
     d["actual"] = np.where(d.market.eq("rec yds"), d.rec_yds, d.rec)
@@ -341,7 +345,7 @@ def main():
         L.append(f"| {x.opp} | {int(x.unders)}-{int(x.n - x.unders)} ({pct(x.under_pct)}) | {x.avg_miss_pct:+.0%} | {w2s} | "
                  f"{'yes' if same.get(x.opp, False) else 'no'} |")
     L.append("")
-    REPORT.write_text("\n".join(L))
+    REPORT.write_text("\n".join(L), encoding="utf-8")      # arrows in the text: Windows' default codepage cannot write them
     print(REPORT)
     return d
 
