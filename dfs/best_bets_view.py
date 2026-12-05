@@ -152,12 +152,14 @@ def _wr2_section(data: dict) -> None:
                              else ""),
                  "Defense vs WR2s this season": f"{p['opp']}: {p['def_unders']} of {p['def_n']} went under",
                  "Lines up": f"{p['spot']} ({W2.slot_pct(p['slot_share'])}% slot)" if p.get("spot") else "",
-                 "Also a recommended single": "yes" if p.get("also_recommended") else "",
+                 "Recommended single": ("same bet" if p.get("also_recommended") else "opposite (UNDER)" if p.get("against_single") else ""),
                  **({"Result": p.get("result") or ""} if graded else {})} for p in picks]
         st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
         if any(p.get("spot") for p in picks):
             st.caption("Lines up = where the WR2 has run his routes this season (in brackets, the share from the slot). Not part of the rule: "
-                       "the live record is split by it to check whether slot WR2s keep beating outside WR2s.")
+                       "the live record is split by it to check whether slot WR2s keep beating outside WR2s. 'opposite (UNDER)' = the "
+                       "recommended singles hold the UNDER of the same line: the single has the audited record, and outside WR2 OVERs were "
+                       "about break-even in the history.")
     else:
         st.info("No team's WR2 faces a qualifying defense this week (or the lines are not posted yet).")
     if live.get("n"):

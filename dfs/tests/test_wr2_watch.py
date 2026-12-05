@@ -78,7 +78,7 @@ def _row(player, team, opp, market, line, price=-115, over=-105, commence=SUN, p
 def test_picks_follow_the_cut_the_minimum_and_kickoff():
     rows = [_row("A1", "DAL", "NYG", "rec yds", 70.5), _row("A2", "DAL", "NYG", "rec yds", 45.5, in_rule=True, ev=0.05),
             _row("A2", "DAL", "NYG", "receptions", 3.5, price=-130, over=110),
-            _row("B1", "WAS", "TEN", "rec yds", 60.5), _row("B2", "WAS", "TEN", "rec yds", 35.5, price=-110, over=-110),
+            _row("B1", "WAS", "TEN", "rec yds", 60.5), _row("B2", "WAS", "TEN", "rec yds", 35.5, price=-110, over=-110, in_rule=True, ev=0.02),
             _row("C1", "KC", "LA", "rec yds", 60.5, commence=THU), _row("C2", "KC", "LA", "rec yds", 30.5, commence=THU),
             _row("T1", "NE", "BUF", "rec yds", 80.5, pos="TE"), _row("N2", "NE", "BUF", "rec yds", 30.5)]
     rec = {("NYG", "rec yds"): (11, 9), ("NYG", "receptions"): (4, 4), ("TEN", "rec yds"): (11, 1), ("LA", "rec yds"): (10, 9),
@@ -89,7 +89,8 @@ def test_picks_follow_the_cut_the_minimum_and_kickoff():
     assert set(got) == {("A2", "rec yds"), ("B2", "rec yds")}       # receptions: only 4 games; KC @ LA started; NE has one WR line
     a, b = got[("A2", "rec yds")], got[("B2", "rec yds")]
     assert (a["side"], a["price"], a["fd_price"], a["also_recommended"], a["wr1"]) == ("under", -115, -120, True, "A1")
-    assert (b["side"], b["price"], b["fd_price"], b["also_recommended"]) == ("over", -110, 100, False)
+    assert (b["side"], b["price"], b["fd_price"], b["also_recommended"], b["against_single"]) == ("over", -110, 100, False, True)
+    assert a["against_single"] is False                           # an UNDER that is also a single agrees with it
     assert abs(a["p_market"] - 0.5108) < 0.001                   # -115 / -105, no vig
     assert (a["spot"], a["slot_share"], b["spot"], b["slot_share"]) == ("slot", 0.71, None, None)
     rec[("NYG", "rec yds")] = (10, 6)                             # 60%: neither side
@@ -177,7 +178,7 @@ def _week(graded: bool) -> dict:
          "side": "under", "line": 45.5, "price": -115, "p_market": 0.5, "fd_line": 45.5, "fd_price": -120, "wr1": "A1", "def_n": 11,
          "def_unders": 9, "def_rate": 0.818, "also_recommended": True, "slot_share": 0.72, "spot": "slot"}
     q = dict(p, player="B2", team="WAS", opp="TEN", game="WAS @ TEN", side="over", line=35.5, price=-110, fd_price=None, def_unders=1,
-             also_recommended=False, slot_share=None, spot=None)
+             also_recommended=False, against_single=True, slot_share=None, spot=None)
     if graded:
         p["result"], q["result"] = "win", "loss"
     return {"season": 2026, "week": 13, "meta": {}, "singles": [], "pool": [], "tickets": {},
@@ -198,5 +199,6 @@ def test_screen_shows_the_wr2_tracking_picks(monkeypatch, graded):
     assert list(table["Bet"]) == ["A2 UNDER 45.5 rec yds", "B2 OVER 35.5 rec yds"]
     assert list(table["FanDuel"]) == ["45.5 at -120", ""]
     assert list(table["Lines up"]) == ["slot (72% slot)", ""]
+    assert list(table["Recommended single"]) == ["same bet", "opposite (UNDER)"]
     assert ("Result" in table.columns) == graded
     assert any("1 won" in m.value for m in at.markdown) == graded

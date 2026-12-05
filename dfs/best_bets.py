@@ -510,12 +510,13 @@ def score(season: int, week: int, model: dict, say=print) -> tuple[list[dict], d
     if not files:
         raise RuntimeError(f"no saved pull for week {week}; run without --no-pull")
     ctx = Context(season)
-    rows, pulled, books_seen, wx_at = [], [], set(), []
+    rows, pulled, pulled_started, books_seen, wx_at = [], [], [], set(), []
     now = datetime.now(timezone.utc)
     for f in files:
         blob = json.loads(f.read_text(encoding="utf-8"))
         e, raw = blob["event"], blob["odds"]
-        pulled.append(blob["pulled_at"])
+        started = datetime.strptime(e["commence_time"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) <= now
+        (pulled_started if started else pulled).append(blob["pulled_at"])   # the screen's "lines pulled": games still to play
         wx = blob.get("weather")
         if wx is None and datetime.strptime(e["commence_time"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) > now:
             wx = _event_weather(season, week, e)          # a pull saved before the weather flag existed: forecast now, keep it with the pull
@@ -568,6 +569,8 @@ def score(season: int, week: int, model: dict, say=print) -> tuple[list[dict], d
                          "price_part": in_price_part(market, up, model["rule"], line=point, vac_tgt=c.get("vac_tgt")),
                          "in_rule": in_rule(market, up, z, model["rule"], line=point, vac_tgt=c.get("vac_tgt"), spread_fav=sf),
                          "ctx": _ctx_fields(c)})
+    # oldest pull among the games still to play (a game already played keeps its last pre-kickoff pull, which would read as stale)
+    pulled = pulled or pulled_started
     meta = {"lines_pulled_at": _fmt_ts(min(pulled)) if pulled else "?", "n_lines": len(rows), "n_games": len(files),
             "books": sorted(books_seen), **({"weather_at": _fmt_ts(max(wx_at))} if wx_at else {})}
     say(f"scored {len(rows)} DraftKings props from {len(files)} games ({len(books_seen)} books quoted); "
@@ -803,8 +806,9 @@ def _print_wr2(block: dict) -> None:
     print(f"WR2 tracking picks (not recommended bets): {len(ps)}")
     for p in ps:
         spot = f", {p['spot']}: {W2.slot_pct(p['slot_share'])}% of routes in the slot" if p.get("spot") else ""
+        tag = "  [also a recommended single]" if p.get("also_recommended") else "  [the single is the UNDER]" if p.get("against_single") else ""
         print(f"  {p['player']} ({p['team']}{spot}) {p['side'].upper()} {p['line']:g} {p['market']} {p['price']:+d} vs {p['opp']} "
-              f"(held {p['def_unders']} of {p['def_n']} WR2s under)  {p['kickoff']}")
+              f"(held {p['def_unders']} of {p['def_n']} WR2s under)  {p['kickoff']}{tag}")
 
 
 def main(argv: list[str]) -> int:

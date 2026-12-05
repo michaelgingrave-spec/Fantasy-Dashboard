@@ -190,7 +190,8 @@ def picks(rows: list[dict], records: dict, now: datetime | None = None, cut: flo
                         "fd_price": None if fd_price is None else int(fd_price), "wr1": wr1["player"],
                         "def_n": n, "def_unders": unders, "def_rate": round(rate, 3), "slot_share": share,
                         "spot": None if share is None else ("slot" if share >= SLOT_CUT else "outside"),
-                        "also_recommended": bool(side == "under" and row.get("in_rule") and row.get("ev", 0) > 0)})
+                        "also_recommended": bool(side == "under" and row.get("in_rule") and row.get("ev", 0) > 0),
+                        "against_single": bool(side == "over" and row.get("in_rule") and row.get("ev", 0) > 0)})
     return out
 
 
