@@ -94,6 +94,29 @@ def test_locks_hold_under_the_default_rules(slate, solver):
     assert counts.max() <= int(np.ceil(0.4 * 10))
 
 
+def te_heavy_slate(seed: int = 5) -> pd.DataFrame:
+    """TEs so cheap for their points that an unlimited build puts a second one at FLEX."""
+    s = make_slate(seed)
+    te = s["pos"] == "TE"
+    s.loc[te, "proj"] = s.loc[te, "proj"] * 2.5
+    s.loc[te, "ceiling"] = s.loc[te, "proj"] * 1.6
+    return s
+
+
+def test_max_one_te_keeps_the_flex_for_an_rb_or_wr(solver):
+    sl = te_heavy_slate()
+    free = build_portfolio(sl, MMConfig(n_lineups=6, seed=5))
+    assert any((lu.players["pos"] == "TE").sum() == 2 for lu in free)                       # the slate does tempt a second TE
+    capped = build_portfolio(sl, MMConfig(n_lineups=6, seed=5, max_te=1))
+    assert len(capped) == 6
+    for lu in capped:
+        p = lu.players
+        assert (p["pos"] == "TE").sum() == 1
+        assert p.loc[p["slot"] == "FLEX", "pos"].iloc[0] in ("RB", "WR")
+        qb = p[p["pos"] == "QB"].iloc[0]
+        assert len(p[(p["team"] == qb["team"]) & p["pos"].isin(["WR", "TE"])]) >= 2           # the default stack still holds
+
+
 def test_a_player_locked_and_excluded_is_reported(slate):
     pid = slate[slate["pos"] == "QB"]["dk_id"].iloc[0]
     with pytest.raises(OptimizerError, match="Locked and excluded"):

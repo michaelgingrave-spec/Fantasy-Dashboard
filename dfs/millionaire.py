@@ -29,6 +29,7 @@ class MMConfig:
     min_games: int = 0                   # players from at least this many games (0 = no requirement)
     min_teams: int = 0
     dst_vs: str = "lineup"               # 'any' | 'qb' | 'lineup': no offensive player in the lineup may face its own defense
+    max_te: int | None = None            # 1 = one TE only, so the FLEX is an RB or WR (a preference: the 138-week test found no edge either way)
     min_salary: int = 49000
     # objective
     lean: float = 0.5                    # 0 = projection, 1 = ceiling
@@ -46,7 +47,7 @@ class MMConfig:
 
     def rules(self) -> Rules:
         return Rules(min_salary=self.min_salary, max_from_team=self.max_from_team, qb_stack=self.qb_stack, bring_back=self.bring_back, min_games=self.min_games,
-                     min_teams=self.min_teams, dst_vs=self.dst_vs, own_max=self.own_max, min_low_own=self.min_low_own, low_own=self.low_own)
+                     min_teams=self.min_teams, dst_vs=self.dst_vs, max_te=self.max_te, own_max=self.own_max, min_low_own=self.min_low_own, low_own=self.low_own)
 
 
 def _prepare(slate: pd.DataFrame, cfg: MMConfig) -> pd.DataFrame:

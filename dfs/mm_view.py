@@ -226,6 +226,9 @@ def render(week: int, slate_df: pd.DataFrame, pick: str, pick_type: str) -> None
                                     "QB + 2 put about 1.2x as many lineups in a week's top 5% as no requirement (QB + 1: 1.1x). See the evidence panel above.")
     bring = b2.checkbox("Bring-back (an opposing WR/TE)", value=True, key="mm_bring",
                         help="Require a pass catcher from the QB's opponent. It adds little to a one-man stack, but on top of QB + 2 it raised the top-5% rate from 1.2x to 1.3x and the top-1% rate from 1.5x to 2.3x of ordinary lineups.")
+    one_te = b2.checkbox("Max one TE (FLEX is an RB or WR)", value=False, key="mm_onete",
+                         help="Every lineup gets exactly one TE. A preference, not an edge: in the 138-week test, lineups held to one TE reached a week's top 5% at 0.92x the rate of "
+                              "ordinary lineups and the top 1% at 1.2x, both within noise, and a TE was at FLEX in 22 of the 138 weekly best lineups.")
     team_label = b3.selectbox("Most players from one team", list(TEAM_CAP_OPTIONS), index=0, key="mm_teamcap",
                               help="Counts the QB and every RB/WR/TE (the defense is separate). 99% of the best lineups held 3 or fewer from one team; the cap on its own made no measurable difference.")
 
@@ -262,7 +265,7 @@ def render(week: int, slate_df: pd.DataFrame, pick: str, pick_type: str) -> None
         st.caption("Randomness is on: click Build again for a different set of combinations.")
     if build:
         cfg = MMConfig(n_lineups=n_lineups, qb_stack=STACK_OPTIONS[stack_label], bring_back=1 if bring else 0, max_from_team=TEAM_CAP_OPTIONS[team_label],
-                       min_games=min_games, min_teams=min_teams, dst_vs=DST_OPTIONS[dst_label], min_salary=min_salary, lean=lean, jitter=jitter, max_exposure=max_exp,
+                       min_games=min_games, min_teams=min_teams, dst_vs=DST_OPTIONS[dst_label], max_te=1 if one_te else None, min_salary=min_salary, lean=lean, jitter=jitter, max_exposure=max_exp,
                        min_uniques=min_uniq, locks=[labels[x] for x in lock_lbls], excludes=[labels[x] for x in excl_lbls],
                        own_max=float(own_max) if use_own else None, min_low_own=min_low if use_own else 0)
         try:
@@ -280,7 +283,8 @@ def render(week: int, slate_df: pd.DataFrame, pick: str, pick_type: str) -> None
     shown_slate = st.session_state.get("mm_slate", slate)
     s = portfolio_summary(lineups, shown_slate)
     st.success(f"{s['lineups']} lineups · {s['unique_players']} unique players · proj {s['proj_min']:.1f}–{s['proj_max']:.1f} (mean {s['proj_mean']:.1f}) · "
-               f"{100 * s['with_stack']:.0f}% stacked · {100 * s['with_back']:.0f}% with a bring-back · {s['mean_teams']:.1f} teams / {s['mean_games']:.1f} games per lineup")
+               f"{100 * s['with_stack']:.0f}% stacked · {100 * s['with_back']:.0f}% with a bring-back · {s['mean_teams']:.1f} teams / {s['mean_games']:.1f} games per lineup · "
+               f"{sum(int((lu.players['pos'] == 'TE').sum() >= 2) for lu in lineups)} with two TEs")
     asked = int(st.session_state.get("mm_asked", len(lineups)))
     if len(lineups) < asked:
         st.warning(f"Only {len(lineups)} of the {asked} lineups you asked for could be built: after these, no further lineup fits the locks, the max exposure, the 'min players different' "

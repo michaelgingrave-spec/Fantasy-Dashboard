@@ -107,6 +107,30 @@ def _screen():
     V.render(11, make_slate(), "Main · 5 games", V.MAIN_SLATE_TYPE)
 
 
+def _te_heavy_screen():
+    from test_millionaire import te_heavy_slate
+
+    from dfs import mm_view as V
+    V._evidence = lambda: None
+    V.render(11, te_heavy_slate(), "Main · 5 games", V.MAIN_SLATE_TYPE)
+
+
+def test_the_max_one_te_switch_reaches_the_builder():
+    at = AppTest.from_function(_te_heavy_screen, default_timeout=180).run()
+    assert not at.exception, [e.value for e in at.exception]
+    assert at.checkbox(key="mm_onete").value is False                                       # off by default
+    at.number_input(key="mm_n").set_value(4).run()
+    at.button(key="mm_build").click().run()
+    assert any((lu.players["pos"] == "TE").sum() == 2 for lu in at.session_state["mm_lineups"])
+    assert any("with two TEs" in s.value and not s.value.endswith(" 0 with two TEs") for s in at.success)
+    at.checkbox(key="mm_onete").check().run()
+    at.button(key="mm_build").click().run()
+    assert not at.exception, [e.value for e in at.exception]
+    lineups = at.session_state["mm_lineups"]
+    assert len(lineups) == 4 and all((lu.players["pos"] == "TE").sum() == 1 for lu in lineups)
+    assert any(s.value.endswith(" 0 with two TEs") for s in at.success)
+
+
 def test_the_built_screen_shows_full_lineups_not_just_the_stack():
     at = AppTest.from_function(_screen, default_timeout=180).run()
     assert not at.exception, [e.value for e in at.exception]
