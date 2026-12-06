@@ -362,3 +362,17 @@ def test_screen_without_a_saved_week(monkeypatch):
     at = AppTest.from_function(_screen).run(timeout=30)
     assert not at.exception
     assert any("No recommendations saved" in i.value for i in at.info)
+
+
+@pytest.mark.parametrize("argv", [["--help"], ["-h"], ["13", "--help"], ["13", "--bogus"], ["--floor5000"]])
+def test_help_and_unknown_options_never_buy_lines(monkeypatch, capsys, argv):
+    """`--help` used to fall through to a full pull (39 credits); an unknown flag must not buy either."""
+    def no_pull(*a, **k):
+        raise AssertionError("pull() must not run")
+    monkeypatch.setattr(BB, "pull", no_pull)
+    code = BB.main(argv)
+    out = capsys.readouterr().out
+    if "--help" in argv or "-h" in argv:
+        assert code == 0 and "Recommended bets" in out
+    else:
+        assert code == 2 and "nothing bought" in out

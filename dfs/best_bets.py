@@ -811,7 +811,19 @@ def _print_wr2(block: dict) -> None:
               f"(held {p['def_unders']} of {p['def_n']} WR2s under)  {p['kickoff']}{tag}")
 
 
+FLAGS = ("--weather", "--push", "--grade", "--wr2", "--no-pull", "--no-refresh", "--all-games")
+FLAG_PREFIXES = ("--log=", "--floor=")
+
+
 def main(argv: list[str]) -> int:
+    # A bare run BUYS lines, so anything unrecognised (including --help, which once bought a pull by falling through) stops here.
+    if any(a in ("-h", "--help") for a in argv):
+        print(__doc__)
+        return 0
+    bad = [a for a in argv if a.startswith("-") and a not in FLAGS and not a.startswith(FLAG_PREFIXES)]
+    if bad:
+        print(f"unknown option(s) {' '.join(bad)}: nothing bought. Options: {', '.join(FLAGS + tuple(p + '...' for p in FLAG_PREFIXES))}")
+        return 2
     log = next((a.split("=", 1)[1] for a in argv if a.startswith("--log=")), None)
     if log:                                              # the scheduled run has no console (pythonw): keep a log instead
         sys.stdout = sys.stderr = open(log, "a", encoding="utf-8")
