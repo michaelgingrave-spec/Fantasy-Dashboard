@@ -1,0 +1,196 @@
+item,key,name,pos,vol_2022_24,games,raw,se,common,shrunk,post_p
+WR:game:man,khalil shakir|WR,Khalil Shakir,WR,777.0,46,-0.41466,0.15612,0.01507,-0.09603,0.9192
+WR:game:man,jahan dotson|WR,Jahan Dotson,WR,1320.0,46,0.23765,0.11018,0.01507,0.10672,0.9026
+WR:game:man,braxton berrios|WR,Braxton Berrios,WR,510.0,38,-0.24453,0.128,0.01507,-0.07359,0.882
+WR:game:man,dj chark|WR,D.J. Chark,WR,815.0,32,-0.54247,0.21383,0.01507,-0.07231,0.849
+WR:game:man,diontae johnson|WR,Diontae Johnson,WR,1188.0,42,-0.35543,0.16951,0.01507,-0.06949,0.8518
+WR:game:man,tyler boyd|WR,Tyler Boyd,WR,1441.0,49,-0.20223,0.12139,0.01507,-0.06441,0.8605
+WR:game:man,van jefferson|WR,Van Jefferson,WR,983.0,45,0.24055,0.1276,0.01507,0.0924,0.8496
+WR:game:man,dontayvion wicks|WR,Dontayvion Wicks,WR,504.0,32,-0.45536,0.21756,0.01507,-0.05653,0.8005
+WR:game:man,curtis samuel|WR,Curtis Samuel,WR,1062.0,47,0.16713,0.10759,0.01507,0.07944,0.8211
+WR:game:man,dk metcalf|WR,DK Metcalf,WR,1558.0,48,0.19568,0.12481,0.01507,0.07882,0.805
+WR:game:blitz,davante adams|WR,Davante Adams,WR,1626.0,48,-0.59017,0.19601,0.04477,-0.16829,0.9697
+WR:game:blitz,nick westbrook ikhine|WR,Nick Westbrook-Ikhine,WR,1056.0,48,0.44043,0.13209,0.04477,0.2531,0.9851
+WR:game:blitz,rashod bateman|WR,Rashod Bateman,WR,829.0,39,0.53038,0.19811,0.04477,0.20543,0.9207
+WR:game:blitz,parker washington|WR,Parker Washington,WR,524.0,24,-0.28865,0.15243,0.04477,-0.10696,0.93
+WR:game:blitz,romeo doubs|WR,Romeo Doubs,WR,1037.0,43,-0.22515,0.13382,0.04477,-0.0956,0.9271
+WR:game:blitz,hunter renfrow|WR,Hunter Renfrow,WR,533.0,27,0.36186,0.16084,0.04477,0.18068,0.9016
+WR:game:blitz,brandin cooks|WR,Brandin Cooks,WR,1156.0,39,0.40629,0.18127,0.04477,0.17899,0.8879
+WR:game:blitz,terry mclaurin|WR,Terry McLaurin,WR,1643.0,51,-0.20346,0.13643,0.04477,-0.08193,0.9032
+WR:game:blitz,noah brown|WR,Noah Brown,WR,929.0,37,0.58048,0.25128,0.04477,0.1707,0.8493
+WR:game:blitz,nico collins|WR,Nico Collins,WR,983.0,37,-0.67455,0.30253,0.04477,-0.08105,0.84
+WR:game:blitz,deandre hopkins|WR,DeAndre Hopkins,WR,1131.0,42,-0.28391,0.18229,0.04477,-0.0764,0.8632
+WR:game:blitz,chris olave|WR,Chris Olave,WR,1107.0,39,-0.35542,0.21654,0.04477,-0.07236,0.8413
+WR:game:blitz,demarcus robinson|WR,Demarcus Robinson,WR,1005.0,47,0.30084,0.15203,0.04477,0.16164,0.8724
+WR:game:blitz,jamarr chase|WR,Ja'Marr Chase,WR,1758.0,45,-0.29513,0.20557,0.04477,-0.06219,0.8232
+WR:game:blitz,rome odunze|WR,Rome Odunze,WR,536.0,17,-0.15817,0.13301,0.04477,-0.06138,0.8651
+WR:game:blitz,drake london|WR,Drake London,WR,1353.0,50,0.29334,0.16503,0.04477,0.14819,0.8344
+WR:game:blitz,devin duvernay|WR,Devin Duvernay,WR,521.0,34,-0.19851,0.17331,0.04477,-0.05071,0.8104
+WR:game:blitz,jauan jennings|WR,Jauan Jennings,WR,874.0,44,-0.2138,0.18233,0.04477,-0.05053,0.8054
+WR:game:blitz,michael gallup|WR,Michael Gallup,WR,764.0,31,0.25673,0.15649,0.04477,0.13848,0.8161
+WR:game:blitz,dk metcalf|WR,DK Metcalf,WR,1558.0,48,0.21699,0.13721,0.04477,0.13218,0.8144
+WR:game:epa_db,tyreek hill|WR,Tyreek Hill,WR,1439.0,50,0.70556,0.25409,0.03049,0.17063,0.887
+WR:game:epa_db,puka nacua|WR,Puka Nacua,WR,814.0,28,-0.68376,0.27359,0.03049,-0.10116,0.8688
+WR:game:epa_db,chris moore|WR,Chris Moore,WR,663.0,37,-0.79354,0.30094,0.03049,-0.09918,0.8613
+WR:game:epa_db,adam thielen|WR,Adam Thielen,WR,1507.0,44,-0.22441,0.12898,0.03049,-0.09802,0.9197
+WR:game:epa_db,rondale moore|WR,Rondale Moore,WR,702.0,25,0.35698,0.16379,0.03049,0.15674,0.8924
+WR:game:epa_db,mike evans|WR,Mike Evans,WR,1445.0,46,0.56608,0.23529,0.03049,0.15583,0.8646
+WR:game:epa_db,robert woods|WR,Robert Woods,WR,966.0,46,0.26434,0.12112,0.03049,0.15572,0.9211
+WR:game:epa_db,marvin jones|WR,Marvin Jones,WR,518.0,22,0.35428,0.17119,0.03049,0.14898,0.8737
+WR:game:epa_db,devante parker|WR,DeVante Parker,WR,595.0,26,0.59192,0.25301,0.03049,0.14783,0.8448
+WR:game:epa_db,keenan allen|WR,Keenan Allen,WR,1301.0,38,-0.26735,0.16393,0.03049,-0.08455,0.8706
+WR:game:epa_db,terrace marshall|WR,Terrace Marshall,WR,556.0,30,0.34479,0.17159,0.03049,0.14517,0.8657
+WR:game:epa_db,dj chark|WR,D.J. Chark,WR,815.0,32,0.44413,0.21119,0.03049,0.14422,0.8478
+WR:game:epa_db,brandon aiyuk|WR,Brandon Aiyuk,WR,1091.0,40,0.43448,0.20905,0.03049,0.14322,0.8463
+WR:game:epa_db,jordan addison|WR,Jordan Addison,WR,1027.0,32,-0.28186,0.17431,0.03049,-0.08121,0.858
+WR:game:epa_db,cedric tillman|WR,Cedric Tillman,WR,588.0,25,0.31518,0.16323,0.03049,0.14104,0.8614
+WR:game:epa_db,trent sherfield|WR,Trent Sherfield,WR,574.0,49,-0.19948,0.13558,0.03049,-0.07971,0.8798
+WR:game:epa_db,allen lazard|WR,Allen Lazard,WR,1185.0,41,-0.22352,0.14982,0.03049,-0.07866,0.8668
+WR:game:epa_db,christian watson|WR,Christian Watson,WR,716.0,38,-0.67955,0.31639,0.03049,-0.07213,0.8032
+WR:game:epa_db,tyler boyd|WR,Tyler Boyd,WR,1441.0,49,0.19831,0.10478,0.03049,0.13225,0.8938
+WR:game:epa_db,rome odunze|WR,Rome Odunze,WR,536.0,17,0.32627,0.1923,0.03049,0.12332,0.8056
+TE:game:man,cole kmet|TE,Cole Kmet,TE,1184.0,51,-0.3283,0.14665,-0.00312,-0.08373,0.8652
+TE:game:man,jordan akins|TE,Jordan Akins,TE,673.0,49,0.27989,0.15412,-0.00312,0.06192,0.8107
+TE:game:epa_db,durham smythe|TE,Durham Smythe,TE,531.0,47,-0.44687,0.11848,0.02884,-0.14874,0.9929
+TE:game:epa_db,isaiah likely|TE,Isaiah Likely,TE,780.0,49,-0.48586,0.16933,0.02884,-0.08737,0.9257
+TE:game:epa_db,jordan akins|TE,Jordan Akins,TE,673.0,49,0.39146,0.17515,0.02884,0.1065,0.831
+TE:game:epa_db,pat freiermuth|TE,Pat Freiermuth,TE,1093.0,45,0.27772,0.15124,0.02884,0.09547,0.8027
+TE:game:epa_db,logan thomas|TE,Logan Thomas,TE,810.0,30,0.17629,0.10517,0.02884,0.09232,0.8212
+RBrec:game:man,00-0035685,David Montgomery,RBrec,712.0,44,-0.51661,0.12365,-0.04426,-0.29338,0.9972
+RBrec:game:man,00-0032764,Derrick Henry,RBrec,691.0,50,0.58699,0.19265,-0.04426,0.15454,0.967
+RBrec:game:man,00-0037248,James Cook,RBrec,710.0,48,0.37273,0.18346,-0.04426,0.09602,0.9063
+RBrec:game:man,00-0039040,De'Von Achane,RBrec,585.0,28,-0.32404,0.14676,-0.04426,-0.16793,0.8975
+RBrec:game:man,00-0031376,Jerick McKinnon,RBrec,606.0,29,-0.44614,0.20591,-0.04426,-0.15958,0.8521
+RBrec:game:man,00-0037228,Jaylen Warren,RBrec,807.0,48,0.18902,0.13695,-0.04426,0.06687,0.8802
+RBrec:game:man,00-0036875,Rhamondre Stevenson,RBrec,1055.0,44,-0.22807,0.10787,-0.04426,-0.15354,0.9056
+RBrec:game:man,00-0035250,Devin Singletary,RBrec,1014.0,48,0.11476,0.09326,-0.04426,0.06107,0.9174
+RBrec:game:man,00-0037258,Dameon Pierce,RBrec,438.0,36,0.11173,0.09306,-0.04426,0.05921,0.9139
+RBrec:game:man,00-0038542,Bijan Robinson,RBrec,955.0,34,0.18779,0.14993,-0.04426,0.05587,0.8453
+RBrec:game:man,00-0030513,Latavius Murray,RBrec,456.0,29,0.11276,0.10258,-0.04426,0.05286,0.8857
+RBrec:game:man,00-0036973,Travis Etienne,RBrec,1200.0,49,-0.19382,0.09692,-0.04426,-0.14071,0.8924
+RBrec:game:man,00-0035700,Josh Jacobs,RBrec,1043.0,47,-0.24284,0.13749,-0.04426,-0.13847,0.8401
+RBrec:game:man,00-0037267,Jerome Ford,RBrec,748.0,31,0.16205,0.15588,-0.04426,0.04084,0.8023
+RBrec:game:man,00-0037256,Rachaad White,RBrec,1188.0,50,0.14593,0.14564,-0.04426,0.04053,0.8084
+RBrec:game:man,00-0037840,Kyren Williams,RBrec,988.0,36,-0.18164,0.10332,-0.04426,-0.12877,0.8515
+RBrec:game:man,00-0039165,Zach Charbonnet,RBrec,700.0,33,0.10271,0.12119,-0.04426,0.03472,0.813
+RBrec:game:man,00-0033376,Patrick Ricard,RBrec,523.0,51,0.06201,0.09064,-0.04426,0.02747,0.8323
+RBrec:game:twohigh,00-0036158,J.K. Dobbins,RBrec,401.0,22,0.24305,0.0713,-0.00172,0.13087,0.9942
+RBrec:game:twohigh,00-0036414,Cam Akers,RBrec,417.0,36,-0.30461,0.10858,-0.00172,-0.10397,0.9475
+RBrec:game:twohigh,00-0034844,Saquon Barkley,RBrec,1203.0,46,0.25399,0.10454,-0.00172,0.08901,0.9274
+RBrec:game:twohigh,00-0036875,Rhamondre Stevenson,RBrec,1055.0,44,0.24225,0.11011,-0.00172,0.07912,0.8989
+RBrec:game:twohigh,00-0035250,Devin Singletary,RBrec,1014.0,48,-0.15717,0.07582,-0.00172,-0.08116,0.9286
+RBrec:game:twohigh,00-0037256,Rachaad White,RBrec,1188.0,50,0.25859,0.11988,-0.00172,0.07503,0.8808
+RBrec:game:twohigh,00-0036251,Zack Moss,RBrec,640.0,33,-0.13989,0.07193,-0.00172,-0.07596,0.9204
+RBrec:game:twohigh,00-0039040,De'Von Achane,RBrec,585.0,28,0.39057,0.17689,-0.00172,0.06148,0.8133
+RBrec:game:twohigh,00-0033045,Ezekiel Elliott,RBrec,738.0,47,-0.14509,0.10014,-0.00172,-0.05544,0.8096
+RBrec:game:twohigh,00-0037840,Kyren Williams,RBrec,988.0,36,0.12932,0.09377,-0.00172,0.05148,0.8134
+RBrec:game:blitz,00-0036973,Travis Etienne,RBrec,1200.0,49,-0.2545,0.09211,-0.0365,-0.10829,0.9128
+RBrec:game:blitz,00-0032104,Ameer Abdullah,RBrec,662.0,46,-0.23522,0.10035,-0.0365,-0.09464,0.8579
+RBrec:game:blitz,00-0036875,Rhamondre Stevenson,RBrec,1055.0,44,-0.22483,0.10599,-0.0365,-0.08744,0.8223
+RBrec:game:blitz,00-0033893,Dalvin Cook,RBrec,654.0,34,-0.17355,0.09013,-0.0365,-0.08295,0.812
+RBrec:game:press,00-0033376,Patrick Ricard,RBrec,523.0,51,0.17876,0.09199,-0.01639,0.05549,0.901
+RBrec:game:press,00-0036275,D'Andre Swift,RBrec,995.0,47,0.35182,0.15036,-0.01639,0.04958,0.85
+RBrec:game:press,00-0032104,Ameer Abdullah,RBrec,662.0,46,-0.3068,0.13252,-0.01639,-0.08009,0.8477
+RBrec:game:press,00-0036158,J.K. Dobbins,RBrec,401.0,22,0.15656,0.10309,-0.01639,0.03845,0.8276
+RBrec:game:press,00-0033045,Ezekiel Elliott,RBrec,738.0,47,-0.27497,0.13549,-0.01639,-0.07117,0.8101
+RBrec:game:fp_rb,00-0036973,Travis Etienne,RBrec,1200.0,49,0.24789,0.09408,0.01325,0.07285,0.8956
+RBrec:game:fp_rb,00-0033553,James Conner,RBrec,970.0,42,0.41356,0.13851,0.01325,0.0676,0.8565
+RBrec:game:fp_rb,00-0035250,Devin Singletary,RBrec,1014.0,48,-0.14156,0.07811,0.01325,-0.03794,0.8728
+RBrec:game:fp_rb,00-0033376,Patrick Ricard,RBrec,523.0,51,-0.10712,0.07854,0.01325,-0.02626,0.81
+RBrush:game:ypc,00-0030513,Latavius Murray,RBrush,250.0,28,0.84654,0.23183,0.14506,0.34646,0.9475
+RBrush:game:ypc,00-0038555,Tank Bigsby,RBrush,218.0,28,-0.53956,0.26337,0.14506,-0.01777,0.8976
+RBrush:game:ypc,00-0036973,Travis Etienne,RBrush,637.0,49,0.54006,0.20088,0.14506,0.28297,0.8774
+RBrush:game:ypc,00-0033897,Joe Mixon,RBrush,712.0,45,-0.23635,0.21497,0.14506,0.02339,0.8419
+RBrush:game:ypc,00-0033553,James Conner,RBrush,627.0,42,0.42183,0.18966,0.14506,0.24904,0.8145
+RBrush:game:ypc,00-0036251,Zack Moss,RBrush,350.0,35,-0.08341,0.16259,0.14506,0.0422,0.8271
+RBrush:game:ypc,00-0034844,Saquon Barkley,RBrush,887.0,46,-0.11578,0.18776,0.14506,0.04583,0.8042
+QB:game:twohigh,00-0037077,Sam Howell,QB,753.0,19,-0.27738,0.0841,-0.00372,-0.06772,0.9422
+QB:game:twohigh,00-0037013,Zach Wilson,QB,714.0,21,0.07682,0.0358,-0.00372,0.04682,0.9626
+QB:game:twohigh,00-0036442,Joe Burrow,QB,1796.0,43,0.06469,0.03163,-0.00372,0.04303,0.9631
+QB:game:twohigh,00-0039732,Bo Nix,QB,640.0,17,0.13883,0.06903,-0.00372,0.04073,0.8756
+QB:game:twohigh,00-0033106,Jared Goff,QB,1843.0,51,0.05659,0.03829,-0.00372,0.0322,0.8879
+QB:game:twohigh,00-0036972,Mac Jones,QB,1163.0,35,0.05773,0.04108,-0.00372,0.03077,0.8688
+QB:game:twohigh,00-0029263,Russell Wilson,QB,1476.0,41,-0.03762,0.02992,-0.00372,-0.02768,0.8297
+QB:game:twohigh,00-0034857,Josh Allen,QB,1838.0,49,-0.03492,0.02892,-0.00372,-0.02621,0.8202
+QB:game:epa_db,00-0038102,Kenny Pickett,QB,852.0,29,0.10168,0.03425,0.0197,0.04898,0.9237
+QB:game:epa_db,00-0035228,Kyler Murray,QB,1349.0,36,-0.08071,0.04649,0.0197,-0.00357,0.8508
+QB:game:epa_db,00-0030565,Geno Smith,QB,1846.0,49,0.07491,0.03312,0.0197,0.04028,0.8455
+WR:play:man_vs_zone,quentin johnston|WR,Quentin Johnston,WR,796.0,32,-0.85257,0.27671,0.00822,-0.50396,0.9918
+WR:play:man_vs_zone,ceedee lamb|WR,CeeDee Lamb,WR,1588.0,49,1.56719,0.51696,0.00822,0.47006,0.9496
+WR:play:man_vs_zone,aj brown|WR,A.J. Brown,WR,1334.0,47,1.29468,0.47615,0.00822,0.43487,0.9401
+WR:play:man_vs_zone,george pickens|WR,George Pickens,WR,1410.0,48,1.13476,0.46481,0.00822,0.39395,0.9219
+WR:play:man_vs_zone,jaxon smith njigba|WR,Jaxon Smith-Njigba,WR,1000.0,34,0.88552,0.39399,0.00822,0.37686,0.9255
+WR:play:man_vs_zone,courtland sutton|WR,Courtland Sutton,WR,1364.0,48,1.16069,0.49287,0.00822,0.373,0.9058
+WR:play:man_vs_zone,calvin ridley|WR,Calvin Ridley,WR,1050.0,34,0.85172,0.38633,0.00822,0.37075,0.9238
+WR:play:man_vs_zone,robert woods|WR,Robert Woods,WR,913.0,46,-0.56612,0.26475,0.00822,-0.34564,0.9557
+WR:play:man_vs_zone,trent sherfield|WR,Trent Sherfield,WR,547.0,49,-0.6082,0.30222,0.00822,-0.33198,0.9351
+WR:play:man_vs_zone,tre tucker|WR,Tre Tucker,WR,785.0,33,1.05477,0.48648,0.00822,0.34541,0.889
+WR:play:man_vs_zone,jayden reed|WR,Jayden Reed,WR,690.0,33,-1.20581,0.54174,0.00822,-0.32819,0.8809
+WR:play:man_vs_zone,khalil shakir|WR,Khalil Shakir,WR,754.0,46,-0.8252,0.42703,0.00822,-0.30976,0.886
+WR:play:man_vs_zone,gabe davis|WR,Gabe Davis,WR,1221.0,42,-0.52166,0.27954,0.00822,-0.30446,0.9273
+WR:play:man_vs_zone,rashid shaheed|WR,Rashid Shaheed,WR,728.0,33,-0.80737,0.44422,0.00822,-0.28792,0.8657
+WR:play:man_vs_zone,christian kirk|WR,Christian Kirk,WR,1048.0,37,1.21865,0.59092,0.00822,0.30316,0.844
+WR:play:man_vs_zone,deandre hopkins|WR,DeAndre Hopkins,WR,1079.0,42,-0.66653,0.38623,0.00822,-0.28186,0.874
+WR:play:man_vs_zone,rondale moore|WR,Rondale Moore,WR,678.0,25,-0.54872,0.32376,0.00822,-0.28009,0.8921
+WR:play:man_vs_zone,ray ray mccloud|WR,Ray-Ray McCloud,WR,742.0,42,-0.65706,0.39003,0.00822,-0.27461,0.867
+WR:play:man_vs_zone,allen lazard|WR,Allen Lazard,WR,1141.0,41,0.58479,0.34335,0.00822,0.28976,0.8797
+WR:play:man_vs_zone,romeo doubs|WR,Romeo Doubs,WR,1006.0,43,-0.57154,0.37225,0.00822,-0.25156,0.8514
+WR:play:two_vs_single,ceedee lamb|WR,CeeDee Lamb,WR,1652.0,49,-1.31813,0.33447,-0.30307,-0.80135,0.9833
+WR:play:two_vs_single,brandon aiyuk|WR,Brandon Aiyuk,WR,1091.0,40,-1.24848,0.31741,-0.30307,-0.7919,0.9839
+WR:play:two_vs_single,aj brown|WR,A.J. Brown,WR,1370.0,47,-1.47808,0.39185,-0.30307,-0.78791,0.973
+WR:play:two_vs_single,george pickens|WR,George Pickens,WR,1472.0,48,-1.51802,0.40658,-0.30307,-0.78282,0.9698
+WR:play:two_vs_single,courtland sutton|WR,Courtland Sutton,WR,1425.0,48,-0.98179,0.2642,-0.30307,-0.71514,0.9773
+WR:play:two_vs_single,zay flowers|WR,Zay Flowers,WR,954.0,33,-1.15882,0.35073,-0.30307,-0.70289,0.9523
+WR:play:two_vs_single,rashod bateman|WR,Rashod Bateman,WR,829.0,39,1.01341,0.52176,-0.30307,0.07053,0.9105
+WR:play:two_vs_single,diontae johnson|WR,Diontae Johnson,WR,1188.0,42,-0.86379,0.24277,-0.30307,-0.66568,0.9684
+WR:play:two_vs_single,quentin johnston|WR,Quentin Johnston,WR,822.0,32,0.7068,0.43957,-0.30307,0.05872,0.9154
+WR:play:two_vs_single,jaxon smith njigba|WR,Jaxon Smith-Njigba,WR,1029.0,34,0.51131,0.36757,-0.30307,0.05847,0.9301
+WR:play:two_vs_single,parker washington|WR,Parker Washington,WR,524.0,24,0.32701,0.31017,-0.30307,0.02998,0.9301
+WR:play:two_vs_single,calvin ridley|WR,Calvin Ridley,WR,1091.0,34,-1.0189,0.36544,-0.30307,-0.62291,0.9048
+WR:play:two_vs_single,kalif raymond|WR,Kalif Raymond,WR,638.0,46,-1.2146,0.4503,-0.30307,-0.61959,0.8835
+WR:play:two_vs_single,elijah moore|WR,Elijah Moore,WR,1569.0,50,0.12645,0.21959,-0.30307,-0.00624,0.948
+WR:play:two_vs_single,gabe davis|WR,Gabe Davis,WR,1266.0,42,0.18845,0.27027,-0.30307,-0.01,0.9199
+WR:play:two_vs_single,alec pierce|WR,Alec Pierce,WR,1390.0,49,0.36541,0.38481,-0.30307,-0.02134,0.8703
+WR:play:two_vs_single,donovan peoples jones|WR,Donovan Peoples-Jones,WR,773.0,32,-0.75363,0.25933,-0.30307,-0.58059,0.9136
+WR:play:two_vs_single,devante parker|WR,DeVante Parker,WR,595.0,26,-0.93638,0.38071,-0.30307,-0.57329,0.8614
+WR:play:two_vs_single,justin jefferson|WR,Justin Jefferson,WR,1586.0,44,-0.91215,0.37363,-0.30307,-0.56856,0.8591
+WR:play:two_vs_single,dj chark|WR,D.J. Chark,WR,815.0,32,-0.75177,0.27321,-0.30307,-0.56827,0.8966
+TE:play:man_vs_zone,hayden hurst|TE,Hayden Hurst,TE,632.0,30,-1.18715,0.22123,-0.43732,-0.78574,0.9896
+TE:play:man_vs_zone,cole kmet|TE,Cole Kmet,TE,1144.0,51,-1.23148,0.24784,-0.43732,-0.762,0.9798
+TE:play:man_vs_zone,durham smythe|TE,Durham Smythe,TE,507.0,47,-1.01794,0.27222,-0.43732,-0.64888,0.901
+TE:play:man_vs_zone,sam laporta|TE,Sam LaPorta,TE,822.0,33,0.81832,0.4902,-0.43732,-0.24869,0.8396
+TE:play:man_vs_zone,juwan johnson|TE,Juwan Johnson,TE,973.0,46,0.14299,0.30709,-0.43732,-0.25709,0.8539
+TE:play:man_vs_zone,noah fant|TE,Noah Fant,TE,954.0,48,-1.04978,0.32109,-0.43732,-0.61604,0.8486
+TE:play:man_vs_zone,pat freiermuth|TE,Pat Freiermuth,TE,1043.0,45,-0.85733,0.24596,-0.43732,-0.61058,0.8636
+TE:play:man_vs_zone,mike gesicki|TE,Mike Gesicki,TE,974.0,51,0.26356,0.38485,-0.43732,-0.2811,0.805
+TE:play:man_vs_zone,zach ertz|TE,Zach Ertz,TE,909.0,34,-0.74737,0.20701,-0.43732,-0.59167,0.8547
+TE:play:man_vs_zone,tyler higbee|TE,Tyler Higbee,TE,798.0,36,-0.77694,0.25323,-0.43732,-0.57265,0.8014
+TE:play:two_vs_single,jake ferguson|TE,Jake Ferguson,TE,928.0,47,0.61566,0.2775,-0.04269,0.14355,0.8965
+TE:play:two_vs_single,kyle pitts|TE,Kyle Pitts,TE,1028.0,44,-0.87937,0.33806,-0.04269,-0.21837,0.8716
+TE:play:two_vs_single,zach ertz|TE,Zach Ertz,TE,946.0,34,0.42701,0.24004,-0.04269,0.11946,0.8749
+TE:play:two_vs_single,sam laporta|TE,Sam LaPorta,TE,856.0,33,-1.09446,0.41133,-0.04269,-0.20277,0.8408
+TE:play:two_vs_single,pat freiermuth|TE,Pat Freiermuth,TE,1093.0,45,0.48721,0.27803,-0.04269,0.1068,0.8443
+TE:play:two_vs_single,darren waller|TE,Darren Waller,TE,567.0,21,-0.73718,0.33813,-0.04269,-0.18847,0.8267
+RBrec:play:man_vs_zone,00-0033376,Patrick Ricard,RBrec,489.0,51,0.1619,0.19888,-0.38738,-0.16508,0.9605
+RBrec:play:man_vs_zone,00-0035243,Miles Sanders,RBrec,667.0,44,0.32623,0.25722,-0.38738,-0.18115,0.9321
+RBrec:play:man_vs_zone,00-0038542,Bijan Robinson,RBrec,952.0,34,0.3701,0.27511,-0.38738,-0.1888,0.9207
+RBrec:play:man_vs_zone,00-0035261,Tony Pollard,RBrec,1135.0,49,-0.94626,0.24213,-0.38738,-0.56313,0.9022
+RBrec:play:man_vs_zone,00-0037258,Dameon Pierce,RBrec,421.0,36,-0.7853,0.19431,-0.38738,-0.55291,0.9067
+RBrec:play:man_vs_zone,00-0033045,Ezekiel Elliott,RBrec,717.0,47,0.06924,0.22478,-0.38738,-0.22877,0.8844
+RBrec:play:man_vs_zone,00-0030513,Latavius Murray,RBrec,423.0,29,0.18114,0.27524,-0.38738,-0.23844,0.8548
+RBrec:play:man_vs_zone,00-0035685,David Montgomery,RBrec,633.0,44,-0.99647,0.29371,-0.38738,-0.53213,0.844
+RBrec:play:man_vs_zone,00-0036997,Javonte Williams,RBrec,664.0,37,-0.96691,0.2909,-0.38738,-0.52714,0.836
+RBrec:play:man_vs_zone,00-0035700,Josh Jacobs,RBrec,1006.0,47,-0.78413,0.23973,-0.38738,-0.51386,0.825
+RBrec:play:man_vs_zone,00-0034975,Justice Hill,RBrec,723.0,46,-0.03875,0.23579,-0.38738,-0.27373,0.8007
+RBrec:play:man_vs_zone,00-0034844,Saquon Barkley,RBrec,1119.0,46,-0.04643,0.23253,-0.38738,-0.27414,0.801
+QB:play:pressured,00-0027973,Andy Dalton,QB,613.0,21,0.02093,0.11637,-0.53666,-0.35383,0.997
+QB:play:pressured,00-0023459,Aaron Rodgers,QB,1182.0,35,-0.31588,0.0766,-0.53666,-0.41974,0.982
+QB:play:pressured,00-0034857,Josh Allen,QB,1754.0,49,-0.29594,0.08986,-0.53666,-0.42834,0.9638
+QB:play:pressured,00-0039918,Caleb Williams,QB,676.0,17,-0.78579,0.09523,-0.53666,-0.64165,0.9553
+QB:play:pressured,00-0039163,C.J. Stroud,QB,1174.0,32,-0.78374,0.10146,-0.53666,-0.63324,0.9361
+QB:play:pressured,00-0034869,Sam Darnold,QB,811.0,29,-0.75682,0.09586,-0.53666,-0.62873,0.9313
+QB:play:pressured,00-0033106,Jared Goff,QB,1805.0,51,-0.74661,0.10193,-0.53666,-0.61827,0.9005
+QB:play:pressured,00-0031280,Derek Carr,QB,1385.0,42,-0.28394,0.12141,-0.53666,-0.45844,0.8766
+QB:play:pressured,00-0037013,Zach Wilson,QB,678.0,21,-0.81197,0.12935,-0.53666,-0.61459,0.8713
+QB:play:pressured,00-0038102,Kenny Pickett,QB,797.0,29,-0.32756,0.11205,-0.53666,-0.46457,0.8634
+QB:play:pressured,00-0035228,Kyler Murray,QB,1299.0,36,-0.70266,0.11124,-0.53666,-0.59443,0.8107
