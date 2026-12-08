@@ -404,10 +404,14 @@ def stat_fn(kind: str, name: str):
     return (lambda df: game_slopes(df, name)) if kind == "game" else (lambda df: play_gaps(df, name))
 
 
-def split_half(df: pd.DataFrame, fn, pos: str, small_min: float, rng) -> dict:
+def halves(df: pd.DataFrame, fn, pos: str, small_min: float) -> pd.DataFrame:
     o, e = fn(df[df.week % 2 == 1]), fn(df[df.week % 2 == 0])
     m = o.join(e, lsuffix="_o", rsuffix="_e", how="inner")
-    m = m[(m.vol_o >= MIN_HALF[pos]) & (m.vol_e >= MIN_HALF[pos]) & (m.small_o >= small_min) & (m.small_e >= small_min)]
+    return m[(m.vol_o >= MIN_HALF[pos]) & (m.vol_e >= MIN_HALF[pos]) & (m.small_o >= small_min) & (m.small_e >= small_min)]
+
+
+def split_half(df: pd.DataFrame, fn, pos: str, small_min: float, rng) -> dict:
+    m = halves(df, fn, pos, small_min)
     N = len(m)
     res = {"n_players": N}
     if N < 10:
@@ -636,9 +640,13 @@ def family_b(data: dict, frozen: pd.DataFrame, resA: dict, rng) -> list[dict]:
                 rec[str(season)] = {"n_players": 0}
                 continue
             W, S0, S1, S2 = L.W.sum(), L.S0.sum(), L.S1.sum(), L.S2.sum()
+            Lr = dt[dt.key.isin(L.index)].dropna(subset=["dx", "y", "P0"])
+            adj = Lr.key.map(f.shrunk) * Lr.dx
             delta = (S0 - S2) / W
             r = {"n_players": int(len(L)), "n_games_opps": float(W), "mse0": float(S0 / W), "delta": float(delta),
-                 "delta_pct": float(100 * delta / (S0 / W)), "delta_common": float((S0 - S1) / W)}
+                 "delta_pct": float(100 * delta / (S0 / W)), "delta_common": float((S0 - S1) / W),
+                 "adj_med_opp": float(np.median(np.abs(adj))), "adj_med_game": float(np.median(np.abs(adj * Lr.w))),
+                 "adj_p90_game": float(np.quantile(np.abs(adj * Lr.w), 0.9)), "n_rows": int(len(Lr))}
             boot = np.empty(NBOOT)
             arr = L[["W", "S0", "S2"]].to_numpy()
             for k in range(NBOOT):
@@ -646,6 +654,10 @@ def family_b(data: dict, frozen: pd.DataFrame, resA: dict, rng) -> list[dict]:
                 a = arr[ix].sum(0)
                 boot[k] = (a[1] - a[2]) / a[0]
             r["p_boot"] = float((1 + np.sum(boot <= 0)) / (1 + NBOOT))
+            grng = np.random.default_rng(SEED + 99)
+            ga = np.c_[Lr.w, Lr.w * (Lr.y - Lr.P0) ** 2, Lr.w * (Lr.y - Lr.P0 - adj) ** 2]
+            gb = ga[grng.integers(0, len(ga), (NBOOT, len(ga)))].sum(1)
+            r["p_games"] = float((1 + np.sum((gb[:, 1] - gb[:, 2]) / gb[:, 0] <= 0)) / (1 + NBOOT))
             pool = sse[~sse.index.isin(lst.key)]
             pool_q = q.reindex(pool.index)
             need = q.reindex(L.index).value_counts().to_dict()
@@ -804,6 +816,69 @@ def family_c(data: dict, rng) -> list[dict]:
     return out
 
 
+# ============================================================================= diagnostics
+def perm_precision(tabs_sel: dict, resA_list: list, nperm: int = 20000) -> dict:
+    """Items whose 2,000-shuffle p sits at the floor (no shuffle beat the observed r): rerun the same shuffle null
+    20,000 times so the p-value can be compared with Holm's first step (0.05/35) and Bonferroni across 82."""
+    out = {}
+    rng = np.random.default_rng(SEED + 7)
+    for x in resA_list:
+        sh = x["split_half"]
+        if "p" not in sh or sh["p"] > 1.5 / (1 + NPERM):
+            continue
+        fn = stat_fn(x["kind"], x["name"])
+        m = halves(tabs_sel[x["pos"]], fn, x["pos"], MIN_SMALL_HALF if x["kind"] == "play" else 0)
+        a, b, va, vb = (m[c].to_numpy(float) for c in ("est_o", "est_e", "vol_o", "vol_e"))
+        r = _wcorr(a, b, 2 / (1 / va + 1 / vb))[0]
+        null = np.empty(nperm)
+        for k in range(nperm):
+            pi = rng.permutation(len(m))
+            null[k] = _wcorr(a, b[pi], 2 / (1 / va + 1 / vb[pi]))[0]
+        out[x["item"]] = {"r": float(r), "n": int(len(m)), "exceed": int(np.sum(null >= r)),
+                          "p_20k": float((1 + np.sum(null >= r)) / (1 + nperm)),
+                          "p_normal": float(1 - norm.cdf(np.arctanh(r) * math.sqrt(len(m) - 3)))}
+    return out
+
+
+def source_agreement(data: dict) -> dict:
+    """How well the sources behind the opponent numbers agree (2022-2024 defense-games)."""
+    f = data["feats"]
+    f = f[f.season.isin(SEL)]
+    pre = {k: float(f[[a, b]].corr().iloc[0, 1]) for k, (a, b) in {
+        "man: coverage matrix vs nflverse participation (pre-game)": ("man_rate", "nv_man_rate"),
+        "two-high: coverage matrix vs nflverse participation (pre-game)": ("twohigh_rate", "nv_two_rate"),
+        "blitz: team-defense table vs nflverse 5+ rushers (pre-game)": ("blitz_rate", "nv_blitz5_rate"),
+        "pressure: team-defense table vs nflverse pressure (pre-game)": ("press_rate", "nv_press_rate"),
+        "men in the box: team-defense table vs nflverse 8+ share (pre-game)": ("box_rate", "nv_box8_rate")}.items()}
+    cm, td = [], []
+    for y in SEL:
+        a = ds_read(DSDIR / f"coverage-matrix_{y}_week.csv")
+        cm.append(pd.DataFrame({"season": y, "week": a.WEEK, "team": a.Name, "man_cm": _num(a["MAN %"]), "two_cm": _num(a["2-HI/MOF O %"])}))
+        b = ds_read(DSDIR / f"team-defense-box_{y}_week.csv")
+        td.append(pd.DataFrame({"season": y, "week": b.WEEK, "team": b.Name, "man_td": _num(b["MAN %"]), "two_td": _num(b["2-HIGH %"])}))
+    j = pd.concat(cm).merge(pd.concat(td), on=["season", "week", "team"])
+    pre["man %: coverage matrix vs team-defense table (same game)"] = float(j[["man_cm", "man_td"]].corr().iloc[0, 1])
+    pre["two-high %: coverage matrix vs team-defense table (same game)"] = float(j[["two_cm", "two_td"]].corr().iloc[0, 1])
+    pre["_games_matched"] = int(len(j))
+    return pre
+
+
+def practical_scale(data: dict, x: dict) -> tuple[float, str]:
+    """Multiply a slope or gap by this to get the per-game effect of a 1 SD different opponent for a typical
+    eligible player (median opportunities per game; for play-level gaps, times the SD of the pre-game coverage rate)."""
+    t = data["tabs"][x["pos"]]
+    t = t[t.season.isin(SEL)]
+    vol = t.groupby("key").w.sum()
+    keys = vol.index[vol >= MIN_ERA[x["pos"]]]
+    opp = float(t[t.key.isin(keys)].w.median())
+    unit = {"WR": "yds", "TE": "yds", "RBrec": "yds", "RBrush": "yds", "QB": "EPA"}[x["pos"]]
+    if x["kind"] == "game":
+        return opp, unit
+    f = data["feats"]
+    sd = float(f.loc[f.season.isin(SEL), f"{RATE_FOR[(x['pos'], x['name'])]}_rate"].std())
+    return opp * sd, unit
+
+
 # ============================================================================= report
 def _f(x, nd=3, sign=True):
     if x is None or (isinstance(x, float) and not math.isfinite(x)):
@@ -811,71 +886,176 @@ def _f(x, nd=3, sign=True):
     return f"{x:+.{nd}f}" if sign else f"{x:.{nd}f}"
 
 
-def write_report(resA: list, resB: list, resC: list, data: dict) -> None:
+def label(pos: str, name: str) -> str:
+    return f"{POS_LABEL[pos]} x {FEAT_LABEL.get(name) or SPLIT_LABEL.get(name)}"
+
+
+def pass_a(x: dict) -> bool:
+    return x.get("p_holm", 1.0) < 0.05 and (x["season_to_season"].get("r") or -1) > 0
+
+
+def pass_b(x: dict) -> bool:
+    a, b = x.get("2025") or {}, x.get("2026")
+    ok26 = True if not b or not b.get("n_players") else b["delta"] > 0
+    return (x.get("p_holm", 1.0) < 0.05 and (a.get("random_pct") or 0) >= 0.95 and (a.get("delta_pct") or -1) >= 0.5
+            and ok26)
+
+
+def pass_c(x: dict) -> bool:
+    sel = x.get("sel") or {}
+    right = (sel.get("est", 0) < 0) if x["direction"] == "lower" else (sel.get("est", 0) > 0)
+    return x.get("p_holm", 1.0) < 0.05 and right
+
+
+def write_report(resA: list, resB: list, resC: list, data: dict, diag: dict) -> None:
     keep = ""
     if REPORT.exists():
         m = re.search(r"<!-- verdict -->(.*?)<!-- /verdict -->", REPORT.read_text(encoding="utf-8"), re.S)
         keep = m.group(1) if m else ""
-    L = ["# Player-specific matchup sensitivity (generated by player_sensitivity_study.py)", "",
-         "Pre-registered in `player_sensitivity_prereg.md` (committed before anything ran); frozen lists in "
-         "`player_sensitivity_frozen.csv` (committed before 2025-2026 outcomes were read).", "",
+    nA, nB, nC = sum(map(pass_a, resA)), sum(map(pass_b, resB)), sum(map(pass_c, resC))
+    L = ["# Player-specific matchup sensitivity", "",
+         "Generated by `matchup_model/research/player_sensitivity_study.py` (`select`, then `evaluate`). Pre-registered "
+         "in `player_sensitivity_prereg.md` (commit c292ced, before anything ran); the frozen lists in "
+         "`player_sensitivity_frozen.csv` were committed and pushed (8adade5) before any 2025-2026 outcome was read.", "",
          "<!-- verdict -->" + (keep or "\n## Verdict\n\n(to be written from the tables below)\n") + "<!-- /verdict -->", ""]
-    L += ["## Family A: does player-to-player variation in sensitivity exist? (2022-2024)", "",
-          "Split-half = weighted correlation across players of their odd-week and even-week slopes (game level: per 1 SD of "
-          "the opponent's pre-game number) or gaps (play level: per opportunity against coverage A minus against B), "
-          "against a shuffled-player-label null (2,000 shuffles). tau = SD of TRUE slopes across players (split-half "
-          "covariance). Reliability = how much of a player's measured slope is real after one season (16 games) or three "
-          "(48). Games for r = 0.5 / 0.7 = how many games of his own data before his slope is half / 70% signal. "
-          "Smallest detectable tau = 80% power at alpha 0.05 and at Holm's first step (0.05/35).", "",
-          "| Item | Unit | Players | Split-half r | p | Holm p | Season-to-season r [95%] | Common slope | tau [95% of tau^2] | Rel. 1 season | Rel. 3 seasons | Games for r=.5 / .7 | Smallest detectable tau (.05 / Holm) |",
-          "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    # ---------------------------------------------------------------- ledger
+    L += ["## Test ledger", "",
+          "| Family | What | Decision tests | Correction | Passed |", "|---|---|---|---|---|",
+          f"| A | Does player-to-player variation in sensitivity exist? (2022-2024 odd vs even weeks) | 35 | Holm across 35 + season-to-season r > 0 | {nA} |",
+          f"| B | Frozen lists of sensitive players, tested on 2025 (2026 where data exist) | 35 | Holm across 35 + beat 95% of random sets + Delta >= 0.5% + 2026 Delta > 0 | {nB} |",
+          f"| C | Role groups fixed in advance, tested on 2025 | 8 | Holm across 8 + 2022-2024 sign | {nC} |",
+          f"| D | Individual CBs with real coverage assignments (shadow index) | 4 | Holm across 4 | {diag.get('familyD', 'not run (see Family D)')} |",
+          "| **Total** | | **82** | Bonferroni across all 82 = alpha 0.00061, shown for anything that passes | |", "",
+          "Diagnostics run (not decision tests, listed so nothing is hidden): the 35 season-to-season correlations (the "
+          "secondary condition of Family A); the 2026 replications (secondary conditions of Family B and C); the 'common "
+          "slope only' Delta and a game-level bootstrap p for each Family B list; one 20,000-shuffle precision rerun; 7 "
+          "source-agreement correlations; five D1 variants (by era, travel shadows only, controlling for the defense's "
+          "EPA allowed, the routes against the CB only); the D2 split-half and season-to-season correlations; 4 "
+          "agreement checks between the Chrome pulls and the tables already on disk.", ""]
+    # ---------------------------------------------------------------- Family A
+    L += ["## Family A: does player-to-player variation in sensitivity exist? (2022-2024 only)", "",
+          "Split-half r = weighted correlation across players of their odd-week and even-week slopes (game level: change "
+          "in his production per opportunity per 1 SD of the opponent's pre-game number, within player-season) or gaps "
+          "(play level: his production per opportunity against coverage A minus against coverage B), against 2,000 "
+          "shuffles of the player labels (one-sided). tau = SD of TRUE slopes across players (from the split-half "
+          "covariance; bracket = bootstrap 95% interval of tau^2). Rel. = how much of a player's measured slope is real "
+          "with one season (16 games) or three (48). Games = how many games of his own data before his slope is 50% / "
+          "70% signal. Smallest detectable tau = 80% power at alpha 0.05 and at Holm's first step (0.05/35). Per-game "
+          "columns turn tau into the effect of a 1 SD different opponent for a typical eligible player (median "
+          "opportunities per game; for gaps, times the SD of the defenses' pre-game coverage rate).", "",
+          "| Item | Unit | Players | Split-half r | p | Holm p | Season-to-season r [95%] (pairs) | Common | tau [tau^2 95%] | tau per game | Rel. 1 / 3 seasons | Games for .5 / .7 | Smallest detectable tau (.05 / Holm) | Same, per game (Holm) | Pass |",
+          "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for x in resA:
         sh, ss, pr = x["split_half"], x["season_to_season"], x["power"]
-        lab = f"{POS_LABEL[x['pos']]} x {FEAT_LABEL.get(x['name']) or SPLIT_LABEL.get(x['name'])}"
+        lab = label(x["pos"], x["name"])
         if "r" not in sh:
-            L.append(f"| {lab} | {UNITS[x['pos']]} | {sh.get('n_players', 0)} | too few players | | | | | | | | | |")
+            L.append(f"| {lab} | {UNITS[x['pos']]} | {sh.get('n_players', 0)} | too few players at the pre-registered volume | | | | | | | | | | | no |")
             continue
+        scale, unit = practical_scale(data, x)
         t2 = sh["tau2"]
-        tau = f"{math.sqrt(t2):.4f}" if t2 > 0 else "0"
-        g50 = pr.get("games_r50", math.inf)
-        g70 = pr.get("games_r70", math.inf)
+        tau = math.sqrt(t2) if t2 > 0 else 0.0
+        g50, g70 = pr.get("games_r50", math.inf), pr.get("games_r70", math.inf)
         gtxt = "never (tau^2 <= 0)" if not math.isfinite(g50) else f"{g50:.0f} / {g70:.0f}"
-        s2s = f"{_f(ss.get('r'))} [{_f(ss.get('lo'))}, {_f(ss.get('hi'))}] (n={ss.get('n_pairs', 0)})" if "r" in ss else "-"
+        s2s = f"{_f(ss.get('r'))} [{_f(ss.get('lo'))}, {_f(ss.get('hi'))}] ({ss.get('n_pairs', 0)})" if "r" in ss else "-"
         L.append(f"| {lab} | {UNITS[x['pos']]} | {sh['n_players']} | {_f(sh['r'])} | {sh['p']:.4f} | {x['p_holm']:.3f} | {s2s} | "
-                 f"{_f(sh['common'], 4)} | {tau} [{_f(sh['tau2_lo'], 5)}, {_f(sh['tau2_hi'], 5)}] | {pr.get('rel_1season', 0):.2f} | "
-                 f"{pr.get('rel_3seasons', 0):.2f} | {gtxt} | {pr.get('tau_min_05', float('nan')):.4f} / {pr.get('tau_min_holm', float('nan')):.4f} |")
-    L += ["", "## Family B: frozen lists tested on 2025 (and 2026 where the data exist)", "",
-          "Delta = opportunity-weighted MSE of the no-matchup baseline minus MSE after adjusting each listed player by his own "
-          "shrunk slope; positive = the adjustment helped. p = bootstrap over the listed players (one-sided); Holm across "
-          "the 35. Random = share of 1,000 volume-matched random player sets (each adjusted by its own shrunk slope) that "
-          "the list beat. 'common only' = Delta when everyone gets the position's common slope instead.", "",
-          "| Item | Listed | 2025 players | 2025 Delta (% of MSE) | p | Holm p | beat random | Delta, common only | 2026 players | 2026 Delta (%) |",
-          "|---|---|---|---|---|---|---|---|---|---|"]
+                 f"{_f(sh['common'], 4)} | {tau:.4f} [{_f(sh['tau2_lo'], 5)}, {_f(sh['tau2_hi'], 5)}] | {tau * scale:.2f} {unit} | "
+                 f"{pr.get('rel_1season', 0):.2f} / {pr.get('rel_3seasons', 0):.2f} | {gtxt} | "
+                 f"{pr.get('tau_min_05', float('nan')):.4f} / {pr.get('tau_min_holm', float('nan')):.4f} | "
+                 f"{pr.get('tau_min_holm', float('nan')) * scale:.2f} {unit} | {'**yes**' if pass_a(x) else 'no'} |")
+    pp = diag.get("perm_precision") or {}
+    if pp:
+        L += ["", "Precision rerun (diagnostic) for items where none of the 2,000 shuffles beat the observed r:", ""]
+        for k, v in pp.items():
+            L.append(f"- {k}: r {_f(v['r'])} over {v['n']} players; {v['exceed']} of 20,000 shuffles beat it, p = {v['p_20k']:.5f} "
+                     f"(normal approximation {v['p_normal']:.5f}). Holm's first step needs < {0.05 / 35:.5f}; Bonferroni across all 82 "
+                     f"needs < {0.05 / 82:.5f}.")
+    # ---------------------------------------------------------------- Family B
+    L += ["", "## Family B: frozen lists tested on 2025 (2026 where the data exist)", "",
+          "Each listed player's projection P0 (his previous 16 games, shrunk to the position mean) is adjusted by his own "
+          "shrunk slope x (this opponent's pre-game number - his average opponent's over the same 16 games). Delta = "
+          "opportunity-weighted MSE(P0) - MSE(adjusted), positive = the adjustment helped; % = share of MSE(P0). "
+          "p = bootstrap over the listed players (one-sided), Holm across the 35. Beat random = share of 1,000 random "
+          "sets of non-listed eligible players (same size, matched on 2022-2024 volume quintile, each adjusted by its own "
+          "shrunk slope) that the list beat. Common only = Delta when everyone gets the position's common slope. "
+          "Adjustment = median (90th percentile) size of the change actually applied, per game.", "",
+          "| Item | Listed | 2025 players / games | 2025 Delta (% of MSE) | p | Holm p | p, games (diag.) | Beat random | Common only (%) | Adjustment per game, median (p90) | 2026 players / games | 2026 Delta (%) | Pass |",
+          "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for x in resB:
-        a, b = x.get("2025"), x.get("2026")
-        lab = x["item"]
+        a, b = x.get("2025") or {}, x.get("2026") or {}
+        pos, kind, name = x["item"].split(":")
+        lab = label(pos, name)
         if not x["n_listed"]:
-            L.append(f"| {lab} | 0 | - | - | - | - | - | - | - | - |")
+            L.append(f"| {lab} | 0 (tau^2 <= 0 or too few players) | - | - | - | - | - | - | - | - | - | - | no |")
             continue
-        def cell(r):
-            if not r or not r.get("n_players"):
-                return "-", "-"
-            return str(r["n_players"]), f"{_f(r['delta'], 5)} ({_f(r['delta_pct'], 2)}%)"
-        n25, d25 = cell(a)
-        n26, d26 = cell(b)
-        L.append(f"| {lab} | {x['n_listed']} | {n25} | {d25} | {(a or {}).get('p_boot', float('nan')):.3f} | {x['p_holm']:.3f} | "
-                 f"{_f((a or {}).get('random_pct'), 2, False)} | {_f((a or {}).get('delta_common'), 5)} | {n26} | {d26} |")
+        unit = "EPA" if pos == "QB" else "yds"
+        c25 = f"{_f(a.get('delta'), 5)} ({_f(a.get('delta_pct'), 2)}%)" if a.get("n_players") else "-"
+        cc = f"{_f(100 * a['delta_common'] / a['mse0'], 2)}%" if a.get("n_players") else "-"
+        adj = f"{a['adj_med_game']:.2f} ({a['adj_p90_game']:.2f}) {unit}" if a.get("n_players") else "-"
+        c26 = f"{_f(b.get('delta'), 5)} ({_f(b.get('delta_pct'), 2)}%)" if b.get("n_players") else "no 2026 data"
+        L.append(f"| {lab} | {x['n_listed']} | {a.get('n_players', 0)} / {a.get('n_rows', 0)} | {c25} | "
+                 f"{a.get('p_boot', float('nan')):.3f} | {x['p_holm']:.3f} | {a.get('p_games', float('nan')):.3f} | {_f(a.get('random_pct'), 2, False)} | {cc} | {adj} | "
+                 f"{b.get('n_players', 0)} / {b.get('n_rows', 0)} | {c26} | {'**yes**' if pass_b(x) else 'no'} |")
+    te = next((x for x in resB if x["item"] == "TE:game:man"), {})
+    L += ["", "The pre-registered p bootstraps the listed players. With one or two players in a list it cannot vary "
+          "(every draw is the same player), so the TE x man rate item's p = 0.000 is an artifact: its 2025 list is Cole Kmet "
+          f"alone (16 games). Bootstrapping his games instead (the 'p, games' column, a diagnostic) gives "
+          f"{(te.get('2025') or {}).get('p_games', float('nan')):.3f}, and on 2026 the same adjustment made his projection "
+          "worse (-6.2%), so the item fails either way."]
+    # ---------------------------------------------------------------- Family C
     L += ["", "## Family C: role groups fixed in advance", "",
           "Interaction = the group's slope minus the rest of the position's, per 1 SD of the opponent's pre-game number "
-          "(units as in Family A). One-sided in the pre-registered direction; bootstrap over players; Holm across the 8.", "",
-          "| # | Group | Direction | Members / rest | 2022-2024 [95%] | 2025 [95%] | p | Holm p | 2026 [95%] |", "|---|---|---|---|---|---|---|---|---|"]
+          "(units as in Family A), from an opportunity-weighted regression with player-season fixed effects. One-sided in "
+          "the pre-registered direction; 2,000 bootstrap draws of players; Holm across the 8.", "",
+          "| # | Group | Direction | Players (group / rest, 2025) | 2022-2024 [95%] | 2025 [95%] | p | Holm p | 2026 [95%] | Pass |",
+          "|---|---|---|---|---|---|---|---|---|---|"]
     for x in resC:
         def ci(r):
-            return "-" if not r else f"{_f(r['est'], 4)} [{_f(r['lo'], 4)}, {_f(r['hi'], 4)}]"
-        mem = f"{x['n_group']} / {x['n_rest']}" if x["n_group"] is not None else "TE vs WR"
-        L.append(f"| {x['id']} | {x['label']} | {x['direction']} | {mem} | {ci(x['sel'])} | {ci(x['2025'])} | "
-                 f"{(x['2025'] or {}).get('p', float('nan')):.3f} | {x['p_holm']:.3f} | {ci(x['2026'])} |")
-    REPORT.write_text("\n".join(L) + "\n", encoding="utf-8")
+            return "no data" if not r else f"{_f(r['est'], 4)} [{_f(r['lo'], 4)}, {_f(r['hi'], 4)}]"
+        t25 = x.get("2025") or {}
+        L.append(f"| {x['id']} | {x['label']} | {x['direction']} | {t25.get('players_group', '-')} / {t25.get('players_rest', '-')} | "
+                 f"{ci(x['sel'])} | {ci(x['2025'])} | {t25.get('p', float('nan')):.3f} | {x['p_holm']:.3f} | {ci(x['2026'])} | "
+                 f"{'**yes**' if pass_c(x) else 'no'} |")
+    # ---------------------------------------------------------------- Family D
+    L += ["", "## Family D: individual cornerbacks with real coverage assignments", "", diag.get("familyD_text", "Not run.")]
+    # ---------------------------------------------------------------- priced in
+    L += ["", "## Priced in?", "", "Not run, by the pre-registered rule: nothing passed Family B or C, and D1 failed, so there is "
+          "no adjustment to check against the FantasyPoints projection or the DraftKings closing lines. The two things that "
+          "did pass (Family A's WR two-high vs single-high gap, D4's cornerback stability) say variation exists, not that "
+          "it can be used to move a projection."]
+    # ---------------------------------------------------------------- deviations
+    L += ["", "## Deviations from the pre-registration", "",
+          "Decided before any outcome was read unless marked otherwise:", "",
+          "1. Man and two-high rates come from the Data Suite coverage matrix instead of the team-defense table. Same "
+          "charting (the two agree at +1.00 game by game, below) and the coverage matrix also covers 2026 weeks 1-6.",
+          "2. EPA per dropback allowed and fantasy points allowed by position are computed from nflverse play-by-play "
+          "(PPR: 1 a catch, 0.1 a yard, 6 a touchdown) instead of the team-defense table, so every season including "
+          "2026 has them.",
+          "3. A play-level gap is turned into a game adjustment with the opponent's pre-game rate of that coverage from "
+          "the same source as the gap (Data Suite for WR/TE, nflverse participation for RB/QB).",
+          "4. 2026 replication exists only where 2026 data do: man and two-high (coverage matrix through week 6, so for "
+          "2026 weeks 8-13 the defense's pre-game rate is its last 16 charted games, i.e. a few weeks stale), EPA and "
+          "fantasy points allowed, yards per carry allowed. Blitz, pressure, men in the box and every participation-based "
+          "item stop at 2025. WR/TE 2026 weeks 7-12 come from the receiving-advanced table (routes and yards; no "
+          "coverage splits). No item that failed 2025 could have been rescued by 2026, so the gaps change no decision.",
+          "5. WR/TE rows are keyed by name + position (the older exports have no player id); a name shared by two "
+          "players in the same week is dropped as ambiguous.",
+          "6. RB rushing x 8+ in the box had only 5 players at the pre-registered volume (60 carries against 8+ boxes "
+          "in each half); it is reported as untestable, not dropped.",
+          "7. Added after seeing results, as diagnostics only: a 20,000-shuffle rerun for the item at the 2,000-shuffle "
+          "floor, and the game-level bootstrap for Family B lists. Neither changes a decision: the first only makes the "
+          "Family A pass more certain, and the TE x man rate item fails on 2026 under either bootstrap.",
+          "8. Family D definitions (shadow game, CB quality, top CB, eras) were fixed in `cb_shadow_study.py` before its "
+          "outcomes were examined; the pre-registration named the tests but not these details. D1, D3 and D4 use "
+          "2022-2026 because nothing in them is fitted (every predictor is pre-game); D2 selects on 2022-2024 and tests "
+          "on 2025-2026."]
+    # ---------------------------------------------------------------- diagnostics
+    sa = diag.get("source_agreement") or {}
+    L += ["", "## Diagnostics", "", "Source agreement (correlation across 2022-2024 defense-games):", ""]
+    for k, v in sa.items():
+        if not k.startswith("_"):
+            L.append(f"- {k}: {v:+.2f}")
+    L += ["", diag.get("extra", ""), ""]
+    REPORT.write_text("\n".join(L).rstrip() + "\n", encoding="utf-8")
 
 
 def run_evaluate() -> None:
@@ -886,9 +1066,23 @@ def run_evaluate() -> None:
     rng = np.random.default_rng(SEED + 1)
     resB = family_b(data, frozen, resA, rng)
     resC = family_c(data, rng)
+    tabs_sel = {pos: t[t.season.isin(SEL)] for pos, t in data["tabs"].items()}
+    diag = {"perm_precision": perm_precision(tabs_sel, resA_list), "source_agreement": source_agreement(data)}
+    dpath = CACHE / "familyD.json"
+    if dpath.exists():
+        diag.update(json.loads(dpath.read_text(encoding="utf-8")))
+    else:
+        diag["familyD_text"] = ("Not run. The cornerback and shadow-index pages need the signed-in Data Suite in Claude in "
+                                "Chrome, and the extension was not connected on 2026-12-08 (checked three times). The "
+                                "four tests are counted in the ledger as not run; nothing here speaks to individual "
+                                "cornerbacks beyond `defender_influence_report.md`.")
     (CACHE / "familyB.json").write_text(json.dumps(resB, indent=1, default=float), encoding="utf-8")
     (CACHE / "familyC.json").write_text(json.dumps(resC, indent=1, default=float), encoding="utf-8")
-    write_report(resA_list, resB, resC, data)
+    (CACHE / "diag.json").write_text(json.dumps(diag, indent=1, default=float), encoding="utf-8")
+    write_report(resA_list, resB, resC, data, diag)
+    print("pass A:", [x["item"] for x in resA_list if pass_a(x)])
+    print("pass B:", [x["item"] for x in resB if pass_b(x)])
+    print("pass C:", [x["id"] for x in resC if pass_c(x)])
     print("report ->", REPORT)
 
 
