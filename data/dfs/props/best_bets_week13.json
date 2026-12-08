@@ -97,7 +97,9 @@
     "pos": "WR"
    },
    "tier": "A",
-   "why": "DK -141 (price says 55% under) \u00b7 our projection 2.0 vs line 2.5 \u00b7 NE a 8.5-pt underdog | context: 6 other books say 55% at this number (Pinnacle 57%); last 3 avg 2.7, season 2.3; opp #15 of 32 vs WRs (1 = stingiest); team total 18.0; out: Drake Maye; listed Questionable"
+   "why": "DK -141 (price says 55% under) \u00b7 our projection 2.0 vs line 2.5 \u00b7 NE a 8.5-pt underdog | context: 6 other books say 55% at this number (Pinnacle 57%); last 3 avg 2.7, season 2.3; opp #15 of 32 vs WRs (1 = stingiest); team total 18.0; out: Drake Maye; listed Questionable",
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Tylan Wallace",
@@ -152,7 +154,9 @@
     "pos": "WR"
    },
    "tier": "A",
-   "why": "DK -127 (price says 53% under) \u00b7 our projection 1.1 vs line 1.5 \u00b7 CLE a 7-pt underdog | context: 6 other books say 53% at this number (Pinnacle 56%); last 3 avg 2.0, season 1.3; opp #17 of 32 vs WRs (1 = stingiest); team total 16.2; forecast wind 17 mph, rain 0.10 in"
+   "why": "DK -127 (price says 53% under) \u00b7 our projection 1.1 vs line 1.5 \u00b7 CLE a 7-pt underdog | context: 6 other books say 53% at this number (Pinnacle 56%); last 3 avg 2.0, season 1.3; opp #17 of 32 vs WRs (1 = stingiest); team total 16.2; forecast wind 17 mph, rain 0.10 in",
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Mitchell Evans",
@@ -201,7 +205,9 @@
     "pos": "TE"
    },
    "tier": "A",
-   "why": "DK -126 (price says 52% under) \u00b7 our projection 1.4 vs line 1.5 \u00b7 CAR a 7-pt underdog | context: 7 other books say 54% at this number (Pinnacle 55%); last 3 avg 2.7, season 1.8; opp #1 of 32 vs TEs (1 = stingiest); team total 18.8"
+   "why": "DK -126 (price says 52% under) \u00b7 our projection 1.4 vs line 1.5 \u00b7 CAR a 7-pt underdog | context: 7 other books say 54% at this number (Pinnacle 55%); last 3 avg 2.7, season 1.8; opp #1 of 32 vs TEs (1 = stingiest); team total 18.8",
+   "actual": 2.0,
+   "result": "loss"
   },
   {
    "player": "Dylan Sampson",
@@ -256,7 +262,9 @@
     "pos": "RB"
    },
    "tier": "A",
-   "why": "DK -119 (price says 51% under) \u00b7 our projection 14.2 vs line 15.5 \u00b7 CLE a 7-pt underdog | context: 7 other books say 52% at this number (Pinnacle 52%); last 3 avg 12.7, season 15.0; opp #12 of 32 vs RBs (1 = stingiest); team total 16.2; forecast wind 17 mph, rain 0.10 in"
+   "why": "DK -119 (price says 51% under) \u00b7 our projection 14.2 vs line 15.5 \u00b7 CLE a 7-pt underdog | context: 7 other books say 52% at this number (Pinnacle 52%); last 3 avg 12.7, season 15.0; opp #12 of 32 vs RBs (1 = stingiest); team total 16.2; forecast wind 17 mph, rain 0.10 in",
+   "actual": 25.0,
+   "result": "loss"
   },
   {
    "player": "J.J. McCarthy",
@@ -311,7 +319,9 @@
     "pos": "QB"
    },
    "tier": "A",
-   "why": "DK -117 (price says 51% under) \u00b7 our projection 13.3 vs line 15.5 \u00b7 NYG a 7.5-pt underdog | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 22.0, season 16.7; opp #3 of 32 vs QBs (1 = stingiest); team total 20.0; out: Cam Skattebo"
+   "why": "DK -117 (price says 51% under) \u00b7 our projection 13.3 vs line 15.5 \u00b7 NYG a 7.5-pt underdog | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 22.0, season 16.7; opp #3 of 32 vs QBs (1 = stingiest); team total 20.0; out: Cam Skattebo",
+   "actual": 5.0,
+   "result": "win"
   },
   {
    "player": "Justin Herbert",
@@ -366,7 +376,9 @@
     "pos": "QB"
    },
    "tier": "A",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 19.7 vs line 24.5 \u00b7 LAC a 6-pt underdog | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 30.0, season 27.3; opp #7 of 32 vs QBs (1 = stingiest); team total 17.8; out: Kimani Vidal; listed Questionable"
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 19.7 vs line 24.5 \u00b7 LAC a 6-pt underdog | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 30.0, season 27.3; opp #7 of 32 vs QBs (1 = stingiest); team total 17.8; out: Kimani Vidal; listed Questionable",
+   "actual": 14.0,
+   "result": "win"
   },
   {
    "player": "Travis Etienne Jr.",
@@ -415,7 +427,9 @@
     "pos": "RB"
    },
    "tier": "A",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 40.2 vs line 46.5 \u00b7 NO a 6-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 45.7, season 44.2; opp #25 of 32 vs RBs (1 = stingiest); team total 19.2; out: Tyler Shough"
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 40.2 vs line 46.5 \u00b7 NO a 6-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 45.7, season 44.2; opp #25 of 32 vs RBs (1 = stingiest); team total 19.2; out: Tyler Shough",
+   "actual": 118.0,
+   "result": "loss"
   },
   {
    "player": "Tommy Tremble",
@@ -464,7 +478,9 @@
     "pos": "TE"
    },
    "tier": "A",
-   "why": "DK -116 (price says 51% under) \u00b7 our projection 16.2 vs line 18.5 \u00b7 CAR a 7-pt underdog | context: 8 other books say 52% at this number (Pinnacle 53%); last 3 avg 23.7, season 22.7; opp #5 of 32 vs TEs (1 = stingiest); team total 18.8"
+   "why": "DK -116 (price says 51% under) \u00b7 our projection 16.2 vs line 18.5 \u00b7 CAR a 7-pt underdog | context: 8 other books say 52% at this number (Pinnacle 53%); last 3 avg 23.7, season 22.7; opp #5 of 32 vs TEs (1 = stingiest); team total 18.8",
+   "actual": 40.0,
+   "result": "loss"
   },
   {
    "player": "Audric Estime",
@@ -513,7 +529,9 @@
     "pos": "RB"
    },
    "tier": "A",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 16.5 vs line 19.5 \u00b7 NO a 6-pt underdog | context: 6 other books say 52% at this number; last 3 avg 33.0, season 29.5; opp #25 of 32 vs RBs (1 = stingiest); team total 19.2; out: Tyler Shough"
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 16.5 vs line 19.5 \u00b7 NO a 6-pt underdog | context: 6 other books say 52% at this number; last 3 avg 33.0, season 29.5; opp #25 of 32 vs RBs (1 = stingiest); team total 19.2; out: Tyler Shough",
+   "actual": 106.0,
+   "result": "loss"
   },
   {
    "player": "Dawson Knox",
@@ -568,7 +586,9 @@
     "pos": "TE"
    },
    "tier": "A",
-   "why": "DK -148 (price says 56% under) \u00b7 our projection 1.2 vs line 1.5 | context: 7 other books say 58% at this number (Pinnacle 58%); last 3 avg 1.0, season 1.4; opp #5 of 32 vs TEs (1 = stingiest); team total 26.5"
+   "why": "DK -148 (price says 56% under) \u00b7 our projection 1.2 vs line 1.5 | context: 7 other books say 58% at this number (Pinnacle 58%); last 3 avg 1.0, season 1.4; opp #5 of 32 vs TEs (1 = stingiest); team total 26.5",
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Tommy DeVito",
@@ -623,7 +643,9 @@
     "pos": "QB"
    },
    "tier": "A",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 13.2 vs line 18.5 \u00b7 NE a 8.5-pt underdog | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 10.3, season 8.2; opp #11 of 32 vs QBs (1 = stingiest); team total 18.0; out: Drake Maye"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 13.2 vs line 18.5 \u00b7 NE a 8.5-pt underdog | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 10.3, season 8.2; opp #11 of 32 vs QBs (1 = stingiest); team total 18.0; out: Drake Maye",
+   "actual": 31.0,
+   "result": "loss"
   },
   {
    "player": "CeeDee Lamb",
@@ -678,7 +700,9 @@
     "pos": "WR"
    },
    "tier": "A",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 83.7 vs line 84.5 \u00b7 DAL a 7-pt underdog | context: 8 other books say 50% at this number (Pinnacle 52%); last 3 avg 112.7, season 103.5; opp #1 of 32 vs WRs (1 = stingiest); team total 22.2"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 83.7 vs line 84.5 \u00b7 DAL a 7-pt underdog | context: 8 other books say 50% at this number (Pinnacle 52%); last 3 avg 112.7, season 103.5; opp #1 of 32 vs WRs (1 = stingiest); team total 22.2",
+   "actual": 99.0,
+   "result": "loss"
   },
   {
    "player": "Dak Prescott",
@@ -733,7 +757,9 @@
     "pos": "QB"
    },
    "tier": "A",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 7.0 vs line 7.5 \u00b7 DAL a 7-pt underdog | context: 7 other books say 49% at this number (Pinnacle 48%); last 3 avg 11.7, season 11.4; opp #15 of 32 vs QBs (1 = stingiest); team total 22.2"
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 7.0 vs line 7.5 \u00b7 DAL a 7-pt underdog | context: 7 other books say 49% at this number (Pinnacle 48%); last 3 avg 11.7, season 11.4; opp #15 of 32 vs QBs (1 = stingiest); team total 22.2",
+   "actual": 21.0,
+   "result": "loss"
   },
   {
    "player": "Malik Nabers",
@@ -788,7 +814,9 @@
     "pos": "WR"
    },
    "tier": "A",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 48.6 vs line 60.5 \u00b7 NYG a 7.5-pt underdog | context: 8 other books say 51% at this number (Pinnacle 56%); last 3 avg 58.7, season 74.9; opp #18 of 32 vs WRs (1 = stingiest); team total 20.0; out: Cam Skattebo; listed Questionable"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 48.6 vs line 60.5 \u00b7 NYG a 7.5-pt underdog | context: 8 other books say 51% at this number (Pinnacle 56%); last 3 avg 58.7, season 74.9; opp #18 of 32 vs WRs (1 = stingiest); team total 20.0; out: Cam Skattebo; listed Questionable",
+   "actual": 27.0,
+   "result": "win"
   },
   {
    "player": "Chuba Hubbard",
@@ -837,7 +865,9 @@
     "pos": "RB"
    },
    "tier": "A",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 12.8 vs line 16.5 \u00b7 CAR a 7-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 34.0, season 24.4; opp #3 of 32 vs RBs (1 = stingiest); team total 18.8"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 12.8 vs line 16.5 \u00b7 CAR a 7-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 34.0, season 24.4; opp #3 of 32 vs RBs (1 = stingiest); team total 18.8",
+   "actual": 41.0,
+   "result": "loss"
   },
   {
    "player": "Tre Harris",
@@ -892,7 +922,9 @@
     "pos": "WR"
    },
    "tier": "A",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 27.6 vs line 35.5 \u00b7 LAC a 6-pt underdog | context: 8 other books say 52% at this number (Pinnacle 54%); last 3 avg 57.0, season 43.3; opp #15 of 32 vs WRs (1 = stingiest); team total 17.8; out: Kimani Vidal; listed Questionable"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 27.6 vs line 35.5 \u00b7 LAC a 6-pt underdog | context: 8 other books say 52% at this number (Pinnacle 54%); last 3 avg 57.0, season 43.3; opp #15 of 32 vs WRs (1 = stingiest); team total 17.8; out: Kimani Vidal; listed Questionable",
+   "actual": 9.0,
+   "result": "win"
   },
   {
    "player": "Quinshon Judkins",
@@ -947,7 +979,9 @@
     "pos": "RB"
    },
    "tier": "A",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 41.4 vs line 45.5 \u00b7 CLE a 7-pt underdog | context: 9 other books say 49% at this number (Pinnacle 49%); last 3 avg 41.0, season 46.5; opp #12 of 32 vs RBs (1 = stingiest); team total 16.2; forecast wind 17 mph, rain 0.10 in"
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 41.4 vs line 45.5 \u00b7 CLE a 7-pt underdog | context: 9 other books say 49% at this number (Pinnacle 49%); last 3 avg 41.0, season 46.5; opp #12 of 32 vs RBs (1 = stingiest); team total 16.2; forecast wind 17 mph, rain 0.10 in",
+   "actual": 57.0,
+   "result": "loss"
   },
   {
    "player": "Spencer Rattler",
@@ -996,7 +1030,9 @@
     "pos": "QB"
    },
    "tier": "A",
-   "why": "DK -108 (price says 49% under) \u00b7 our projection 13.1 vs line 15.5 \u00b7 NO a 6-pt underdog | context: 8 other books say 48% at this number (Pinnacle 51%); last 3 avg 0.0, season 0.0; opp #9 of 32 vs QBs (1 = stingiest); team total 19.2; out: Tyler Shough"
+   "why": "DK -108 (price says 49% under) \u00b7 our projection 13.1 vs line 15.5 \u00b7 NO a 6-pt underdog | context: 8 other books say 48% at this number (Pinnacle 51%); last 3 avg 0.0, season 0.0; opp #9 of 32 vs QBs (1 = stingiest); team total 19.2; out: Tyler Shough",
+   "actual": 25.0,
+   "result": "loss"
   },
   {
    "player": "Darnell Mooney",
@@ -1051,7 +1087,9 @@
     "pos": "WR"
    },
    "tier": "A",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 17.9 vs line 19.5 \u00b7 NYG a 7.5-pt underdog | context: 5 other books say 50% at this number; last 3 avg 2.0, season 15.7; opp #18 of 32 vs WRs (1 = stingiest); team total 20.0; out: Cam Skattebo"
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 17.9 vs line 19.5 \u00b7 NYG a 7.5-pt underdog | context: 5 other books say 50% at this number; last 3 avg 2.0, season 15.7; opp #18 of 32 vs WRs (1 = stingiest); team total 20.0; out: Cam Skattebo",
+   "actual": 106.0,
+   "result": "loss"
   },
   {
    "player": "Tetairoa McMillan",
@@ -1100,7 +1138,9 @@
     "pos": "WR"
    },
    "tier": "A",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 47.7 vs line 59.5 \u00b7 CAR a 7-pt underdog | context: 8 other books say 51% at this number (Pinnacle 53%); last 3 avg 61.0, season 73.5; opp #5 of 32 vs WRs (1 = stingiest); team total 18.8"
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 47.7 vs line 59.5 \u00b7 CAR a 7-pt underdog | context: 8 other books say 51% at this number (Pinnacle 53%); last 3 avg 61.0, season 73.5; opp #5 of 32 vs WRs (1 = stingiest); team total 18.8",
+   "actual": 94.0,
+   "result": "loss"
   },
   {
    "player": "Kyle Pitts",
@@ -1149,7 +1189,9 @@
     "pos": "TE"
    },
    "tier": "A",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 29.6 vs line 37.5 \u00b7 ATL a 6.5-pt underdog | context: 8 other books say 52% at this number (Pinnacle 55%); last 3 avg 30.7, season 26.3; opp #31 of 32 vs TEs (1 = stingiest); team total 23.5; out: Jahan Dotson"
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 29.6 vs line 37.5 \u00b7 ATL a 6.5-pt underdog | context: 8 other books say 52% at this number (Pinnacle 55%); last 3 avg 30.7, season 26.3; opp #31 of 32 vs TEs (1 = stingiest); team total 23.5; out: Jahan Dotson",
+   "actual": 44.0,
+   "result": "loss"
   },
   {
    "player": "Kevin Coleman Jr.",
@@ -1204,7 +1246,9 @@
     "pos": "WR"
    },
    "tier": "A",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 0.9 vs line 1.5 \u00b7 MIA a 17.5-pt underdog | context: 7 other books say 52% at this number (Pinnacle 51%); last 3 avg 0.7, season 1.0; opp #11 of 32 vs WRs (1 = stingiest); team total 10.0"
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 0.9 vs line 1.5 \u00b7 MIA a 17.5-pt underdog | context: 7 other books say 52% at this number (Pinnacle 51%); last 3 avg 0.7, season 1.0; opp #11 of 32 vs WRs (1 = stingiest); team total 10.0",
+   "actual": 2.0,
+   "result": "loss"
   },
   {
    "player": "Juwan Johnson",
@@ -1253,7 +1297,9 @@
     "pos": "TE"
    },
    "tier": "A",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 16.7 vs line 20.5 \u00b7 NO a 6-pt underdog | context: 6 other books say 51% at this number (Pinnacle 50%); last 3 avg 20.7, season 31.7; opp #2 of 32 vs TEs (1 = stingiest); team total 19.2; out: Tyler Shough"
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 16.7 vs line 20.5 \u00b7 NO a 6-pt underdog | context: 6 other books say 51% at this number (Pinnacle 50%); last 3 avg 20.7, season 31.7; opp #2 of 32 vs TEs (1 = stingiest); team total 19.2; out: Tyler Shough",
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Rhamondre Stevenson",
@@ -1308,7 +1354,9 @@
     "pos": "RB"
    },
    "tier": "A",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 14.3 vs line 20.5 \u00b7 NE a 8.5-pt underdog | context: 9 other books say 50% at this number (Pinnacle 53%); last 3 avg 26.0, season 26.4; opp #27 of 32 vs RBs (1 = stingiest); team total 18.0; out: Drake Maye"
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 14.3 vs line 20.5 \u00b7 NE a 8.5-pt underdog | context: 9 other books say 50% at this number (Pinnacle 53%); last 3 avg 26.0, season 26.4; opp #27 of 32 vs RBs (1 = stingiest); team total 18.0; out: Drake Maye",
+   "actual": 24.0,
+   "result": "loss"
   },
   {
    "player": "Keaton Mitchell",
@@ -1363,7 +1411,9 @@
     "pos": "RB"
    },
    "tier": "B",
-   "why": "DK -106 (price says 49% under) \u00b7 our projection 6.7 vs line 14.5 \u00b7 LAC a 6-pt underdog | context: 7 other books say 50% at this number (Pinnacle 51%); last 3 avg 12.3, season 18.2; opp #10 of 32 vs RBs (1 = stingiest); team total 17.8; out: Kimani Vidal"
+   "why": "DK -106 (price says 49% under) \u00b7 our projection 6.7 vs line 14.5 \u00b7 LAC a 6-pt underdog | context: 7 other books say 50% at this number (Pinnacle 51%); last 3 avg 12.3, season 18.2; opp #10 of 32 vs RBs (1 = stingiest); team total 17.8; out: Kimani Vidal",
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Kyren Williams",
@@ -1412,7 +1462,9 @@
     "pos": "RB"
    },
    "tier": "B",
-   "why": "DK -142 (price says 55% under) \u00b7 our projection 2.7 vs line 3.5 | context: 7 other books say 53% at this number (Pinnacle 52%); last 3 avg 3.0, season 3.8; opp #16 of 32 vs RBs (1 = stingiest); team total 22.5"
+   "why": "DK -142 (price says 55% under) \u00b7 our projection 2.7 vs line 3.5 | context: 7 other books say 53% at this number (Pinnacle 52%); last 3 avg 3.0, season 3.8; opp #16 of 32 vs RBs (1 = stingiest); team total 22.5",
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Chris Olave",
@@ -1461,7 +1513,9 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 60.6 vs line 63.5 \u00b7 NO a 6-pt underdog | context: 8 other books say 51% at this number (Pinnacle 53%); last 3 avg 87.0, season 90.5; opp #17 of 32 vs WRs (1 = stingiest); team total 19.2; out: Tyler Shough"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 60.6 vs line 63.5 \u00b7 NO a 6-pt underdog | context: 8 other books say 51% at this number (Pinnacle 53%); last 3 avg 87.0, season 90.5; opp #17 of 32 vs WRs (1 = stingiest); team total 19.2; out: Tyler Shough",
+   "actual": 9.0,
+   "result": "win"
   },
   {
    "player": "Jordyn Tyson",
@@ -1510,7 +1564,9 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 36.8 vs line 38.5 \u00b7 NO a 6-pt underdog | context: 8 other books say 50% at this number (Pinnacle 48%); last 3 avg 41.3, season 38.5; opp #17 of 32 vs WRs (1 = stingiest); team total 19.2; out: Tyler Shough"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 36.8 vs line 38.5 \u00b7 NO a 6-pt underdog | context: 8 other books say 50% at this number (Pinnacle 48%); last 3 avg 41.3, season 38.5; opp #17 of 32 vs WRs (1 = stingiest); team total 19.2; out: Tyler Shough",
+   "actual": 38.0,
+   "result": "win"
   },
   {
    "player": "Greg Dulcich",
@@ -1565,7 +1621,9 @@
     "pos": "TE"
    },
    "tier": "B",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 24.6 vs line 25.5 \u00b7 MIA a 17.5-pt underdog | context: 8 other books say 52% at this number (Pinnacle 51%); last 3 avg 20.0, season 33.0; opp #29 of 32 vs TEs (1 = stingiest); team total 10.0"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 24.6 vs line 25.5 \u00b7 MIA a 17.5-pt underdog | context: 8 other books say 52% at this number (Pinnacle 51%); last 3 avg 20.0, season 33.0; opp #29 of 32 vs TEs (1 = stingiest); team total 10.0",
+   "actual": 20.0,
+   "result": "win"
   },
   {
    "player": "Jalen Coker",
@@ -1614,7 +1672,9 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 41.4 vs line 47.5 \u00b7 CAR a 7-pt underdog | context: 8 other books say 50% at this number (Pinnacle 51%); last 3 avg 69.7, season 60.2; opp #5 of 32 vs WRs (1 = stingiest); team total 18.8"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 41.4 vs line 47.5 \u00b7 CAR a 7-pt underdog | context: 8 other books say 50% at this number (Pinnacle 51%); last 3 avg 69.7, season 60.2; opp #5 of 32 vs WRs (1 = stingiest); team total 18.8",
+   "actual": 10.0,
+   "result": "win"
   },
   {
    "player": "Darren Waller",
@@ -1663,7 +1723,9 @@
     "pos": "TE"
    },
    "tier": "B",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 21.4 vs line 21.5 \u00b7 CAR a 7-pt underdog | context: 8 other books say 49% at this number (Pinnacle 48%); last 3 avg 26.7, season 34.5; opp #5 of 32 vs TEs (1 = stingiest); team total 18.8"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 21.4 vs line 21.5 \u00b7 CAR a 7-pt underdog | context: 8 other books say 49% at this number (Pinnacle 48%); last 3 avg 26.7, season 34.5; opp #5 of 32 vs TEs (1 = stingiest); team total 18.8",
+   "actual": 31.0,
+   "result": "loss"
   },
   {
    "player": "Ladd McConkey",
@@ -1718,7 +1780,9 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 40.2 vs line 41.5 \u00b7 LAC a 6-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 53.7, season 45.1; opp #15 of 32 vs WRs (1 = stingiest); team total 17.8; out: Kimani Vidal"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 40.2 vs line 41.5 \u00b7 LAC a 6-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 53.7, season 45.1; opp #15 of 32 vs WRs (1 = stingiest); team total 17.8; out: Kimani Vidal",
+   "actual": 112.0,
+   "result": "loss"
   },
   {
    "player": "Hunter Henry",
@@ -1773,7 +1837,9 @@
     "pos": "TE"
    },
    "tier": "B",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 27.0 vs line 28.5 \u00b7 NE a 8.5-pt underdog | context: 8 other books say 52% at this number (Pinnacle 52%); last 3 avg 31.7, season 38.3; opp #23 of 32 vs TEs (1 = stingiest); team total 18.0; out: Drake Maye"
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 27.0 vs line 28.5 \u00b7 NE a 8.5-pt underdog | context: 8 other books say 52% at this number (Pinnacle 52%); last 3 avg 31.7, season 38.3; opp #23 of 32 vs TEs (1 = stingiest); team total 18.0; out: Drake Maye",
+   "actual": 33.0,
+   "result": "loss"
   },
   {
    "player": "Dylan Sampson",
@@ -1828,7 +1894,9 @@
     "pos": "RB"
    },
    "tier": "B",
-   "why": "DK -108 (price says 49% under) \u00b7 our projection 15.9 vs line 19.5 \u00b7 CLE a 7-pt underdog | context: 8 other books say 49% at this number (Pinnacle 48%); last 3 avg 26.0, season 28.7; opp #14 of 32 vs RBs (1 = stingiest); team total 16.2; forecast wind 17 mph, rain 0.10 in"
+   "why": "DK -108 (price says 49% under) \u00b7 our projection 15.9 vs line 19.5 \u00b7 CLE a 7-pt underdog | context: 8 other books say 49% at this number (Pinnacle 48%); last 3 avg 26.0, season 28.7; opp #14 of 32 vs RBs (1 = stingiest); team total 16.2; forecast wind 17 mph, rain 0.10 in",
+   "actual": 6.0,
+   "result": "win"
   },
   {
    "player": "Trey McBride",
@@ -1877,7 +1945,9 @@
     "pos": "TE"
    },
    "tier": "B",
-   "why": "DK -133 (price says 54% under) \u00b7 our projection 5.9 vs line 6.5 | context: 7 other books say 53% at this number (Pinnacle 53%); last 3 avg 6.7, season 7.8; opp #5 of 32 vs TEs (1 = stingiest); team total 17.5; out: Bam Knight, Jeremiyah Love"
+   "why": "DK -133 (price says 54% under) \u00b7 our projection 5.9 vs line 6.5 | context: 7 other books say 53% at this number (Pinnacle 53%); last 3 avg 6.7, season 7.8; opp #5 of 32 vs TEs (1 = stingiest); team total 17.5; out: Bam Knight, Jeremiyah Love",
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Courtland Sutton",
@@ -1932,7 +2002,8 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -127 (price says 53% under) \u00b7 our projection 2.1 vs line 2.5 | context: 7 other books say 54% at this number (Pinnacle 52%); last 3 avg 2.0, season 2.4; opp #5 of 32 vs WRs (1 = stingiest); team total 27.5"
+   "why": "DK -127 (price says 53% under) \u00b7 our projection 2.1 vs line 2.5 | context: 7 other books say 54% at this number (Pinnacle 52%); last 3 avg 2.0, season 2.4; opp #5 of 32 vs WRs (1 = stingiest); team total 27.5",
+   "result": "void"
   },
   {
    "player": "Josh Downs",
@@ -1981,7 +2052,9 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -126 (price says 53% under) \u00b7 our projection 2.5 vs line 3.5 | context: 6 other books say 52% at this number (Pinnacle 50%); last 3 avg 3.0, season 3.5; opp #1 of 32 vs WRs (1 = stingiest); team total 21.0"
+   "why": "DK -126 (price says 53% under) \u00b7 our projection 2.5 vs line 3.5 | context: 6 other books say 52% at this number (Pinnacle 50%); last 3 avg 3.0, season 3.5; opp #1 of 32 vs WRs (1 = stingiest); team total 21.0",
+   "actual": 8.0,
+   "result": "loss"
   },
   {
    "player": "Aaron Jones",
@@ -2030,7 +2103,9 @@
     "pos": "RB"
    },
    "tier": "B",
-   "why": "DK -126 (price says 52% under) \u00b7 our projection 1.3 vs line 1.5 | context: 8 other books say 53% at this number (Pinnacle 52%); last 3 avg 1.7, season 1.9; opp #30 of 32 vs RBs (1 = stingiest); team total 25.8"
+   "why": "DK -126 (price says 52% under) \u00b7 our projection 1.3 vs line 1.5 | context: 8 other books say 53% at this number (Pinnacle 52%); last 3 avg 1.7, season 1.9; opp #30 of 32 vs RBs (1 = stingiest); team total 25.8",
+   "actual": 2.0,
+   "result": "loss"
   },
   {
    "player": "Christian Watson",
@@ -2079,7 +2154,9 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -125 (price says 52% under) \u00b7 our projection 3.6 vs line 4.5 | context: 7 other books say 52% at this number (Pinnacle 52%); last 3 avg 4.7, season 5.1; opp #4 of 32 vs WRs (1 = stingiest); team total 25.2; listed Questionable"
+   "why": "DK -125 (price says 52% under) \u00b7 our projection 3.6 vs line 4.5 | context: 7 other books say 52% at this number (Pinnacle 52%); last 3 avg 4.7, season 5.1; opp #4 of 32 vs WRs (1 = stingiest); team total 25.2; listed Questionable",
+   "actual": 4.0,
+   "result": "win"
   },
   {
    "player": "Jonathon Brooks",
@@ -2128,7 +2205,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -120 (price says 52% under) \u00b7 our projection 12.7 vs line 6.5 \u00b7 CAR a 7-pt underdog | context: 5 other books say 50% at this number (Pinnacle 51%); last 3 avg 15.0, season 15.0; opp #18 of 32 vs RBs (1 = stingiest); team total 18.8"
+   "why": "DK -120 (price says 52% under) \u00b7 our projection 12.7 vs line 6.5 \u00b7 CAR a 7-pt underdog | context: 5 other books say 50% at this number (Pinnacle 51%); last 3 avg 15.0, season 15.0; opp #18 of 32 vs RBs (1 = stingiest); team total 18.8",
+   "actual": 4.0,
+   "result": "win"
   },
   {
    "player": "Jordan Addison",
@@ -2177,7 +2256,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -123 (price says 52% under) \u00b7 our projection 2.7 vs line 3.5 | context: 6 other books say 52% at this number (Pinnacle 54%); last 3 avg 2.3, season 2.6; opp #28 of 32 vs WRs (1 = stingiest); team total 25.8; listed Questionable"
+   "why": "DK -123 (price says 52% under) \u00b7 our projection 2.7 vs line 3.5 | context: 6 other books say 52% at this number (Pinnacle 54%); last 3 avg 2.3, season 2.6; opp #28 of 32 vs WRs (1 = stingiest); team total 25.8; listed Questionable",
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Will Shipley",
@@ -2226,7 +2307,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -118 (price says 51% under) \u00b7 our projection 14.8 vs line 20.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 20.3, season 16.0; opp #24 of 32 vs RBs (1 = stingiest); team total 21.0; out: Dallas Goedert"
+   "why": "DK -118 (price says 51% under) \u00b7 our projection 14.8 vs line 20.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 20.3, season 16.0; opp #24 of 32 vs RBs (1 = stingiest); team total 21.0; out: Dallas Goedert",
+   "actual": 31.0,
+   "result": "loss"
   },
   {
    "player": "Chase Brown",
@@ -2281,7 +2364,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -122 (price says 52% under) \u00b7 our projection 3.0 vs line 3.5 | context: 7 other books say 53% at this number (Pinnacle 51%); last 3 avg 4.7, season 4.8; opp #4 of 32 vs RBs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in"
+   "why": "DK -122 (price says 52% under) \u00b7 our projection 3.0 vs line 3.5 | context: 7 other books say 53% at this number (Pinnacle 51%); last 3 avg 4.7, season 4.8; opp #4 of 32 vs RBs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in",
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Ameer Abdullah",
@@ -2336,7 +2421,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -116 (price says 51% under) \u00b7 our projection 24.8 vs line 28.5 | context: 8 other books say 51% at this number (Pinnacle 53%); last 3 avg 24.3, season 13.1; opp #14 of 32 vs RBs (1 = stingiest); team total 19.8; forecast rain 0.26 in; out: Parker Washington, Brenton Strange, Bhayshul Tuten"
+   "why": "DK -116 (price says 51% under) \u00b7 our projection 24.8 vs line 28.5 | context: 8 other books say 51% at this number (Pinnacle 53%); last 3 avg 24.3, season 13.1; opp #14 of 32 vs RBs (1 = stingiest); team total 19.8; forecast rain 0.26 in; out: Parker Washington, Brenton Strange, Bhayshul Tuten",
+   "actual": 51.0,
+   "result": "loss"
   },
   {
    "player": "Trevor Lawrence",
@@ -2391,7 +2478,9 @@
     "pos": "QB"
    },
    "tier": "C",
-   "why": "DK -116 (price says 51% under) \u00b7 our projection 7.2 vs line 13.5 | context: 9 other books say 53% at this number (Pinnacle 53%); last 3 avg 11.7, season 10.4; opp #13 of 32 vs QBs (1 = stingiest); team total 19.8; forecast rain 0.26 in; out: Parker Washington, Brenton Strange, Bhayshul Tuten"
+   "why": "DK -116 (price says 51% under) \u00b7 our projection 7.2 vs line 13.5 | context: 9 other books say 53% at this number (Pinnacle 53%); last 3 avg 11.7, season 10.4; opp #13 of 32 vs QBs (1 = stingiest); team total 19.8; forecast rain 0.26 in; out: Parker Washington, Brenton Strange, Bhayshul Tuten",
+   "actual": 46.0,
+   "result": "loss"
   },
   {
    "player": "Josh Allen",
@@ -2446,7 +2535,9 @@
     "pos": "QB"
    },
    "tier": "C",
-   "why": "DK -116 (price says 51% under) \u00b7 our projection 17.7 vs line 26.5 | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 16.0, season 30.3; opp #6 of 32 vs QBs (1 = stingiest); team total 26.5"
+   "why": "DK -116 (price says 51% under) \u00b7 our projection 17.7 vs line 26.5 | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 16.0, season 30.3; opp #6 of 32 vs QBs (1 = stingiest); team total 26.5",
+   "actual": 70.0,
+   "result": "loss"
   },
   {
    "player": "RJ Harvey",
@@ -2501,7 +2592,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -116 (price says 51% under) \u00b7 our projection 14.1 vs line 15.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 12.7, season 14.5; opp #22 of 32 vs RBs (1 = stingiest); team total 27.5; listed Questionable"
+   "why": "DK -116 (price says 51% under) \u00b7 our projection 14.1 vs line 15.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 12.7, season 14.5; opp #22 of 32 vs RBs (1 = stingiest); team total 27.5; listed Questionable",
+   "actual": 17.0,
+   "result": "loss"
   },
   {
    "player": "Jack Endries",
@@ -2556,7 +2649,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -120 (price says 51% under) \u00b7 our projection 1.4 vs line 1.5 | context: 5 other books say 51% at this number; last 3 avg 2.7, season 2.0; opp #11 of 32 vs TEs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in"
+   "why": "DK -120 (price says 51% under) \u00b7 our projection 1.4 vs line 1.5 | context: 5 other books say 51% at this number; last 3 avg 2.7, season 2.0; opp #11 of 32 vs TEs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in",
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Austin Ekeler",
@@ -2611,7 +2706,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 18.6 vs line 22.5 | context: 7 other books say 49% at this number (Pinnacle 49%); last 3 avg 32.3, season 22.5; opp #17 of 32 vs RBs (1 = stingiest); team total 23.0; forecast rain 0.10 in; out: Antonio Williams"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 18.6 vs line 22.5 | context: 7 other books say 49% at this number (Pinnacle 49%); last 3 avg 32.3, season 22.5; opp #17 of 32 vs RBs (1 = stingiest); team total 23.0; forecast rain 0.10 in; out: Antonio Williams",
+   "actual": 5.0,
+   "result": "win"
   },
   {
    "player": "Samaje Perine",
@@ -2666,7 +2763,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 23.2 vs line 36.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 34.7, season 25.7; opp #23 of 32 vs RBs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 23.2 vs line 36.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 34.7, season 25.7; opp #23 of 32 vs RBs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in",
+   "actual": 17.0,
+   "result": "win"
   },
   {
    "player": "Aaron Jones",
@@ -2715,7 +2814,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 29.4 vs line 40.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 39.0, season 53.7; opp #30 of 32 vs RBs (1 = stingiest); team total 25.8"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 29.4 vs line 40.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 39.0, season 53.7; opp #30 of 32 vs RBs (1 = stingiest); team total 25.8",
+   "actual": 56.0,
+   "result": "loss"
   },
   {
    "player": "Saquon Barkley",
@@ -2764,7 +2865,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 48.4 vs line 50.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 34.7, season 42.0; opp #24 of 32 vs RBs (1 = stingiest); team total 21.0; out: Dallas Goedert"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 48.4 vs line 50.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 34.7, season 42.0; opp #24 of 32 vs RBs (1 = stingiest); team total 21.0; out: Dallas Goedert",
+   "actual": 100.0,
+   "result": "loss"
   },
   {
    "player": "Patrick Mahomes",
@@ -2813,7 +2916,9 @@
     "pos": "QB"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 5.4 vs line 10.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 5.7, season 9.3; opp #28 of 32 vs QBs (1 = stingiest); team total 21.0"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 5.4 vs line 10.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 5.7, season 9.3; opp #28 of 32 vs QBs (1 = stingiest); team total 21.0",
+   "actual": 26.0,
+   "result": "loss"
   },
   {
    "player": "DeMario Douglas",
@@ -2868,7 +2973,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -119 (price says 51% under) \u00b7 our projection 2.5 vs line 2.5 \u00b7 NE a 8.5-pt underdog | context: 7 other books say 51% at this number (Pinnacle 50%); last 3 avg 2.7, season 3.1; opp #15 of 32 vs WRs (1 = stingiest); team total 18.0; out: Drake Maye"
+   "why": "DK -119 (price says 51% under) \u00b7 our projection 2.5 vs line 2.5 \u00b7 NE a 8.5-pt underdog | context: 7 other books say 51% at this number (Pinnacle 50%); last 3 avg 2.7, season 3.1; opp #15 of 32 vs WRs (1 = stingiest); team total 18.0; out: Drake Maye",
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Jonah Coleman",
@@ -2923,7 +3030,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -117 (price says 51% under) \u00b7 our projection 17.4 vs line 17.5 | context: 8 other books say 52% at this number (Pinnacle 51%); last 3 avg 31.7, season 27.4; opp #22 of 32 vs RBs (1 = stingiest); team total 27.5"
+   "why": "DK -117 (price says 51% under) \u00b7 our projection 17.4 vs line 17.5 | context: 8 other books say 52% at this number (Pinnacle 51%); last 3 avg 31.7, season 27.4; opp #22 of 32 vs RBs (1 = stingiest); team total 27.5",
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "D'Andre Swift",
@@ -2978,7 +3087,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 43.5 vs line 45.5 | context: 8 other books say 49% at this number (Pinnacle 51%); last 3 avg 49.0, season 62.9; opp #1 of 32 vs RBs (1 = stingiest); team total 22.8; forecast rain 0.26 in; out: Colston Loveland"
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 43.5 vs line 45.5 | context: 8 other books say 49% at this number (Pinnacle 51%); last 3 avg 49.0, season 62.9; opp #1 of 32 vs RBs (1 = stingiest); team total 22.8; forecast rain 0.26 in; out: Colston Loveland",
+   "actual": 35.0,
+   "result": "win"
   },
   {
    "player": "Kyle Monangai",
@@ -3033,7 +3144,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 20.7 vs line 31.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 59.7, season 59.5; opp #1 of 32 vs RBs (1 = stingiest); team total 22.8; forecast rain 0.26 in; out: Colston Loveland"
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 20.7 vs line 31.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 59.7, season 59.5; opp #1 of 32 vs RBs (1 = stingiest); team total 22.8; forecast rain 0.26 in; out: Colston Loveland",
+   "actual": 55.0,
+   "result": "loss"
   },
   {
    "player": "Ted Hurst III",
@@ -3088,7 +3201,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -116 (price says 51% under) \u00b7 our projection 21.1 vs line 22.5 | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 34.0, season 27.0; opp #14 of 32 vs WRs (1 = stingiest); team total 23.8"
+   "why": "DK -116 (price says 51% under) \u00b7 our projection 21.1 vs line 22.5 | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 34.0, season 27.0; opp #14 of 32 vs WRs (1 = stingiest); team total 23.8",
+   "actual": 37.0,
+   "result": "loss"
   },
   {
    "player": "Joe Milton",
@@ -3137,7 +3252,9 @@
     "pos": "QB"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 15.0 vs line 27.5 | context: 8 other books say 52% at this number (Pinnacle 54%); last 3 avg 28.7, season 28.7; opp #18 of 32 vs QBs (1 = stingiest); team total 21.0; out: Dallas Goedert"
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 15.0 vs line 27.5 | context: 8 other books say 52% at this number (Pinnacle 54%); last 3 avg 28.7, season 28.7; opp #18 of 32 vs QBs (1 = stingiest); team total 21.0; out: Dallas Goedert",
+   "actual": -4.0,
+   "result": "win"
   },
   {
    "player": "D'Andre Swift",
@@ -3192,7 +3309,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 11.9 vs line 16.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 35.0, season 24.3; opp #15 of 32 vs RBs (1 = stingiest); team total 22.8; forecast rain 0.26 in; out: Colston Loveland"
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 11.9 vs line 16.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 35.0, season 24.3; opp #15 of 32 vs RBs (1 = stingiest); team total 22.8; forecast rain 0.26 in; out: Colston Loveland",
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Emmett Johnson",
@@ -3241,7 +3360,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 11.7 vs line 16.5 | context: 8 other books say 52% at this number (Pinnacle 52%); last 3 avg 44.0, season 33.5; opp #29 of 32 vs RBs (1 = stingiest); team total 21.0"
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 11.7 vs line 16.5 | context: 8 other books say 52% at this number (Pinnacle 52%); last 3 avg 44.0, season 33.5; opp #29 of 32 vs RBs (1 = stingiest); team total 21.0",
+   "actual": 32.0,
+   "result": "loss"
   },
   {
    "player": "Tucker Kraft",
@@ -3290,7 +3411,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 25.5 vs line 35.5 | context: 8 other books say 50% at this number (Pinnacle 49%); last 3 avg 14.7, season 35.8; opp #28 of 32 vs TEs (1 = stingiest); team total 25.2"
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 25.5 vs line 35.5 | context: 8 other books say 50% at this number (Pinnacle 49%); last 3 avg 14.7, season 35.8; opp #28 of 32 vs TEs (1 = stingiest); team total 25.2",
+   "actual": 17.0,
+   "result": "win"
   },
   {
    "player": "Tank Dell",
@@ -3345,7 +3468,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 25.4 vs line 29.5 | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 37.3, season 52.0; opp #16 of 32 vs WRs (1 = stingiest); team total 19.5; forecast wind 17 mph, rain 0.11 in; out: Kayshon Boutte; listed Questionable"
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 25.4 vs line 29.5 | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 37.3, season 52.0; opp #16 of 32 vs WRs (1 = stingiest); team total 19.5; forecast wind 17 mph, rain 0.11 in; out: Kayshon Boutte; listed Questionable",
+   "actual": 25.0,
+   "result": "win"
   },
   {
    "player": "Calvin Ridley",
@@ -3400,7 +3525,8 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 18.0 vs line 18.5 | context: 8 other books say 52% at this number (Pinnacle 53%); last 3 avg 29.0, season 21.0; opp #12 of 32 vs WRs (1 = stingiest); team total 19.5; forecast rain 0.10 in; out: Chimere Dike"
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 18.0 vs line 18.5 | context: 8 other books say 52% at this number (Pinnacle 53%); last 3 avg 29.0, season 21.0; opp #12 of 32 vs WRs (1 = stingiest); team total 19.5; forecast rain 0.10 in; out: Chimere Dike",
+   "result": "void"
   },
   {
    "player": "Simi Fehoko",
@@ -3449,7 +3575,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 20.8 vs line 30.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 24.0, season 8.9; opp #31 of 32 vs WRs (1 = stingiest); team total 17.5; out: Bam Knight, Jeremiyah Love"
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 20.8 vs line 30.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 24.0, season 8.9; opp #31 of 32 vs WRs (1 = stingiest); team total 17.5; out: Bam Knight, Jeremiyah Love",
+   "actual": 6.0,
+   "result": "win"
   },
   {
    "player": "Emeka Egbuka",
@@ -3504,7 +3632,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 36.0 vs line 42.5 | context: 9 other books say 51% at this number (Pinnacle 51%); last 3 avg 43.3, season 41.1; opp #14 of 32 vs WRs (1 = stingiest); team total 23.8"
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 36.0 vs line 42.5 | context: 9 other books say 51% at this number (Pinnacle 51%); last 3 avg 43.3, season 41.1; opp #14 of 32 vs WRs (1 = stingiest); team total 23.8",
+   "actual": 57.0,
+   "result": "loss"
   },
   {
    "player": "Caleb Williams",
@@ -3559,7 +3689,9 @@
     "pos": "QB"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 12.8 vs line 19.5 | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 14.0, season 21.4; opp #27 of 32 vs QBs (1 = stingiest); team total 22.8; forecast rain 0.26 in; out: Colston Loveland"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 12.8 vs line 19.5 | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 14.0, season 21.4; opp #27 of 32 vs QBs (1 = stingiest); team total 22.8; forecast rain 0.26 in; out: Colston Loveland",
+   "actual": -2.0,
+   "result": "win"
   },
   {
    "player": "Kalif Raymond",
@@ -3614,7 +3746,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 21.2 vs line 23.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 22.0, season 29.4; opp #26 of 32 vs WRs (1 = stingiest); team total 22.8; forecast rain 0.26 in; out: Colston Loveland"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 21.2 vs line 23.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 22.0, season 29.4; opp #26 of 32 vs WRs (1 = stingiest); team total 22.8; forecast rain 0.26 in; out: Colston Loveland",
+   "actual": 8.0,
+   "result": "win"
   },
   {
    "player": "Travis Hunter",
@@ -3667,7 +3801,8 @@
     "pos": "CB"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 11.3 vs line 16.5 | context: 8 other books say 51% at this number (Pinnacle 54%); last 3 avg 16.0, season 11.2; team total 19.8; forecast rain 0.26 in; out: Parker Washington, Brenton Strange, Bhayshul Tuten"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 11.3 vs line 16.5 | context: 8 other books say 51% at this number (Pinnacle 54%); last 3 avg 16.0, season 11.2; team total 19.8; forecast rain 0.26 in; out: Parker Washington, Brenton Strange, Bhayshul Tuten",
+   "result": "void"
   },
   {
    "player": "Matthew Golden",
@@ -3716,7 +3851,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 56.2 vs line 73.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 91.0, season 81.1; opp #8 of 32 vs WRs (1 = stingiest); team total 25.2; listed Questionable"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 56.2 vs line 73.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 91.0, season 81.1; opp #8 of 32 vs WRs (1 = stingiest); team total 25.2; listed Questionable",
+   "actual": 136.0,
+   "result": "loss"
   },
   {
    "player": "DJ Moore",
@@ -3771,7 +3908,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 42.9 vs line 55.5 | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 65.3, season 53.4; opp #29 of 32 vs WRs (1 = stingiest); team total 26.5"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 42.9 vs line 55.5 | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 65.3, season 53.4; opp #29 of 32 vs WRs (1 = stingiest); team total 26.5",
+   "actual": 35.0,
+   "result": "win"
   },
   {
    "player": "Dalton Kincaid",
@@ -3826,7 +3965,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 27.1 vs line 38.5 | context: 8 other books say 51% at this number (Pinnacle 54%); last 3 avg 33.0, season 50.0; opp #3 of 32 vs TEs (1 = stingiest); team total 26.5"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 27.1 vs line 38.5 | context: 8 other books say 51% at this number (Pinnacle 54%); last 3 avg 33.0, season 50.0; opp #3 of 32 vs TEs (1 = stingiest); team total 26.5",
+   "actual": 41.0,
+   "result": "loss"
   },
   {
    "player": "Ty Johnson",
@@ -3881,7 +4022,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 14.0 vs line 16.5 | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 23.7, season 31.2; opp #25 of 32 vs RBs (1 = stingiest); team total 26.5"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 14.0 vs line 16.5 | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 23.7, season 31.2; opp #25 of 32 vs RBs (1 = stingiest); team total 26.5",
+   "actual": 11.0,
+   "result": "win"
   },
   {
    "player": "Justin Jefferson",
@@ -3930,7 +4073,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 67.1 vs line 84.5 | context: 8 other books say 50% at this number (Pinnacle 51%); last 3 avg 53.3, season 52.2; opp #21 of 32 vs WRs (1 = stingiest); team total 25.8"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 67.1 vs line 84.5 | context: 8 other books say 50% at this number (Pinnacle 51%); last 3 avg 53.3, season 52.2; opp #21 of 32 vs WRs (1 = stingiest); team total 25.8",
+   "actual": 219.0,
+   "result": "loss"
   },
   {
    "player": "T.J. Hockenson",
@@ -3979,7 +4124,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 43.7 vs line 47.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 53.7, season 45.6; opp #13 of 32 vs TEs (1 = stingiest); team total 25.8"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 43.7 vs line 47.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 53.7, season 45.6; opp #13 of 32 vs TEs (1 = stingiest); team total 25.8",
+   "actual": 68.0,
+   "result": "loss"
   },
   {
    "player": "Jameson Williams",
@@ -4028,7 +4175,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 49.0 vs line 58.5 | context: 8 other books say 54% at this number (Pinnacle 54%); last 3 avg 70.3, season 61.7; opp #24 of 32 vs WRs (1 = stingiest); team total 30.0"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 49.0 vs line 58.5 | context: 8 other books say 54% at this number (Pinnacle 54%); last 3 avg 70.3, season 61.7; opp #24 of 32 vs WRs (1 = stingiest); team total 30.0",
+   "actual": 28.0,
+   "result": "win"
   },
   {
    "player": "Bucky Irving",
@@ -4083,7 +4232,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 8.8 vs line 19.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 24.3, season 13.7; opp #5 of 32 vs RBs (1 = stingiest); team total 23.8"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 8.8 vs line 19.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 24.3, season 13.7; opp #5 of 32 vs RBs (1 = stingiest); team total 23.8",
+   "actual": 33.0,
+   "result": "loss"
   },
   {
    "player": "T.J. Hockenson",
@@ -4132,7 +4283,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 4.3 vs line 4.5 | context: 7 other books say 49% at this number (Pinnacle 46%); last 3 avg 5.0, season 4.6; opp #14 of 32 vs TEs (1 = stingiest); team total 25.8"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 4.3 vs line 4.5 | context: 7 other books say 49% at this number (Pinnacle 46%); last 3 avg 5.0, season 4.6; opp #14 of 32 vs TEs (1 = stingiest); team total 25.8",
+   "actual": 4.0,
+   "result": "win"
   },
   {
    "player": "Quentin Johnston",
@@ -4187,7 +4340,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 21.1 vs line 19.5 \u00b7 LAC a 6-pt underdog | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 12.3, season 29.7; opp #15 of 32 vs WRs (1 = stingiest); team total 17.8; out: Kimani Vidal"
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 21.1 vs line 19.5 \u00b7 LAC a 6-pt underdog | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 12.3, season 29.7; opp #15 of 32 vs WRs (1 = stingiest); team total 17.8; out: Kimani Vidal",
+   "actual": 19.0,
+   "result": "win"
   },
   {
    "player": "Rico Dowdle",
@@ -4242,7 +4397,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 25.8 vs line 38.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 37.3, season 35.8; opp #13 of 32 vs RBs (1 = stingiest); team total 17.0; forecast wind 17 mph, rain 0.11 in"
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 25.8 vs line 38.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 37.3, season 35.8; opp #13 of 32 vs RBs (1 = stingiest); team total 17.0; forecast wind 17 mph, rain 0.11 in",
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Jayden Daniels",
@@ -4297,7 +4454,9 @@
     "pos": "QB"
    },
    "tier": "C",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 24.5 vs line 34.5 | context: 8 other books say 50% at this number (Pinnacle 49%); last 3 avg 36.7, season 40.2; opp #16 of 32 vs QBs (1 = stingiest); team total 23.0; forecast rain 0.10 in; out: Antonio Williams"
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 24.5 vs line 34.5 | context: 8 other books say 50% at this number (Pinnacle 49%); last 3 avg 36.7, season 40.2; opp #16 of 32 vs QBs (1 = stingiest); team total 23.0; forecast rain 0.10 in; out: Antonio Williams",
+   "actual": 4.0,
+   "result": "win"
   },
   {
    "player": "Cooper Kupp",
@@ -4352,7 +4511,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 2.4 vs line 2.5 | context: 5 other books say 51% at this number; last 3 avg 2.7, season 2.5; opp #27 of 32 vs WRs (1 = stingiest); team total 29.2; out: Jadarian Price"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 2.4 vs line 2.5 | context: 5 other books say 51% at this number; last 3 avg 2.7, season 2.5; opp #27 of 32 vs WRs (1 = stingiest); team total 29.2; out: Jadarian Price",
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Nate Boerkircher",
@@ -4407,7 +4568,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 18.8 vs line 20.5 | context: 7 other books say 50% at this number; last 3 avg 25.3, season 17.7; opp #12 of 32 vs TEs (1 = stingiest); team total 19.8; forecast rain 0.26 in; out: Parker Washington, Brenton Strange, Bhayshul Tuten"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 18.8 vs line 20.5 | context: 7 other books say 50% at this number; last 3 avg 25.3, season 17.7; opp #12 of 32 vs TEs (1 = stingiest); team total 19.8; forecast rain 0.26 in; out: Parker Washington, Brenton Strange, Bhayshul Tuten",
+   "actual": 10.0,
+   "result": "win"
   },
   {
    "player": "Josh Downs",
@@ -4456,7 +4619,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 25.7 vs line 37.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 41.7, season 39.9; opp #2 of 32 vs WRs (1 = stingiest); team total 21.0"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 25.7 vs line 37.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 41.7, season 39.9; opp #2 of 32 vs WRs (1 = stingiest); team total 21.0",
+   "actual": 86.0,
+   "result": "loss"
   },
   {
    "player": "Jaxon Smith-Njigba",
@@ -4511,7 +4676,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 106.9 vs line 113.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 120.0, season 122.3; opp #30 of 32 vs WRs (1 = stingiest); team total 29.2; out: Jadarian Price"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 106.9 vs line 113.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 120.0, season 122.3; opp #30 of 32 vs WRs (1 = stingiest); team total 29.2; out: Jadarian Price",
+   "actual": 32.0,
+   "result": "win"
   },
   {
    "player": "AJ Barner",
@@ -4566,7 +4733,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 24.7 vs line 25.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 14.0, season 22.3; opp #10 of 32 vs TEs (1 = stingiest); team total 29.2; out: Jadarian Price"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 24.7 vs line 25.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 14.0, season 22.3; opp #10 of 32 vs TEs (1 = stingiest); team total 29.2; out: Jadarian Price",
+   "actual": 34.0,
+   "result": "loss"
   },
   {
    "player": "Rashid Shaheed",
@@ -4621,7 +4790,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 17.5 vs line 23.5 | context: 6 other books say 51% at this number; last 3 avg 3.0, season 19.0; opp #30 of 32 vs WRs (1 = stingiest); team total 29.2; out: Jadarian Price"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 17.5 vs line 23.5 | context: 6 other books say 51% at this number; last 3 avg 3.0, season 19.0; opp #30 of 32 vs WRs (1 = stingiest); team total 29.2; out: Jadarian Price",
+   "actual": 22.0,
+   "result": "win"
   },
   {
    "player": "Josh Jacobs",
@@ -4670,7 +4841,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 8.0 vs line 16.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 22.7, season 22.7; opp #21 of 32 vs RBs (1 = stingiest); team total 25.2; listed Questionable"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 8.0 vs line 16.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 22.7, season 22.7; opp #21 of 32 vs RBs (1 = stingiest); team total 25.2; listed Questionable",
+   "actual": 8.0,
+   "result": "win"
   },
   {
    "player": "Mike Evans",
@@ -4725,7 +4898,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 51.1 vs line 60.5 | context: 9 other books say 50% at this number (Pinnacle 51%); last 3 avg 80.7, season 71.0; opp #9 of 32 vs WRs (1 = stingiest); team total 27.5; out: Deebo Samuel Sr.; listed Questionable"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 51.1 vs line 60.5 | context: 9 other books say 50% at this number (Pinnacle 51%); last 3 avg 80.7, season 71.0; opp #9 of 32 vs WRs (1 = stingiest); team total 27.5; out: Deebo Samuel Sr.; listed Questionable",
+   "actual": 54.0,
+   "result": "win"
   },
   {
    "player": "Tee Higgins",
@@ -4780,7 +4955,8 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 36.2 vs line 48.5 | context: 7 other books say 50% at this number (Pinnacle 53%); last 3 avg 47.0, season 86.7; opp #10 of 32 vs WRs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in; listed Questionable"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 36.2 vs line 48.5 | context: 7 other books say 50% at this number (Pinnacle 53%); last 3 avg 47.0, season 86.7; opp #10 of 32 vs WRs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in; listed Questionable",
+   "result": "void"
   },
   {
    "player": "DeVonta Smith",
@@ -4829,7 +5005,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 59.3 vs line 72.5 | context: 8 other books say 51% at this number (Pinnacle 54%); last 3 avg 105.3, season 91.8; opp #19 of 32 vs WRs (1 = stingiest); team total 21.0; out: Dallas Goedert; listed Questionable"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 59.3 vs line 72.5 | context: 8 other books say 51% at this number (Pinnacle 54%); last 3 avg 105.3, season 91.8; opp #19 of 32 vs WRs (1 = stingiest); team total 21.0; out: Dallas Goedert; listed Questionable",
+   "actual": 60.0,
+   "result": "win"
   },
   {
    "player": "Trey McBride",
@@ -4878,7 +5056,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 53.1 vs line 53.5 | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 52.7, season 63.0; opp #4 of 32 vs TEs (1 = stingiest); team total 17.5; out: Bam Knight, Jeremiyah Love"
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 53.1 vs line 53.5 | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 52.7, season 63.0; opp #4 of 32 vs TEs (1 = stingiest); team total 17.5; out: Bam Knight, Jeremiyah Love",
+   "actual": 64.0,
+   "result": "loss"
   },
   {
    "player": "Devin Singletary",
@@ -4933,7 +5113,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 59.3 vs line 42.5 \u00b7 NYG a 7.5-pt underdog | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 12.3, season 18.5; opp #5 of 32 vs RBs (1 = stingiest); team total 20.0; out: Cam Skattebo"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 59.3 vs line 42.5 \u00b7 NYG a 7.5-pt underdog | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 12.3, season 18.5; opp #5 of 32 vs RBs (1 = stingiest); team total 20.0; out: Cam Skattebo",
+   "actual": 21.0,
+   "result": "win"
   },
   {
    "player": "Romeo Doubs",
@@ -4988,7 +5170,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 29.7 vs line 28.5 \u00b7 NE a 8.5-pt underdog | context: 7 other books say 50% at this number (Pinnacle 50%); last 3 avg 38.7, season 43.5; opp #11 of 32 vs WRs (1 = stingiest); team total 18.0; out: Drake Maye; listed Questionable"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 29.7 vs line 28.5 \u00b7 NE a 8.5-pt underdog | context: 7 other books say 50% at this number (Pinnacle 50%); last 3 avg 38.7, season 43.5; opp #11 of 32 vs WRs (1 = stingiest); team total 18.0; out: Drake Maye; listed Questionable",
+   "actual": 29.0,
+   "result": "loss"
   },
   {
    "player": "Malachi Fields",
@@ -5043,7 +5227,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 51.6 vs line 45.5 \u00b7 NYG a 7.5-pt underdog | context: 7 other books say 51% at this number; last 3 avg 75.7, season 46.8; opp #18 of 32 vs WRs (1 = stingiest); team total 20.0; out: Cam Skattebo"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 51.6 vs line 45.5 \u00b7 NYG a 7.5-pt underdog | context: 7 other books say 51% at this number; last 3 avg 75.7, season 46.8; opp #18 of 32 vs WRs (1 = stingiest); team total 20.0; out: Cam Skattebo",
+   "actual": 24.0,
+   "result": "win"
   },
   {
    "player": "KC Concepcion",
@@ -5098,7 +5284,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 40.6 vs line 39.5 \u00b7 CLE a 7-pt underdog | context: 8 other books say 50% at this number (Pinnacle 52%); last 3 avg 56.0, season 47.3; opp #13 of 32 vs WRs (1 = stingiest); team total 16.2; forecast wind 17 mph, rain 0.10 in"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 40.6 vs line 39.5 \u00b7 CLE a 7-pt underdog | context: 8 other books say 50% at this number (Pinnacle 52%); last 3 avg 56.0, season 47.3; opp #13 of 32 vs WRs (1 = stingiest); team total 16.2; forecast wind 17 mph, rain 0.10 in",
+   "actual": 84.0,
+   "result": "loss"
   },
   {
    "player": "Jerry Jeudy",
@@ -5153,7 +5341,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 25.5 vs line 21.5 \u00b7 CLE a 7-pt underdog | context: 8 other books say 49% at this number (Pinnacle 48%); last 3 avg 60.3, season 35.2; opp #13 of 32 vs WRs (1 = stingiest); team total 16.2; forecast wind 17 mph, rain 0.10 in"
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 25.5 vs line 21.5 \u00b7 CLE a 7-pt underdog | context: 8 other books say 49% at this number (Pinnacle 48%); last 3 avg 60.3, season 35.2; opp #13 of 32 vs WRs (1 = stingiest); team total 16.2; forecast wind 17 mph, rain 0.10 in",
+   "actual": 12.0,
+   "result": "win"
   },
   {
    "player": "Tyler Higbee",
@@ -5202,7 +5392,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 23.0 vs line 29.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 14.7, season 31.8; opp #24 of 32 vs TEs (1 = stingiest); team total 22.5"
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 23.0 vs line 29.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 14.7, season 31.8; opp #24 of 32 vs TEs (1 = stingiest); team total 22.5",
+   "actual": 33.0,
+   "result": "loss"
   },
   {
    "player": "Kyren Williams",
@@ -5251,7 +5443,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 13.1 vs line 20.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 14.7, season 26.0; opp #19 of 32 vs RBs (1 = stingiest); team total 22.5"
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 13.1 vs line 20.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 14.7, season 26.0; opp #19 of 32 vs RBs (1 = stingiest); team total 22.5",
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Dalton Schultz",
@@ -5306,7 +5500,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 21.7 vs line 24.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 16.0, season 37.5; opp #15 of 32 vs TEs (1 = stingiest); team total 19.5; forecast wind 17 mph, rain 0.11 in; out: Kayshon Boutte"
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 21.7 vs line 24.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 16.0, season 37.5; opp #15 of 32 vs TEs (1 = stingiest); team total 19.5; forecast wind 17 mph, rain 0.11 in; out: Kayshon Boutte",
+   "actual": 5.0,
+   "result": "win"
   },
   {
    "player": "Carnell Tate",
@@ -5361,7 +5557,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 44.4 vs line 50.5 | context: 9 other books say 49% at this number (Pinnacle 49%); last 3 avg 89.3, season 68.0; opp #12 of 32 vs WRs (1 = stingiest); team total 19.5; forecast rain 0.10 in; out: Chimere Dike; listed Questionable"
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 44.4 vs line 50.5 | context: 9 other books say 49% at this number (Pinnacle 49%); last 3 avg 89.3, season 68.0; opp #12 of 32 vs WRs (1 = stingiest); team total 19.5; forecast rain 0.10 in; out: Chimere Dike; listed Questionable",
+   "actual": 187.0,
+   "result": "loss"
   },
   {
    "player": "Makai Lemon",
@@ -5410,7 +5608,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 37.4 vs line 37.5 | context: 8 other books say 49% at this number (Pinnacle 48%); last 3 avg 38.3, season 33.3; opp #19 of 32 vs WRs (1 = stingiest); team total 21.0; out: Dallas Goedert"
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 37.4 vs line 37.5 | context: 8 other books say 49% at this number (Pinnacle 48%); last 3 avg 38.3, season 33.3; opp #19 of 32 vs WRs (1 = stingiest); team total 21.0; out: Dallas Goedert",
+   "actual": 21.0,
+   "result": "win"
   },
   {
    "player": "Sean Tucker",
@@ -5465,7 +5665,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -107 (price says 49% under) \u00b7 our projection 8.3 vs line 17.5 | context: 5 other books say 49% at this number (Pinnacle 49%); last 3 avg 0.0, season 13.3; opp #21 of 32 vs RBs (1 = stingiest); team total 23.8"
+   "why": "DK -107 (price says 49% under) \u00b7 our projection 8.3 vs line 17.5 | context: 5 other books say 49% at this number (Pinnacle 49%); last 3 avg 0.0, season 13.3; opp #21 of 32 vs RBs (1 = stingiest); team total 23.8",
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Josh Cameron",
@@ -5520,7 +5722,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 38.6 vs line 39.5 | context: 8 other books say 48% at this number (Pinnacle 48%); last 3 avg 56.3, season 26.6; opp #23 of 32 vs WRs (1 = stingiest); team total 19.8; forecast rain 0.26 in; out: Parker Washington, Brenton Strange, Bhayshul Tuten"
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 38.6 vs line 39.5 | context: 8 other books say 48% at this number (Pinnacle 48%); last 3 avg 56.3, season 26.6; opp #23 of 32 vs WRs (1 = stingiest); team total 19.8; forecast rain 0.26 in; out: Parker Washington, Brenton Strange, Bhayshul Tuten",
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player": "Rashee Rice",
@@ -5569,7 +5773,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 41.9 vs line 44.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 51.3, season 55.8; opp #2 of 32 vs WRs (1 = stingiest); team total 21.0"
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 41.9 vs line 44.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 51.3, season 55.8; opp #2 of 32 vs WRs (1 = stingiest); team total 21.0",
+   "actual": 52.0,
+   "result": "loss"
   },
   {
    "player": "Blake Corum",
@@ -5618,7 +5824,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 9.3 vs line 16.5 | context: 9 other books say 50% at this number (Pinnacle 50%); last 3 avg 13.3, season 12.6; opp #19 of 32 vs RBs (1 = stingiest); team total 22.5"
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 9.3 vs line 16.5 | context: 9 other books say 50% at this number (Pinnacle 50%); last 3 avg 13.3, season 12.6; opp #19 of 32 vs RBs (1 = stingiest); team total 22.5",
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Savion Williams",
@@ -5667,7 +5875,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 17.1 vs line 20.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 18.3, season 23.2; opp #8 of 32 vs WRs (1 = stingiest); team total 25.2"
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 17.1 vs line 20.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 18.3, season 23.2; opp #8 of 32 vs WRs (1 = stingiest); team total 25.2",
+   "actual": 19.0,
+   "result": "win"
   },
   {
    "player": "Marvin Harrison Jr.",
@@ -5722,7 +5932,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 16.1 vs line 21.5 | context: 6 other books say 49% at this number; last 3 avg 29.7, season 26.0; opp #16 of 32 vs WRs (1 = stingiest); team total 19.5; forecast wind 17 mph, rain 0.11 in; out: Kayshon Boutte; listed Questionable"
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 16.1 vs line 21.5 | context: 6 other books say 49% at this number; last 3 avg 29.7, season 26.0; opp #16 of 32 vs WRs (1 = stingiest); team total 19.5; forecast wind 17 mph, rain 0.11 in; out: Kayshon Boutte; listed Questionable",
+   "actual": 48.0,
+   "result": "loss"
   },
   {
    "player": "Ja'Marr Chase",
@@ -5777,7 +5989,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 60.0 vs line 70.5 | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 92.3, season 84.0; opp #10 of 32 vs WRs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in"
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 60.0 vs line 70.5 | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 92.3, season 84.0; opp #10 of 32 vs WRs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in",
+   "actual": 172.0,
+   "result": "loss"
   },
   {
    "player": "Amon-Ra St. Brown",
@@ -5826,7 +6040,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 67.2 vs line 77.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 93.7, season 85.3; opp #24 of 32 vs WRs (1 = stingiest); team total 30.0"
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 67.2 vs line 77.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 93.7, season 85.3; opp #24 of 32 vs WRs (1 = stingiest); team total 30.0",
+   "actual": 61.0,
+   "result": "win"
   },
   {
    "player": "Corey Kiner",
@@ -5881,7 +6097,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -108 (price says 49% under) \u00b7 our projection 20.6 vs line 14.5 \u00b7 NE a 8.5-pt underdog | context: 7 other books say 50% at this number (Pinnacle 50%); last 3 avg 36.0, season 27.0; opp #8 of 32 vs RBs (1 = stingiest); team total 18.0; out: Drake Maye"
+   "why": "DK -108 (price says 49% under) \u00b7 our projection 20.6 vs line 14.5 \u00b7 NE a 8.5-pt underdog | context: 7 other books say 50% at this number (Pinnacle 50%); last 3 avg 36.0, season 27.0; opp #8 of 32 vs RBs (1 = stingiest); team total 18.0; out: Drake Maye",
+   "actual": 16.0,
+   "result": "loss"
   },
   {
    "player": "Devaughn Vele",
@@ -5930,7 +6148,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 27.3 vs line 24.5 \u00b7 NO a 6-pt underdog | context: 9 other books say 50% at this number (Pinnacle 48%); last 3 avg 39.0, season 43.8; opp #17 of 32 vs WRs (1 = stingiest); team total 19.2; out: Tyler Shough"
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 27.3 vs line 24.5 \u00b7 NO a 6-pt underdog | context: 9 other books say 50% at this number (Pinnacle 48%); last 3 avg 39.0, season 43.8; opp #17 of 32 vs WRs (1 = stingiest); team total 19.2; out: Tyler Shough",
+   "actual": 30.0,
+   "result": "loss"
   },
   {
    "player": "Isaiah Likely",
@@ -5985,7 +6205,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 52.6 vs line 50.5 \u00b7 NYG a 7.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 51%); last 3 avg 64.0, season 58.2; opp #16 of 32 vs TEs (1 = stingiest); team total 20.0; out: Cam Skattebo"
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 52.6 vs line 50.5 \u00b7 NYG a 7.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 51%); last 3 avg 64.0, season 58.2; opp #16 of 32 vs TEs (1 = stingiest); team total 20.0; out: Cam Skattebo",
+   "actual": 57.0,
+   "result": "loss"
   },
   {
    "player": "C.J. Stroud",
@@ -6040,7 +6262,9 @@
     "pos": "QB"
    },
    "tier": "C",
-   "why": "DK -106 (price says 49% under) \u00b7 our projection 12.3 vs line 12.5 | context: 8 other books say 50% at this number (Pinnacle 53%); last 3 avg 24.7, season 15.8; opp #10 of 32 vs QBs (1 = stingiest); team total 19.5; forecast wind 17 mph, rain 0.11 in; out: Kayshon Boutte"
+   "why": "DK -106 (price says 49% under) \u00b7 our projection 12.3 vs line 12.5 | context: 8 other books say 50% at this number (Pinnacle 53%); last 3 avg 24.7, season 15.8; opp #10 of 32 vs QBs (1 = stingiest); team total 19.5; forecast wind 17 mph, rain 0.11 in; out: Kayshon Boutte",
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Sione Vaki",
@@ -6089,7 +6313,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -106 (price says 49% under) \u00b7 our projection 12.3 vs line 13.5 | context: 6 other books say 48% at this number; last 3 avg 15.3, season 16.4; opp #26 of 32 vs RBs (1 = stingiest); team total 30.0"
+   "why": "DK -106 (price says 49% under) \u00b7 our projection 12.3 vs line 13.5 | context: 6 other books say 48% at this number; last 3 avg 15.3, season 16.4; opp #26 of 32 vs RBs (1 = stingiest); team total 30.0",
+   "actual": 50.0,
+   "result": "loss"
   },
   {
    "player": "Luther Burden III",
@@ -6144,7 +6370,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 50.9 vs line 58.5 | context: 8 other books say 49% at this number (Pinnacle 47%); last 3 avg 50.3, season 63.5; opp #26 of 32 vs WRs (1 = stingiest); team total 22.8; forecast rain 0.26 in; out: Colston Loveland"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 50.9 vs line 58.5 | context: 8 other books say 49% at this number (Pinnacle 47%); last 3 avg 50.3, season 63.5; opp #26 of 32 vs WRs (1 = stingiest); team total 22.8; forecast rain 0.26 in; out: Colston Loveland",
+   "actual": 35.0,
+   "result": "win"
   },
   {
    "player": "Travis Kelce",
@@ -6193,7 +6421,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 45.7 vs line 46.5 | context: 8 other books say 49% at this number (Pinnacle 47%); last 3 avg 58.3, season 59.7; opp #9 of 32 vs TEs (1 = stingiest); team total 21.0"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 45.7 vs line 46.5 | context: 8 other books say 49% at this number (Pinnacle 47%); last 3 avg 58.3, season 59.7; opp #9 of 32 vs TEs (1 = stingiest); team total 21.0",
+   "actual": 14.0,
+   "result": "win"
   },
   {
    "player": "Nico Collins",
@@ -6248,7 +6478,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 57.3 vs line 57.5 | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 84.7, season 70.9; opp #16 of 32 vs WRs (1 = stingiest); team total 19.5; forecast wind 17 mph, rain 0.11 in; out: Kayshon Boutte"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 57.3 vs line 57.5 | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 84.7, season 70.9; opp #16 of 32 vs WRs (1 = stingiest); team total 19.5; forecast wind 17 mph, rain 0.11 in; out: Kayshon Boutte",
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player": "Tony Pollard",
@@ -6303,7 +6535,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 10.8 vs line 17.5 | context: 8 other books say 50% at this number (Pinnacle 49%); last 3 avg 27.7, season 13.9; opp #27 of 32 vs RBs (1 = stingiest); team total 19.5; forecast rain 0.10 in; out: Chimere Dike"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 10.8 vs line 17.5 | context: 8 other books say 50% at this number (Pinnacle 49%); last 3 avg 27.7, season 13.9; opp #27 of 32 vs RBs (1 = stingiest); team total 19.5; forecast rain 0.10 in; out: Chimere Dike",
+   "actual": 2.0,
+   "result": "win"
   },
   {
    "player": "Mike Gesicki",
@@ -6358,7 +6592,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 17.9 vs line 19.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 32.3, season 34.9; opp #21 of 32 vs TEs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 17.9 vs line 19.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 32.3, season 34.9; opp #21 of 32 vs TEs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in",
+   "actual": 12.0,
+   "result": "win"
   },
   {
    "player": "Jordan Addison",
@@ -6407,7 +6643,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 37.8 vs line 44.5 | context: 6 other books say 49% at this number (Pinnacle 49%); last 3 avg 38.0, season 39.6; opp #21 of 32 vs WRs (1 = stingiest); team total 25.8; listed Questionable"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 37.8 vs line 44.5 | context: 6 other books say 49% at this number (Pinnacle 49%); last 3 avg 38.0, season 39.6; opp #21 of 32 vs WRs (1 = stingiest); team total 25.8; listed Questionable",
+   "actual": 21.0,
+   "result": "win"
   },
   {
    "player": "Joe Burrow",
@@ -6462,7 +6700,9 @@
     "pos": "QB"
    },
    "tier": "C",
-   "why": "DK -106 (price says 49% under) \u00b7 our projection 8.0 vs line 8.5 | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 14.0, season 10.8; opp #12 of 32 vs QBs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in; listed Questionable"
+   "why": "DK -106 (price says 49% under) \u00b7 our projection 8.0 vs line 8.5 | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 14.0, season 10.8; opp #12 of 32 vs QBs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in; listed Questionable",
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "DeMario Douglas",
@@ -6517,7 +6757,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 27.7 vs line 22.5 \u00b7 NE a 8.5-pt underdog | context: 8 other books say 49% at this number (Pinnacle 48%); last 3 avg 41.3, season 41.5; opp #11 of 32 vs WRs (1 = stingiest); team total 18.0; out: Drake Maye"
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 27.7 vs line 22.5 \u00b7 NE a 8.5-pt underdog | context: 8 other books say 49% at this number (Pinnacle 48%); last 3 avg 41.3, season 41.5; opp #11 of 32 vs WRs (1 = stingiest); team total 18.0; out: Drake Maye",
+   "actual": 76.0,
+   "result": "loss"
   },
   {
    "player": "Eli Raridon",
@@ -6572,7 +6814,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 21.4 vs line 19.5 \u00b7 NE a 8.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 42.3, season 30.0; opp #23 of 32 vs TEs (1 = stingiest); team total 18.0; out: Drake Maye"
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 21.4 vs line 19.5 \u00b7 NE a 8.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 42.3, season 30.0; opp #23 of 32 vs TEs (1 = stingiest); team total 18.0; out: Drake Maye",
+   "actual": 61.0,
+   "result": "loss"
   },
   {
    "player": "Keon Coleman",
@@ -6627,7 +6871,8 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 17.8 vs line 19.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 9.3, season 30.2; opp #29 of 32 vs WRs (1 = stingiest); team total 26.5"
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 17.8 vs line 19.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 9.3, season 30.2; opp #29 of 32 vs WRs (1 = stingiest); team total 26.5",
+   "result": "void"
   },
   {
    "player": "RJ Harvey",
@@ -6682,7 +6927,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 13.8 vs line 18.5 | context: 8 other books say 52% at this number (Pinnacle 54%); last 3 avg 28.3, season 36.2; opp #22 of 32 vs RBs (1 = stingiest); team total 27.5; listed Questionable"
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 13.8 vs line 18.5 | context: 8 other books say 52% at this number (Pinnacle 54%); last 3 avg 28.3, season 36.2; opp #22 of 32 vs RBs (1 = stingiest); team total 27.5; listed Questionable",
+   "actual": 49.0,
+   "result": "loss"
   },
   {
    "player": "Chase Brown",
@@ -6737,7 +6984,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 13.2 vs line 17.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 24.0, season 25.4; opp #4 of 32 vs RBs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in"
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 13.2 vs line 17.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 24.0, season 25.4; opp #4 of 32 vs RBs (1 = stingiest); team total 23.2; forecast wind 17 mph, rain 0.10 in",
+   "actual": 37.0,
+   "result": "loss"
   },
   {
    "player": "Sam LaPorta",
@@ -6786,7 +7035,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 36.8 vs line 43.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 40.7, season 47.4; opp #18 of 32 vs TEs (1 = stingiest); team total 30.0"
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 36.8 vs line 43.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 40.7, season 47.4; opp #18 of 32 vs TEs (1 = stingiest); team total 30.0",
+   "actual": 23.0,
+   "result": "win"
   },
   {
    "player": "George Pickens",
@@ -6841,7 +7092,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 66.8 vs line 61.5 \u00b7 DAL a 7-pt underdog | context: 8 other books say 48% at this number (Pinnacle 48%); last 3 avg 104.7, season 77.0; opp #1 of 32 vs WRs (1 = stingiest); team total 22.2"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 66.8 vs line 61.5 \u00b7 DAL a 7-pt underdog | context: 8 other books say 48% at this number (Pinnacle 48%); last 3 avg 104.7, season 77.0; opp #1 of 32 vs WRs (1 = stingiest); team total 22.2",
+   "actual": 23.0,
+   "result": "win"
   },
   {
    "player": "Chris Bell",
@@ -6896,7 +7149,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 17.6 vs line 17.5 \u00b7 MIA a 17.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 10.7, season 18.0; opp #7 of 32 vs WRs (1 = stingiest); team total 10.0"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 17.6 vs line 17.5 \u00b7 MIA a 17.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 10.7, season 18.0; opp #7 of 32 vs WRs (1 = stingiest); team total 10.0",
+   "actual": 33.0,
+   "result": "loss"
   },
   {
    "player": "Drake London",
@@ -6945,7 +7200,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 77.3 vs line 76.5 \u00b7 ATL a 6.5-pt underdog | context: 8 other books say 46% at this number (Pinnacle 50%); last 3 avg 95.0, season 82.6; opp #20 of 32 vs WRs (1 = stingiest); team total 23.5; out: Jahan Dotson"
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 77.3 vs line 76.5 \u00b7 ATL a 6.5-pt underdog | context: 8 other books say 46% at this number (Pinnacle 50%); last 3 avg 95.0, season 82.6; opp #20 of 32 vs WRs (1 = stingiest); team total 23.5; out: Jahan Dotson",
+   "actual": 88.0,
+   "result": "loss"
   },
   {
    "player": "Sam Roush",
@@ -7000,7 +7257,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -108 (price says 49% under) \u00b7 our projection 18.0 vs line 19.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 24.3, season 13.2; opp #1 of 32 vs TEs (1 = stingiest); team total 22.8; forecast rain 0.26 in; out: Colston Loveland"
+   "why": "DK -108 (price says 49% under) \u00b7 our projection 18.0 vs line 19.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 24.3, season 13.2; opp #1 of 32 vs TEs (1 = stingiest); team total 22.8; forecast rain 0.26 in; out: Colston Loveland",
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Colby Parkinson",
@@ -7049,7 +7308,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -108 (price says 49% under) \u00b7 our projection 17.5 vs line 21.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 7.7, season 14.0; opp #24 of 32 vs TEs (1 = stingiest); team total 22.5"
+   "why": "DK -108 (price says 49% under) \u00b7 our projection 17.5 vs line 21.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 7.7, season 14.0; opp #24 of 32 vs TEs (1 = stingiest); team total 22.5",
+   "actual": 29.0,
+   "result": "loss"
   },
   {
    "player": "Courtland Sutton",
@@ -7104,7 +7365,8 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -108 (price says 49% under) \u00b7 our projection 22.8 vs line 24.5 | context: 8 other books say 50% at this number (Pinnacle 51%); last 3 avg 16.3, season 24.6; opp #6 of 32 vs WRs (1 = stingiest); team total 27.5"
+   "why": "DK -108 (price says 49% under) \u00b7 our projection 22.8 vs line 24.5 | context: 8 other books say 50% at this number (Pinnacle 51%); last 3 avg 16.3, season 24.6; opp #6 of 32 vs WRs (1 = stingiest); team total 27.5",
+   "result": "void"
   },
   {
    "player": "Pat Bryant",
@@ -7159,7 +7421,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -108 (price says 49% under) \u00b7 our projection 23.7 vs line 24.5 | context: 8 other books say 49% at this number (Pinnacle 51%); last 3 avg 43.3, season 37.6; opp #6 of 32 vs WRs (1 = stingiest); team total 27.5"
+   "why": "DK -108 (price says 49% under) \u00b7 our projection 23.7 vs line 24.5 | context: 8 other books say 49% at this number (Pinnacle 51%); last 3 avg 43.3, season 37.6; opp #6 of 32 vs WRs (1 = stingiest); team total 27.5",
+   "actual": 115.0,
+   "result": "loss"
   },
   {
    "player": "Jahmyr Gibbs",
@@ -7208,7 +7472,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -108 (price says 49% under) \u00b7 our projection 21.1 vs line 34.5 | context: 8 other books say 53% at this number (Pinnacle 54%); last 3 avg 55.3, season 41.0; opp #18 of 32 vs RBs (1 = stingiest); team total 30.0"
+   "why": "DK -108 (price says 49% under) \u00b7 our projection 21.1 vs line 34.5 | context: 8 other books say 53% at this number (Pinnacle 54%); last 3 avg 55.3, season 41.0; opp #18 of 32 vs RBs (1 = stingiest); team total 30.0",
+   "actual": 91.0,
+   "result": "loss"
   },
   {
    "player": "Cade Otton",
@@ -7263,7 +7529,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -108 (price says 49% under) \u00b7 our projection 21.6 vs line 24.5 | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 31.0, season 27.9; opp #27 of 32 vs TEs (1 = stingiest); team total 23.8"
+   "why": "DK -108 (price says 49% under) \u00b7 our projection 21.6 vs line 24.5 | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 31.0, season 27.9; opp #27 of 32 vs TEs (1 = stingiest); team total 23.8",
+   "actual": 58.0,
+   "result": "loss"
   },
   {
    "player": "Ryan Flournoy",
@@ -7318,7 +7586,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 28.7 vs line 24.5 \u00b7 DAL a 7-pt underdog | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 45.0, season 43.4; opp #1 of 32 vs WRs (1 = stingiest); team total 22.2"
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 28.7 vs line 24.5 \u00b7 DAL a 7-pt underdog | context: 8 other books say 49% at this number (Pinnacle 49%); last 3 avg 45.0, season 43.4; opp #1 of 32 vs WRs (1 = stingiest); team total 22.2",
+   "actual": 33.0,
+   "result": "loss"
   },
   {
    "player": "Mack Hollins",
@@ -7373,7 +7643,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 27.9 vs line 26.5 \u00b7 NE a 8.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 38.7, season 46.4; opp #11 of 32 vs WRs (1 = stingiest); team total 18.0; out: Drake Maye"
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 27.9 vs line 26.5 \u00b7 NE a 8.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 38.7, season 46.4; opp #11 of 32 vs WRs (1 = stingiest); team total 18.0; out: Drake Maye",
+   "actual": 42.0,
+   "result": "loss"
   },
   {
    "player": "Caleb Douglas",
@@ -7428,7 +7700,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 46.6 vs line 36.5 \u00b7 MIA a 17.5-pt underdog | context: 8 other books say 48% at this number (Pinnacle 47%); last 3 avg 50.0, season 55.8; opp #7 of 32 vs WRs (1 = stingiest); team total 10.0"
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 46.6 vs line 36.5 \u00b7 MIA a 17.5-pt underdog | context: 8 other books say 48% at this number (Pinnacle 47%); last 3 avg 50.0, season 55.8; opp #7 of 32 vs WRs (1 = stingiest); team total 10.0",
+   "actual": 70.0,
+   "result": "loss"
   },
   {
    "player": "Harold Fannin Jr.",
@@ -7483,7 +7757,9 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 44.3 vs line 40.5 \u00b7 CLE a 7-pt underdog | context: 8 other books say 48% at this number (Pinnacle 49%); last 3 avg 61.7, season 54.2; opp #30 of 32 vs TEs (1 = stingiest); team total 16.2; forecast wind 17 mph, rain 0.10 in"
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 44.3 vs line 40.5 \u00b7 CLE a 7-pt underdog | context: 8 other books say 48% at this number (Pinnacle 49%); last 3 avg 61.7, season 54.2; opp #30 of 32 vs TEs (1 = stingiest); team total 16.2; forecast wind 17 mph, rain 0.10 in",
+   "actual": 61.0,
+   "result": "loss"
   },
   {
    "player": "Khalil Shakir",
@@ -7538,7 +7814,9 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -106 (price says 49% under) \u00b7 our projection 3.2 vs line 3.5 | context: 7 other books say 49% at this number (Pinnacle 51%); last 3 avg 3.3, season 3.7; opp #24 of 32 vs WRs (1 = stingiest); team total 26.5"
+   "why": "DK -106 (price says 49% under) \u00b7 our projection 3.2 vs line 3.5 | context: 7 other books say 49% at this number (Pinnacle 51%); last 3 avg 3.3, season 3.7; opp #24 of 32 vs WRs (1 = stingiest); team total 26.5",
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Kenneth Walker III",
@@ -7587,7 +7865,9 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -106 (price says 48% under) \u00b7 our projection 2.2 vs line 2.5 | context: 7 other books say 47% at this number (Pinnacle 47%); last 3 avg 4.0, season 3.2; opp #25 of 32 vs RBs (1 = stingiest); team total 21.0"
+   "why": "DK -106 (price says 48% under) \u00b7 our projection 2.2 vs line 2.5 | context: 7 other books say 47% at this number (Pinnacle 47%); last 3 avg 4.0, season 3.2; opp #25 of 32 vs RBs (1 = stingiest); team total 21.0",
+   "actual": 3.0,
+   "result": "loss"
   }
  ],
  "pool": [
@@ -14744,7 +15024,8 @@
    "american": -141,
    "p_model": 0.658717155872207,
    "p_implied": 0.5850622406639003,
-   "ev": 0.12589244372483632
+   "ev": 0.12589244372483632,
+   "result": "win"
   },
   "p300": {
    "legs": [
@@ -14859,7 +15140,8 @@
    "american": 274,
    "p_model": 0.37380764820353435,
    "p_implied": 0.26717699775952203,
-   "ev": 0.3991011626681551
+   "ev": 0.3991011626681551,
+   "result": "loss"
   },
   "p5000": {
    "legs": [
@@ -15198,7 +15480,8 @@
    "american": 4772,
    "p_model": 0.054858432565713135,
    "p_implied": 0.02052385829271009,
-   "ev": 1.6729103165362629
+   "ev": 1.6729103165362629,
+   "result": "loss"
   }
  },
  "record": {
@@ -15250,7 +15533,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 35.0,
+   "result": "win"
   },
   {
    "player": "Jakobi Meyers",
@@ -15268,7 +15553,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 83.0,
+   "result": "loss"
   },
   {
    "player": "Rome Odunze",
@@ -15286,7 +15573,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 129.0,
+   "result": "loss"
   },
   {
    "player": "Josh Cameron",
@@ -15304,7 +15593,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player": "Kalif Raymond",
@@ -15322,7 +15613,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 8.0,
+   "result": "win"
   },
   {
    "player": "Nate Boerkircher",
@@ -15340,7 +15633,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 10.0,
+   "result": "win"
   },
   {
    "player": "Sam Roush",
@@ -15358,7 +15653,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Brian Thomas Jr",
@@ -15376,7 +15673,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Travis Hunter",
@@ -15394,7 +15693,8 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "result": "void"
   },
   {
    "player": "D'Andre Swift",
@@ -15412,7 +15712,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Chris Rodriguez Jr.",
@@ -15430,7 +15732,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 17.0,
+   "result": "win"
   },
   {
    "player": "D'Andre Swift",
@@ -15448,7 +15752,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 35.0,
+   "result": "win"
   },
   {
    "player": "Kyle Monangai",
@@ -15466,7 +15772,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 55.0,
+   "result": "loss"
   },
   {
    "player": "Ameer Abdullah",
@@ -15484,7 +15792,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 51.0,
+   "result": "loss"
   },
   {
    "player": "Caleb Williams",
@@ -15502,7 +15812,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": -2.0,
+   "result": "win"
   },
   {
    "player": "Trevor Lawrence",
@@ -15520,7 +15832,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 46.0,
+   "result": "loss"
   },
   {
    "player": "Travis Kelce",
@@ -15538,7 +15852,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 14.0,
+   "result": "win"
   },
   {
    "player": "Rashee Rice",
@@ -15556,7 +15872,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 52.0,
+   "result": "loss"
   },
   {
    "player": "Konata Mumpfield",
@@ -15574,7 +15892,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 33.0,
+   "result": "win"
   },
   {
    "player": "Josh Downs",
@@ -15592,7 +15912,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 86.0,
+   "result": "loss"
   },
   {
    "player": "Tyler Higbee",
@@ -15610,7 +15932,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 33.0,
+   "result": "loss"
   },
   {
    "player": "Colby Parkinson",
@@ -15628,7 +15952,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 29.0,
+   "result": "loss"
   },
   {
    "player": "Kyren Williams",
@@ -15646,7 +15972,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Xavier Worthy",
@@ -15664,7 +15992,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 55.0,
+   "result": "loss"
   },
   {
    "player": "Blake Corum",
@@ -15682,7 +16012,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Emmett Johnson",
@@ -15700,7 +16032,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 32.0,
+   "result": "loss"
   },
   {
    "player": "Konata Mumpfield",
@@ -15718,7 +16052,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Josh Downs",
@@ -15736,7 +16072,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 8.0,
+   "result": "loss"
   },
   {
    "player": "Kyren Williams",
@@ -15754,7 +16092,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Kenneth Walker III",
@@ -15772,7 +16112,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 3.0,
+   "result": "loss"
   },
   {
    "player": "Blake Corum",
@@ -15790,7 +16132,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 2.0,
+   "result": "win"
   },
   {
    "player": "Kyren Williams",
@@ -15808,7 +16152,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 14.0,
+   "result": "win"
   },
   {
    "player": "Emmett Johnson",
@@ -15826,7 +16172,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": -2.0,
+   "result": "win"
   },
   {
    "player": "Patrick Mahomes",
@@ -15844,7 +16192,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 26.0,
+   "result": "loss"
   },
   {
    "player": "Jaxon Smith-Njigba",
@@ -15862,7 +16212,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 32.0,
+   "result": "win"
   },
   {
    "player": "CeeDee Lamb",
@@ -15880,7 +16232,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 99.0,
+   "result": "loss"
   },
   {
    "player": "George Pickens",
@@ -15898,7 +16252,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 23.0,
+   "result": "win"
   },
   {
    "player": "Cooper Kupp",
@@ -15916,7 +16272,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 12.0,
+   "result": "win"
   },
   {
    "player": "AJ Barner",
@@ -15934,7 +16292,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 34.0,
+   "result": "loss"
   },
   {
    "player": "Ryan Flournoy",
@@ -15952,7 +16312,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 33.0,
+   "result": "loss"
   },
   {
    "player": "Rashid Shaheed",
@@ -15970,7 +16332,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 22.0,
+   "result": "win"
   },
   {
    "player": "Cooper Kupp",
@@ -15988,7 +16352,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Emanuel Wilson",
@@ -16006,7 +16372,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 87.0,
+   "result": "loss"
   },
   {
    "player": "Dak Prescott",
@@ -16024,7 +16392,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 21.0,
+   "result": "loss"
   },
   {
    "player": "Sam Darnold",
@@ -16042,7 +16412,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 8.0,
+   "result": "loss"
   },
   {
    "player": "Matthew Golden",
@@ -16060,7 +16432,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 136.0,
+   "result": "loss"
   },
   {
    "player": "Christian Watson",
@@ -16078,7 +16452,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 103.0,
+   "result": "loss"
   },
   {
    "player": "Chris Olave",
@@ -16096,7 +16472,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 9.0,
+   "result": "win"
   },
   {
    "player": "Jordyn Tyson",
@@ -16114,7 +16492,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 38.0,
+   "result": "win"
   },
   {
    "player": "Tucker Kraft",
@@ -16132,7 +16512,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 17.0,
+   "result": "win"
   },
   {
    "player": "Devaughn Vele",
@@ -16150,7 +16532,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 30.0,
+   "result": "loss"
   },
   {
    "player": "Juwan Johnson",
@@ -16168,7 +16552,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Savion Williams",
@@ -16186,7 +16572,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 19.0,
+   "result": "win"
   },
   {
    "player": "Josh Jacobs",
@@ -16204,7 +16592,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 8.0,
+   "result": "win"
   },
   {
    "player": "Matthew Golden",
@@ -16222,7 +16612,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 6.0,
+   "result": "loss"
   },
   {
    "player": "Christian Watson",
@@ -16240,7 +16632,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 4.0,
+   "result": "win"
   },
   {
    "player": "Juwan Johnson",
@@ -16258,7 +16652,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Travis Etienne Jr.",
@@ -16276,7 +16672,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 118.0,
+   "result": "loss"
   },
   {
    "player": "Audric Estime",
@@ -16294,7 +16692,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 106.0,
+   "result": "loss"
   },
   {
    "player": "Spencer Rattler",
@@ -16312,7 +16712,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 25.0,
+   "result": "loss"
   },
   {
    "player": "Jordan Love",
@@ -16330,7 +16732,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Nico Collins",
@@ -16348,7 +16752,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player": "DK Metcalf",
@@ -16366,7 +16772,9 @@
    "in_rule": false,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 59.0,
+   "result": "loss"
   },
   {
    "player": "Tank Dell",
@@ -16384,7 +16792,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 25.0,
+   "result": "win"
   },
   {
    "player": "Dalton Schultz",
@@ -16402,7 +16812,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 5.0,
+   "result": "win"
   },
   {
    "player": "Xavier Hutchinson",
@@ -16420,7 +16832,9 @@
    "in_rule": false,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 83.0,
+   "result": "loss"
   },
   {
    "player": "Germie Bernard",
@@ -16438,7 +16852,9 @@
    "in_rule": false,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 7.0,
+   "result": "win"
   },
   {
    "player": "Marvin Harrison Jr.",
@@ -16456,7 +16872,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 48.0,
+   "result": "loss"
   },
   {
    "player": "Germie Bernard",
@@ -16474,7 +16892,9 @@
    "in_rule": false,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Jaylen Warren",
@@ -16492,7 +16912,9 @@
    "in_rule": false,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 3.0,
+   "result": "loss"
   },
   {
    "player": "Darnell Washington",
@@ -16510,7 +16932,9 @@
    "in_rule": false,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "David Montgomery",
@@ -16528,7 +16952,9 @@
    "in_rule": false,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 10.0,
+   "result": "win"
   },
   {
    "player": "Rico Dowdle",
@@ -16546,7 +16972,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Woody Marks",
@@ -16564,7 +16992,9 @@
    "in_rule": false,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 45.0,
+   "result": "loss"
   },
   {
    "player": "C.J. Stroud",
@@ -16582,7 +17012,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Mason Rudolph",
@@ -16600,7 +17032,9 @@
    "in_rule": false,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 2.0,
+   "result": "win"
   },
   {
    "player": "DJ Moore",
@@ -16618,7 +17052,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 35.0,
+   "result": "win"
   },
   {
    "player": "Khalil Shakir",
@@ -16636,7 +17072,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 90.0,
+   "result": "loss"
   },
   {
    "player": "Dalton Kincaid",
@@ -16654,7 +17092,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 41.0,
+   "result": "loss"
   },
   {
    "player": "Hunter Henry",
@@ -16672,7 +17112,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 33.0,
+   "result": "loss"
   },
   {
    "player": "Romeo Doubs",
@@ -16690,7 +17132,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 29.0,
+   "result": "loss"
   },
   {
    "player": "Mack Hollins",
@@ -16708,7 +17152,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 42.0,
+   "result": "loss"
   },
   {
    "player": "DeMario Douglas",
@@ -16726,7 +17172,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 76.0,
+   "result": "loss"
   },
   {
    "player": "Rhamondre Stevenson",
@@ -16744,7 +17192,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 24.0,
+   "result": "loss"
   },
   {
    "player": "Keon Coleman",
@@ -16762,7 +17212,8 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "result": "void"
   },
   {
    "player": "Eli Raridon",
@@ -16780,7 +17231,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 61.0,
+   "result": "loss"
   },
   {
    "player": "Ty Johnson",
@@ -16798,7 +17251,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 11.0,
+   "result": "win"
   },
   {
    "player": "Khalil Shakir",
@@ -16816,7 +17271,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Rhamondre Stevenson",
@@ -16834,7 +17291,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "DeMario Douglas",
@@ -16852,7 +17311,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Romeo Doubs",
@@ -16870,7 +17331,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Dawson Knox",
@@ -16888,7 +17351,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Josh Allen",
@@ -16906,7 +17371,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 70.0,
+   "result": "loss"
   },
   {
    "player": "Tommy DeVito",
@@ -16924,7 +17391,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 31.0,
+   "result": "loss"
   },
   {
    "player": "Corey Kiner",
@@ -16942,7 +17411,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 16.0,
+   "result": "loss"
   },
   {
    "player": "Ray Davis",
@@ -16960,7 +17431,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Jaylen Waddle",
@@ -16978,7 +17451,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 44.0,
+   "result": "loss"
   },
   {
    "player": "Caleb Douglas",
@@ -16996,7 +17471,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 70.0,
+   "result": "loss"
   },
   {
    "player": "Greg Dulcich",
@@ -17014,7 +17491,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 20.0,
+   "result": "win"
   },
   {
    "player": "Courtland Sutton",
@@ -17032,7 +17511,8 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "result": "void"
   },
   {
    "player": "Pat Bryant",
@@ -17050,7 +17530,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 115.0,
+   "result": "loss"
   },
   {
    "player": "RJ Harvey",
@@ -17068,7 +17550,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 49.0,
+   "result": "loss"
   },
   {
    "player": "Chris Bell",
@@ -17086,7 +17570,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 33.0,
+   "result": "loss"
   },
   {
    "player": "Evan Engram",
@@ -17104,7 +17590,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Jonah Coleman",
@@ -17122,7 +17610,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Jonah Coleman",
@@ -17140,7 +17630,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Courtland Sutton",
@@ -17158,7 +17650,8 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "result": "void"
   },
   {
    "player": "Kevin Coleman Jr.",
@@ -17176,7 +17669,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 2.0,
+   "result": "loss"
   },
   {
    "player": "RJ Harvey",
@@ -17194,7 +17689,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 17.0,
+   "result": "loss"
   },
   {
    "player": "Bo Nix",
@@ -17212,7 +17709,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Malik Nabers",
@@ -17230,7 +17729,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 27.0,
+   "result": "win"
   },
   {
    "player": "Mike Evans",
@@ -17248,7 +17749,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 54.0,
+   "result": "win"
   },
   {
    "player": "George Kittle",
@@ -17266,7 +17769,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 58.0,
+   "result": "loss"
   },
   {
    "player": "Isaiah Likely",
@@ -17284,7 +17789,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 57.0,
+   "result": "loss"
   },
   {
    "player": "Malachi Fields",
@@ -17302,7 +17809,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 24.0,
+   "result": "win"
   },
   {
    "player": "Christian McCaffrey",
@@ -17320,7 +17829,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 43.0,
+   "result": "loss"
   },
   {
    "player": "Keenan Allen",
@@ -17338,7 +17849,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 99.0,
+   "result": "loss"
   },
   {
    "player": "Jordan Watkins",
@@ -17356,7 +17869,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 30.0,
+   "result": "loss"
   },
   {
    "player": "Darnell Mooney",
@@ -17374,7 +17889,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 106.0,
+   "result": "loss"
   },
   {
    "player": "Devin Singletary",
@@ -17392,7 +17909,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 21.0,
+   "result": "win"
   },
   {
    "player": "Kaelon Black",
@@ -17410,7 +17929,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 25.0,
+   "result": "win"
   },
   {
    "player": "J.J. McCarthy",
@@ -17428,7 +17949,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 5.0,
+   "result": "win"
   },
   {
    "player": "Brock Purdy",
@@ -17446,7 +17969,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 10.0,
+   "result": "win"
   },
   {
    "player": "Greg Desrosiers Jr.",
@@ -17464,7 +17989,8 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "result": "void"
   },
   {
    "player": "Carnell Tate",
@@ -17482,7 +18008,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 187.0,
+   "result": "loss"
   },
   {
    "player": "Stefon Diggs",
@@ -17500,7 +18028,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 30.0,
+   "result": "win"
   },
   {
    "player": "Elic Ayomanor",
@@ -17518,7 +18048,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 24.0,
+   "result": "win"
   },
   {
    "player": "Treylon Burks",
@@ -17536,7 +18068,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 76.0,
+   "result": "loss"
   },
   {
    "player": "Gunnar Helm",
@@ -17554,7 +18088,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Calvin Ridley",
@@ -17572,7 +18108,8 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "result": "void"
   },
   {
    "player": "Tony Pollard",
@@ -17590,7 +18127,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 2.0,
+   "result": "win"
   },
   {
    "player": "Jayden Daniels",
@@ -17608,7 +18147,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 4.0,
+   "result": "win"
   },
   {
    "player": "Austin Ekeler",
@@ -17626,7 +18167,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 5.0,
+   "result": "win"
   },
   {
    "player": "Cam Ward",
@@ -17644,7 +18187,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 7.0,
+   "result": "win"
   },
   {
    "player": "Rachaad White",
@@ -17662,7 +18207,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Nicholas Singleton",
@@ -17680,7 +18227,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 4.0,
+   "result": "win"
   },
   {
    "player": "Ja'Marr Chase",
@@ -17698,7 +18247,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 172.0,
+   "result": "loss"
   },
   {
    "player": "Tee Higgins",
@@ -17716,7 +18267,8 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "result": "void"
   },
   {
    "player": "Harold Fannin Jr.",
@@ -17734,7 +18286,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 61.0,
+   "result": "loss"
   },
   {
    "player": "KC Concepcion",
@@ -17752,7 +18306,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 84.0,
+   "result": "loss"
   },
   {
    "player": "Jerry Jeudy",
@@ -17770,7 +18326,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 12.0,
+   "result": "win"
   },
   {
    "player": "Dylan Sampson",
@@ -17788,7 +18346,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 6.0,
+   "result": "win"
   },
   {
    "player": "Mike Gesicki",
@@ -17806,7 +18366,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 12.0,
+   "result": "win"
   },
   {
    "player": "Chase Brown",
@@ -17824,7 +18386,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 37.0,
+   "result": "loss"
   },
   {
    "player": "Ja'Marr Chase",
@@ -17842,7 +18406,9 @@
    "in_rule": false,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 12.0,
+   "result": "loss"
   },
   {
    "player": "Chase Brown",
@@ -17860,7 +18426,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Jack Endries",
@@ -17878,7 +18446,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Tylan Wallace",
@@ -17896,7 +18466,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Dohnte Meyers",
@@ -17914,7 +18486,9 @@
    "in_rule": false,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "loss"
   },
   {
    "player": "Quinshon Judkins",
@@ -17932,7 +18506,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 57.0,
+   "result": "loss"
   },
   {
    "player": "Chase Brown",
@@ -17950,7 +18526,9 @@
    "in_rule": false,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 26.0,
+   "result": "win"
   },
   {
    "player": "Samaje Perine",
@@ -17968,7 +18546,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 17.0,
+   "result": "win"
   },
   {
    "player": "Shedeur Sanders",
@@ -17986,7 +18566,9 @@
    "in_rule": false,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 75.0,
+   "result": "loss"
   },
   {
    "player": "Dylan Sampson",
@@ -18004,7 +18586,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 25.0,
+   "result": "loss"
   },
   {
    "player": "Joe Burrow",
@@ -18022,7 +18606,9 @@
    "in_rule": true,
    "windy": true,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Justin Jefferson",
@@ -18040,7 +18626,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 219.0,
+   "result": "loss"
   },
   {
    "player": "Tetairoa McMillan",
@@ -18058,7 +18646,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 94.0,
+   "result": "loss"
   },
   {
    "player": "Jalen Coker",
@@ -18076,7 +18666,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 10.0,
+   "result": "win"
   },
   {
    "player": "T.J. Hockenson",
@@ -18094,7 +18686,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 68.0,
+   "result": "loss"
   },
   {
    "player": "Jordan Addison",
@@ -18112,7 +18706,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 21.0,
+   "result": "win"
   },
   {
    "player": "Darren Waller",
@@ -18130,7 +18726,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 31.0,
+   "result": "loss"
   },
   {
    "player": "Tommy Tremble",
@@ -18148,7 +18746,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 40.0,
+   "result": "loss"
   },
   {
    "player": "Chuba Hubbard",
@@ -18166,7 +18766,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 41.0,
+   "result": "loss"
   },
   {
    "player": "T.J. Hockenson",
@@ -18184,7 +18786,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 4.0,
+   "result": "win"
   },
   {
    "player": "Jordan Addison",
@@ -18202,7 +18806,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Aaron Jones",
@@ -18220,7 +18826,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 2.0,
+   "result": "loss"
   },
   {
    "player": "Mitchell Evans",
@@ -18238,7 +18846,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 2.0,
+   "result": "loss"
   },
   {
    "player": "Aaron Jones",
@@ -18256,7 +18866,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 56.0,
+   "result": "loss"
   },
   {
    "player": "Jonathon Brooks",
@@ -18274,7 +18886,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 4.0,
+   "result": "win"
   },
   {
    "player": "Kirk Cousins",
@@ -18292,7 +18906,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Amon-Ra St. Brown",
@@ -18310,7 +18926,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 61.0,
+   "result": "win"
   },
   {
    "player": "Drake London",
@@ -18328,7 +18946,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 88.0,
+   "result": "loss"
   },
   {
    "player": "Jameson Williams",
@@ -18346,7 +18966,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 28.0,
+   "result": "win"
   },
   {
    "player": "Sam LaPorta",
@@ -18364,7 +18986,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 23.0,
+   "result": "win"
   },
   {
    "player": "Kyle Pitts",
@@ -18382,7 +19006,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 44.0,
+   "result": "loss"
   },
   {
    "player": "Bijan Robinson",
@@ -18400,7 +19026,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 74.0,
+   "result": "loss"
   },
   {
    "player": "Jahmyr Gibbs",
@@ -18418,7 +19046,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 91.0,
+   "result": "loss"
   },
   {
    "player": "Amon-Ra St. Brown",
@@ -18436,7 +19066,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 6.0,
+   "result": "win"
   },
   {
    "player": "Jahmyr Gibbs",
@@ -18454,7 +19086,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Sione Vaki",
@@ -18472,7 +19106,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 50.0,
+   "result": "loss"
   },
   {
    "player": "Jared Goff",
@@ -18490,7 +19126,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 10.0,
+   "result": "loss"
   },
   {
    "player": "DeVonta Smith",
@@ -18508,7 +19146,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 60.0,
+   "result": "win"
   },
   {
    "player": "Trey McBride",
@@ -18526,7 +19166,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 64.0,
+   "result": "loss"
   },
   {
    "player": "Makai Lemon",
@@ -18544,7 +19186,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 21.0,
+   "result": "win"
   },
   {
    "player": "Simi Fehoko",
@@ -18562,7 +19206,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 6.0,
+   "result": "win"
   },
   {
    "player": "Darius Cooper",
@@ -18580,7 +19226,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 30.0,
+   "result": "loss"
   },
   {
    "player": "Harrison Wallace III",
@@ -18598,7 +19246,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 114.0,
+   "result": "loss"
   },
   {
    "player": "Trey McBride",
@@ -18616,7 +19266,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Harrison Wallace III",
@@ -18634,7 +19286,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 10.0,
+   "result": "loss"
   },
   {
    "player": "Simi Fehoko",
@@ -18652,7 +19306,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Saquon Barkley",
@@ -18670,7 +19326,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 100.0,
+   "result": "loss"
   },
   {
    "player": "Joe Milton",
@@ -18688,7 +19346,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": -4.0,
+   "result": "win"
   },
   {
    "player": "Will Shipley",
@@ -18706,7 +19366,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 31.0,
+   "result": "loss"
   },
   {
    "player": "Evan Hull",
@@ -18724,7 +19386,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 14.0,
+   "result": "loss"
   },
   {
    "player": "Kedon Slovis",
@@ -18742,7 +19406,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 10.0,
+   "result": "loss"
   },
   {
    "player": "Emeka Egbuka",
@@ -18760,7 +19426,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 57.0,
+   "result": "loss"
   },
   {
    "player": "Ladd McConkey",
@@ -18778,7 +19446,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 112.0,
+   "result": "loss"
   },
   {
    "player": "Tre Harris",
@@ -18796,7 +19466,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 9.0,
+   "result": "win"
   },
   {
    "player": "Cade Otton",
@@ -18814,7 +19486,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 58.0,
+   "result": "loss"
   },
   {
    "player": "Chris Godwin",
@@ -18832,7 +19506,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 34.0,
+   "result": "loss"
   },
   {
    "player": "Ted Hurst III",
@@ -18850,7 +19526,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 37.0,
+   "result": "loss"
   },
   {
    "player": "Bucky Irving",
@@ -18868,7 +19546,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 33.0,
+   "result": "loss"
   },
   {
    "player": "Quentin Johnston",
@@ -18886,7 +19566,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 19.0,
+   "result": "win"
   },
   {
    "player": "Justin Herbert",
@@ -18904,7 +19586,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 14.0,
+   "result": "win"
   },
   {
    "player": "Sean Tucker",
@@ -18922,7 +19606,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Keaton Mitchell",
@@ -18940,7 +19626,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Baker Mayfield",
@@ -18958,7 +19646,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 20.0,
+   "result": "loss"
   }
  ],
  "wr2": {
@@ -18988,7 +19678,9 @@
     "slot_share": 0.529,
     "spot": "slot",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 90.0,
+    "result": "win"
    },
    {
     "player": "Khalil Shakir",
@@ -19011,7 +19703,9 @@
     "slot_share": 0.529,
     "spot": "slot",
     "also_recommended": false,
-    "against_single": true
+    "against_single": true,
+    "actual": 5.0,
+    "result": "win"
    },
    {
     "player": "Mack Hollins",
@@ -19034,7 +19728,9 @@
     "slot_share": 0.239,
     "spot": "outside",
     "also_recommended": true,
-    "against_single": false
+    "against_single": false,
+    "actual": 42.0,
+    "result": "loss"
    },
    {
     "player": "Mack Hollins",
@@ -19057,7 +19753,9 @@
     "slot_share": 0.239,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 5.0,
+    "result": "loss"
    },
    {
     "player": "Jordan Addison",
@@ -19080,7 +19778,9 @@
     "slot_share": 0.311,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": true
+    "against_single": true,
+    "actual": 21.0,
+    "result": "loss"
    },
    {
     "player": "Tee Higgins",
@@ -19103,7 +19803,8 @@
     "slot_share": 0.118,
     "spot": "outside",
     "also_recommended": true,
-    "against_single": false
+    "against_single": false,
+    "result": "void"
    },
    {
     "player": "Tee Higgins",
@@ -19126,7 +19827,8 @@
     "slot_share": 0.118,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "result": "void"
    },
    {
     "player": "George Pickens",
@@ -19149,7 +19851,9 @@
     "slot_share": 0.092,
     "spot": "outside",
     "also_recommended": true,
-    "against_single": false
+    "against_single": false,
+    "actual": 23.0,
+    "result": "win"
    },
    {
     "player": "George Pickens",
@@ -19172,7 +19876,9 @@
     "slot_share": 0.092,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 3.0,
+    "result": "win"
    },
    {
     "player": "Christian Watson",
@@ -19195,7 +19901,9 @@
     "slot_share": 0.262,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 103.0,
+    "result": "loss"
    },
    {
     "player": "Jordyn Tyson",
@@ -19218,7 +19926,9 @@
     "slot_share": 0.519,
     "spot": "slot",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 2.0,
+    "result": "loss"
    },
    {
     "player": "Germie Bernard",
@@ -19241,7 +19951,9 @@
     "slot_share": 0.495,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 7.0,
+    "result": "loss"
    },
    {
     "player": "Rome Odunze",
@@ -19264,7 +19976,9 @@
     "slot_share": 0.221,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 129.0,
+    "result": "loss"
    },
    {
     "player": "Tre Harris",
@@ -19287,7 +20001,9 @@
     "slot_share": 0.388,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": true
+    "against_single": true,
+    "actual": 9.0,
+    "result": "loss"
    },
    {
     "player": "Chris Godwin",
@@ -19310,7 +20026,9 @@
     "slot_share": 0.527,
     "spot": "slot",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 34.0,
+    "result": "loss"
    },
    {
     "player": "Chris Godwin",
@@ -19333,7 +20051,9 @@
     "slot_share": 0.527,
     "spot": "slot",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 4.0,
+    "result": "loss"
    },
    {
     "player": "Chris Bell",
@@ -19356,7 +20076,9 @@
     "slot_share": 0.218,
     "spot": "outside",
     "also_recommended": true,
-    "against_single": false
+    "against_single": false,
+    "actual": 33.0,
+    "result": "loss"
    },
    {
     "player": "Chris Bell",
@@ -19379,7 +20101,9 @@
     "slot_share": 0.218,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 1.0,
+    "result": "win"
    },
    {
     "player": "Makai Lemon",
@@ -19402,7 +20126,9 @@
     "slot_share": 0.635,
     "spot": "slot",
     "also_recommended": false,
-    "against_single": true
+    "against_single": true,
+    "actual": 21.0,
+    "result": "loss"
    },
    {
     "player": "Keenan Allen",
@@ -19425,7 +20151,9 @@
     "slot_share": 0.282,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 99.0,
+    "result": "loss"
    },
    {
     "player": "Keenan Allen",
@@ -19448,7 +20176,9 @@
     "slot_share": 0.282,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 7.0,
+    "result": "loss"
    },
    {
     "player": "Treylon Burks",
@@ -19471,7 +20201,9 @@
     "slot_share": 0.268,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 76.0,
+    "result": "win"
    },
    {
     "player": "Treylon Burks",
@@ -19494,8 +20226,15 @@
     "slot_share": 0.268,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 2.0,
+    "result": "win"
    }
   ]
+ },
+ "graded": {
+  "n": 137,
+  "win": 48.2,
+  "roi": -9.5
  }
 }
