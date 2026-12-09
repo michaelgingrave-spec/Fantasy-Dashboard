@@ -1,8 +1,0 @@
-{
-  "name": "fivefold",
-  "private": true,
-  "description": "A daily timed math puzzle: use all five numbers to hit the target.",
-  "scripts": {
-    "test": "node --test tests/engine.test.js"
-  }
-}
