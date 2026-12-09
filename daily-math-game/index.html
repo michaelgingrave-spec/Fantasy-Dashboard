@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fivefold</title>
+<meta name="claude:search" content="Fivefold is a daily timed math puzzle game. Each day you get five number tiles under 20 and a target, and race the clock to build an expression with + − × ÷ and brackets that uses all five numbers to hit the target. It looks like a word-of-the-day game such as Wordle, with chunky yellow tiles, a keypad, streaks, stats and a shareable result, and puzzles get harder from Monday to Sunday.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="icon" id="helpBtn" aria-label="How to play">
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.3 9.4a2.8 2.8 0 1 1 3.9 2.6c-.8.4-1.2 1-1.2 1.8v.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17.4" r="1.2" fill="currentColor"/></svg>
+  </button>
+  <h1>Fivefold</h1>
+  <button class="icon" id="statsBtn" aria-label="Statistics">
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 20V12M12 20V5M19 20v-5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+  </button>
+</header>
+
+<main class="board">
+  <div class="meta">
+    <span id="dayName">Monday</span>
+    <span class="ladder" id="ladder" aria-label="Difficulty"></span>
+    <span id="dayLabel">Easy</span>
+  </div>
+
+  <section class="goal">
+    <div>
+      <div class="cap">Make</div>
+      <div class="target" id="target">00</div>
+    </div>
+    <div class="clock" id="clock" aria-live="off">0:00</div>
+  </section>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section class="expr" id="exprBox">
+    <div class="line" id="exprLine"></div>
+    <div class="value" id="exprValue">&nbsp;</div>
+  </section>
+  <p class="msg" id="msg" role="status"></p>
+
+  <section id="playArea">
+    <div class="keys" id="keys">
+      <button class="key" data-k="(">(</button>
+      <button class="key" data-k=")">)</button>
+      <button class="key" data-k="back" aria-label="Delete">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M9 5h11v14H9l-6-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 9l5 6M17 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="key op" data-k="+">+</button>
+      <button class="key op" data-k="-">−</button>
+      <button class="key op" data-k="*">×</button>
+      <button class="key op" data-k="/">÷</button>
+      <button class="key wide" data-k="clear">Clear</button>
+      <button class="key wide go" data-k="enter">Check</button>
+    </div>
+    <button class="link" id="giveUpBtn">Give up and see a solution</button>
+  </section>
+
+  <section class="start" id="startArea">
+    <p>Five numbers. One target. Use every number once.</p>
+    <button class="big" id="startBtn">Start the clock</button>
+  </section>
+
+  <section class="result" id="resultArea" hidden>
+    <h2 id="resultTitle">Solved</h2>
+    <p class="yours" id="resultYours"></p>
+    <p class="sol" id="resultSol"></p>
+    <div class="row">
+      <button class="big" id="shareBtn">Share result</button>
+      <div class="next"><div class="cap">Next puzzle in</div><div id="countdown">00:00:00</div></div>
+    </div>
+    <textarea id="shareText" readonly hidden rows="4"></textarea>
+  </section>
+</main>
+
+<footer class="foot">
+  <label for="pastDate">Play an earlier day</label>
+  <input type="date" id="pastDate">
+  <a href="#" id="todayLink" hidden>Back to today</a>
+</footer>
+
+<dialog id="help">
+  <button class="close" data-close aria-label="Close">×</button>
+  <h2>How to play</h2>
+  <p>Build an expression that equals the target using <b>all five numbers, each exactly once</b>, with + − × ÷ and brackets. Tap the tiles and keys, or type on a keyboard.</p>
+  <div class="example">
+    <div class="ex-row"><span class="mini">2</span><span class="mini">3</span><span class="mini">5</span><span class="mini">8</span><span class="mini">9</span><span class="ex-t">Make 37</span></div>
+    <p>(9 − 5) × 8 + 3 + 2 = 37</p>
+  </div>
+  <p>The clock starts when you press Start. Wrong checks don't cost time, but they show in your result. Fractions along the way are fine: 4 ÷ 3 is kept exact.</p>
+  <h3>Harder every day of the week</h3>
+  <ul class="week" id="weekList"></ul>
+  <p class="small">A new puzzle arrives at midnight. Everyone gets the same numbers on the same day.</p>
+</dialog>
+
+<dialog id="stats">
+  <button class="close" data-close aria-label="Close">×</button>
+  <h2>Statistics</h2>
+  <div class="figs" id="figs"></div>
+  <h3>Best time by day</h3>
+  <div class="bars" id="bars"></div>
+</dialog>
+
+<dialog id="confirm">
+  <h2>Give up?</h2>
+  <p>The puzzle will count as unsolved and break your streak.</p>
+  <div class="row">
+    <button class="big ghost" data-close>Keep trying</button>
+    <button class="big" id="confirmGiveUp">Show solution</button>
+  </div>
+</dialog>
+
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
