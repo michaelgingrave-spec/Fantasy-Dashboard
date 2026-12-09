@@ -120,16 +120,16 @@
   // ---------- Daily difficulty ladder (Monday = 0 ... Sunday = 6) ----------
   // need:  the target must be makeable with these operations
   // avoid: ...but NOT makeable with only these (forces a harder operation)
-  // band:  where the target sits among candidates ranked by number of
-  //        solutions (0 = rarest, 1 = most common)
+  // sols:  how many distinct expressions should hit the target (lower = harder).
+  //        Roughly halves each day: ~55 on Monday down to 1-6 on Sunday.
   const DAYS = [
-    { day: 'Monday',    label: 'Easy',      min: 1, max: 9,  range: [10, 40],  need: '+-',   avoid: null,  band: [0.55, 1.0] },
-    { day: 'Tuesday',   label: 'Easy+',     min: 1, max: 12, range: [15, 60],  need: '+-*',  avoid: '+-',  band: [0.55, 1.0] },
-    { day: 'Wednesday', label: 'Medium',    min: 1, max: 15, range: [25, 100], need: '+-*',  avoid: '+-',  band: [0.3, 0.65] },
-    { day: 'Thursday',  label: 'Medium+',   min: 2, max: 19, range: [40, 150], need: '+-*',  avoid: '+-',  band: [0.18, 0.45] },
-    { day: 'Friday',    label: 'Hard',      min: 2, max: 19, range: [60, 250], need: '+-*/', avoid: '+-',  band: [0.08, 0.25] },
-    { day: 'Saturday',  label: 'Hard+',     min: 2, max: 19, range: [100, 400], need: '+-*/', avoid: '+-', band: [0.02, 0.12] },
-    { day: 'Sunday',    label: 'Fiendish',  min: 2, max: 19, range: [100, 500], need: '+-*/', avoid: '+-*', band: [0.0, 0.35] },
+    { day: 'Monday',    label: 'Easy',     min: 1, max: 12, range: [20, 80],  need: '+-*',  avoid: null,  sols: [45, 70] },
+    { day: 'Tuesday',   label: 'Easy+',    min: 1, max: 15, range: [25, 100], need: '+-*',  avoid: '+-',  sols: [26, 40] },
+    { day: 'Wednesday', label: 'Medium',   min: 2, max: 19, range: [30, 150], need: '+-*',  avoid: '+-',  sols: [16, 24] },
+    { day: 'Thursday',  label: 'Medium+',  min: 2, max: 19, range: [40, 200], need: '+-*',  avoid: '+-',  sols: [10, 15] },
+    { day: 'Friday',    label: 'Hard',     min: 2, max: 19, range: [60, 300], need: '+-*/', avoid: '+-',  sols: [6, 9] },
+    { day: 'Saturday',  label: 'Hard+',    min: 2, max: 19, range: [100, 400], need: '+-*/', avoid: '+-', sols: [3, 5] },
+    { day: 'Sunday',    label: 'Fiendish', min: 2, max: 19, range: [100, 500], need: '+-*/', avoid: '+-*', sols: [1, 6] },
   ];
 
   const EPOCH = Date.UTC(2026, 11, 7); // Monday 7 December 2026 is puzzle #1
@@ -175,10 +175,10 @@
         if (avoid && avoid.has(k)) continue;
         cands.push({ target: t, count: all.get(k).count, tree: e.tree });
       }
-      if (cands.length < 4) continue;
-      cands.sort((a, b) => a.count - b.count || a.target - b.target);
-      const pos = cfg.band[0] + rnd() * (cfg.band[1] - cfg.band[0]);
-      const pick = cands[Math.min(cands.length - 1, Math.floor(pos * cands.length))];
+      const fit = cands.filter((c) => c.count >= cfg.sols[0] && c.count <= cfg.sols[1]);
+      if (!fit.length) continue;
+      fit.sort((a, b) => a.target - b.target);
+      const pick = fit[Math.floor(rnd() * fit.length)];
       return {
         date: dateKey,
         number: puzzleNumber(dateKey),

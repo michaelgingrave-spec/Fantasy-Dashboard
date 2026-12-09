@@ -4,6 +4,8 @@
   const SYM = F.SYM;
   const PREFIX = 'fivefold:game:';
   const FIRST = '2026-12-07';
+  // The public address friends open. Change this if you host the game somewhere else.
+  const GAME_URL = 'https://michaelgingrave-spec.github.io/Fantasy-Dashboard/';
 
   // ---------- storage (may be missing in some browsers) ----------
   const store = {
@@ -39,7 +41,11 @@
   function load() {
     chooseDate();
     puzzle = F.generate(dateKey);
-    st = hotData[dateKey] || store.get(PREFIX + dateKey) || {
+    st = hotData[dateKey] || store.get(PREFIX + dateKey);
+    // A save from an older version of the puzzle for this date no longer applies.
+    if (st && (st.target !== puzzle.target || String(st.nums) !== String(puzzle.nums))) st = null;
+    st = st || {
+      nums: puzzle.nums, target: puzzle.target,
       date: dateKey, status: 'idle', tokens: [], wrong: 0, startedAt: null, elapsed: 0,
       daily: dateKey === today, weekday: puzzle.weekday,
     };
@@ -119,8 +125,10 @@
     $('resultSol').textContent = won
       ? (st.wrong ? st.wrong + ' wrong ' + (st.wrong === 1 ? 'check' : 'checks') + ' · ' : '') + puzzle.solutions + ' different ' + (puzzle.solutions === 1 ? 'solution exists' : 'solutions exist')
       : puzzle.solution + ' = ' + puzzle.target;
-    $('shareBtn').textContent = 'Copy result';
+    $('shareBtn').textContent = canShare() ? 'Share result' : 'Copy result';
   }
+  // Phones get the system share sheet (Messages, WhatsApp...); computers copy to the clipboard.
+  const canShare = () => !!navigator.share && matchMedia('(pointer: coarse)').matches;
 
   function say(text, bad) {
     $('msg').textContent = text;
@@ -168,7 +176,8 @@
     const won = st.status === 'won';
     return 'Fivefold #' + puzzle.number + ' · ' + puzzle.day + ' (' + puzzle.label + ')\n' +
       '🟨'.repeat(puzzle.weekday + 1) + '⬜'.repeat(6 - puzzle.weekday) + '\n' +
-      (won ? '✅ Solved in ' + fmt(st.elapsed) + (st.wrong ? ' · ' + st.wrong + ' miss' + (st.wrong === 1 ? '' : 'es') : ' · no misses') : '❌ Gave up after ' + fmt(st.elapsed));
+      (won ? '✅ Solved in ' + fmt(st.elapsed) + (st.wrong ? ' · ' + st.wrong + ' miss' + (st.wrong === 1 ? '' : 'es') : ' · no misses') : '❌ Gave up after ' + fmt(st.elapsed)) +
+      '\nCan you beat my time?\n' + GAME_URL + (dateKey === today ? '' : '#' + dateKey);
   }
 
   // Typing numbers: "1" then "7" picks the 17 tile; a lone "1" waits briefly in case a 1x tile is next.
@@ -252,7 +261,10 @@
   for (const d of document.querySelectorAll('dialog')) d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
   $('shareBtn').addEventListener('click', async () => {
     const text = shareText();
-    try { await navigator.clipboard.writeText(text); $('shareBtn').textContent = 'Copied'; }
+    if (canShare()) {
+      try { await navigator.share({ text }); return; } catch (err) { if (err && err.name === 'AbortError') return; }
+    }
+    try { await navigator.clipboard.writeText(text); $('shareBtn').textContent = 'Copied, paste it to a friend'; }
     catch (err) { const t = $('shareText'); t.hidden = false; t.value = text; t.select(); $('shareBtn').textContent = 'Select and copy below'; }
   });
   $('pastDate').addEventListener('change', (e) => { if (e.target.value) location.hash = e.target.value; });

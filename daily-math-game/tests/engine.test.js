@@ -52,11 +52,17 @@ test('20 weeks of puzzles are valid and their solutions check out', () => {
   }
 });
 
-test('difficulty rises through the week', () => {
+test('solution counts step down through the week (about 55 on Monday to 1-6 on Sunday)', () => {
   const med = Array.from({ length: 7 }, () => []);
-  for (const k of dateKeys(140)) { const p = F.generate(k); med[p.weekday].push(p.solutions); }
+  for (const k of dateKeys(140)) {
+    const p = F.generate(k);
+    const [lo, hi] = F.DAYS[p.weekday].sols;
+    assert.ok(p.solutions >= lo && p.solutions <= hi, k + ' has ' + p.solutions + ' solutions');
+    med[p.weekday].push(p.solutions);
+  }
   const m = med.map((a) => a.sort((x, y) => x - y)[a.length >> 1]);
-  for (let i = 1; i < 6; i++) assert.ok(m[i] < m[i - 1], 'day ' + i + ' has fewer solutions than day ' + (i - 1) + ': ' + m);
+  for (let i = 1; i < 6; i++) assert.ok(m[i] < m[i - 1], 'medians ' + m);
+  assert.ok(m[0] >= 45 && m[0] <= 70 && m[6] >= 1 && m[6] <= 6, 'medians ' + m);
 });
 
 test('weekday and puzzle number', () => {
