@@ -82,3 +82,20 @@ def test_a_second_book_set_reuses_the_week_game_list_only_when_told_to(tmp_path)
     assert (tmp_path / "ten" / "2025_wk5_events.json").exists()
     H.pull(2025, 5, 5, floor=0, execute=False, get=api, raw_dir=tmp_path / "other", say=lambda *a, **k: None)
     assert api.calls.count("/events") == 2                                       # without shared_dir nothing is borrowed
+
+
+def test_wednesday_mode_buys_each_game_as_of_its_week_start_not_its_kickoff(tmp_path):
+    api = FakeApi()
+    seen = []
+    real_call = api.__call__
+
+    def spy(path, **params):
+        if path.endswith("/odds"):
+            seen.append(params["date"])
+        return real_call(path, **params)
+    H.pull(2025, 5, 5, floor=0, execute=True, get=spy, raw_dir=tmp_path / "close", say=lambda *a, **k: None)
+    assert sorted(set(seen)) == ["2025-10-05T16:55:00Z", "2025-10-06T16:55:00Z"]                    # closing: 5 minutes before each kickoff
+    seen.clear()
+    H.pull(2025, 5, 5, floor=0, execute=True, get=spy, raw_dir=tmp_path / "wed", say=lambda *a, **k: None, when="wednesday")
+    assert seen == ["2025-10-01T20:00:00Z"] * 3                                                         # every game at the week's Wednesday
+    assert H.out_path(2026, wednesday=True).name == "historical_lines_2026_wednesday.csv"
