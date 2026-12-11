@@ -35,6 +35,28 @@ def _fmt_price(p) -> str:
     return f"+{p}" if p > 0 else str(p)
 
 
+HOW_TO_BET = (
+    "**How to bet these** (tested on the 2025 and 2026 closing lines: `matchup_model/research/how_to_bet_report.md` and "
+    "`bet_timing_report.md`)\n\n"
+    "1. **Real money: bet the singles, the same stake on each.** The win chance does not pick better bets inside this list (2026: the "
+    "singles at 61%+ earned +1.9%, the rest +12% to +23%; staking more on the higher chances earned less than flat stakes), so any 6-8 of "
+    "them are as good as the top 6-8.\n"
+    "2. **Bonus bets: the long parlay.** A bonus bet pays only the winnings: about \\$0.49 per bonus dollar on a single, about "
+    "\\$1.30 on a 5-7 leg ticket of these UNDERs. With real money, parlays raise the average but lose most seasons.\n"
+    "3. **Bet at the book shown.** FanDuel when it has a higher number, or the same number at a better price: about +0.5 to +1 point of "
+    "return per bet.\n"
+    "4. **Place them close to kickoff.** Closing prices beat Wednesday's by about 1-4 points per bet, and a late bet knows who is out: "
+    "re-pull Saturday night or Sunday morning, then bet.")
+
+
+def _bet_text(r: dict) -> str:
+    """Where to place it: DraftKings, or FanDuel's number and price when FanDuel is better (BB.bet_at)."""
+    b = r.get("bet")
+    if not isinstance(b, dict) or b.get("book", "DraftKings") == "DraftKings":
+        return "DraftKings"
+    return f"{b['book']} {float(b['line']):g} {_fmt_price(b['price'])}"
+
+
 def _leg_text(leg: dict) -> str:
     return f"{leg['player']} {leg['side'].upper()} {leg['line']:g} {leg['market']}"
 
@@ -48,8 +70,10 @@ def _ticket_card(title: str, t: dict | None, stake: float, bonus: bool = False) 
     # "\$": Streamlit markdown reads text between two plain dollar signs as LaTeX math
     pays = (f"a \\${stake:,.0f} bonus bet wins \\${stake * (t['decimal'] - 1):,.0f}" if bonus
             else f"\\${stake:,.0f} returns \\${stake * t['decimal']:,.0f}")
+    better = _bet_text(t["legs"][0]) if len(t["legs"]) == 1 else "DraftKings"
     st.markdown(f"**{_fmt_price(price)}** at DraftKings · {len(t['legs'])} leg{'s' if len(t['legs']) != 1 else ''} · "
-                f"model hit chance **{100 * t['p_model']:.1f}%** (the price implies {100 * t['p_implied']:.1f}%) · {pays}")
+                f"model hit chance **{100 * t['p_model']:.1f}%** (the price implies {100 * t['p_implied']:.1f}%) · {pays}"
+                + (f" · **better at {better}**" if better != "DraftKings" else ""))
     rows = [{"Leg": _leg_text(l), "Game": l["game"], "DK price": _fmt_price(l["price"]), "Model %": round(100 * l["p_model"], 1),
              "Why": l.get("why", "")} for l in t["legs"]]
     st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
@@ -74,6 +98,7 @@ def render(week: int) -> None:
     rule = data.get("rule", {})
     if rule:
         st.caption(f"Rule: {rule.get('text', '')}")
+    st.info(HOW_TO_BET)
 
     s1, s2 = st.columns([1, 2])
     stake = float(s1.number_input("Stake per ticket ($)", 1.0, 10_000.0, 50.0, 5.0, key="bb_stake"))
@@ -81,29 +106,35 @@ def render(week: int) -> None:
     tickets = data.get("tickets", {})
     c1, c2, c3 = st.columns(3)
     with c1:
-        _ticket_card("1 · Highest-confidence single", tickets.get("single"), stake, bonus)
+        _ticket_card("1 · Single most likely to win", tickets.get("single"), stake, bonus)
     with c2:
         _ticket_card("2 · Parlay near +300", tickets.get("p300"), stake, bonus)
     with c3:
-        _ticket_card("3 · Big ticket near +5000", tickets.get("p5000"), stake, bonus)
+        _ticket_card("3 · Bonus-bet ticket near +5000", tickets.get("p5000"), stake, bonus)
     st.caption("Model hit chance multiplies the legs' probabilities (legs are on different games, so they are close to independent). The two "
-               "parlays are picked for the most expected winnings on a bonus bet. A +5000 ticket is a long shot by design: expect it to miss most weeks.")
+               "parlays are picked for the most expected winnings on a bonus bet and are priced at DraftKings (a parlay cannot mix books). "
+               "A +5000 ticket is a long shot by design: expect it to miss most weeks. The single is the one most likely to win, not a better "
+               "bet than the other singles: with real money, bet the singles at the same stake.")
 
     st.subheader("All recommended singles")
     singles = pd.DataFrame(data.get("singles", []))
     if singles.empty:
         st.info("No prop clears the rule this week (yet).")
     else:
+        if "commence" in singles:                          # by kickoff: the win chance does not rank them (see How to bet these)
+            singles = singles.sort_values(["commence", "game", "player"], kind="stable").reset_index(drop=True)
         recs = singles.to_dict("records")
         show = pd.DataFrame({
-            "Bet": singles.apply(_leg_text, axis=1), "Game": singles["game"], "Kickoff": singles.get("kickoff", ""),
+            "Bet": singles.apply(_leg_text, axis=1), "Bet at": [_bet_text(r) for r in recs], "Game": singles["game"],
+            "Kickoff": singles.get("kickoff", ""),
             "DK price": singles["price"].map(_fmt_price), "Model %": (100 * singles["p_model"]).round(1),
             "Market %": (100 * singles["p_market"]).round(1), "Other books %": [_cons(r) for r in recs],
             "Weather": [WX.label(r.get("wx") if isinstance(r.get("wx"), dict) else None) for r in recs],
-            "Edge (EV %)": (100 * singles["ev"]).round(1), "Confidence": singles.get("tier", ""), "Why": singles.get("why", ""),
+            "Edge (EV %)": (100 * singles["ev"]).round(1), "Why": singles.get("why", ""),
         })
         st.dataframe(show, hide_index=True, width="stretch")
-        st.caption("Model % = this model's chance the bet wins; Market % = DraftKings' own no-vig chance; Other books % = the other books' "
+        st.caption("Listed by kickoff. Bet at = DraftKings, or FanDuel's number and price when FanDuel has a higher number or a better price. "
+                   "Model % = this model's chance the bet wins; Market % = DraftKings' own no-vig chance; Other books % = the other books' "
                    "average chance at DraftKings' number (how many books); Weather = the game's forecast when windy (12.6+ mph), wet "
                    "(0.05+ in) or freezing; Edge = expected return per $1 at the DK price. The other books and the weather are context and "
                    "forward checks only: neither has earned a place in Model % yet.")
@@ -184,6 +215,8 @@ def _live_section() -> None:
                     f"{_pct(live.get('fair_win'))}.")
         st.markdown(f"95% range that holds however often it is checked: win rate {_pct(max(0.0, w['lo']))} to {_pct(min(1.0, w['hi']))}, "
                     f"return {100 * r['lo']:+.1f}% to {100 * r['hi']:+.1f}% per bet. The 55% bar: {live['bar55']}.")
+        if live.get("n_fanduel"):
+            st.markdown(f"At the book shown (FanDuel's number on {live['n_fanduel']} of them): **{live['units_bet']:+.2f} units**.")
         (st.success if live["status"] == "confirmed" else st.error if live["status"] == "stop" else st.info)(live["status_text"])
         st.dataframe(pd.DataFrame(live["weeks"]), hide_index=True, width="stretch")
     checks = BB.forward_checks()

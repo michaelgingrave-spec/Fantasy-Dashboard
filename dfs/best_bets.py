@@ -4,6 +4,7 @@
     python -m dfs.best_bets 13 --no-pull     # re-score the last saved pull without buying anything
     python -m dfs.best_bets 13 --floor=5000  # never let the Odds API balance fall below this (default 5,000)
     python -m dfs.best_bets --grade 13       # after the week: grade the singles, the tickets, the forward-check rows and the WR2 picks
+                                             # (re-downloads the season's box scores + snap counts first; --no-refresh skips that)
     python -m dfs.best_bets 13 --wr2         # free: log the WR2-vs-defense tracking picks (dfs/wr2_watch.py) from the saved pull, nothing else
 
 Writes data/dfs/props/best_bets_week{N}.json, which the "Recommended Bets" screen (dfs/best_bets_view.py) reads. The rule and the calibration come from
@@ -251,9 +252,17 @@ def live_record(weeks: list[int] | None = None, start_week: int = FORWARD_START_
         b = [(x, p) for (ww, _), x, p in zip(bets, win, profit) if ww == w]
         per_week.append({"Week": w, "Bets": len(b), "Won": int(sum(x for x, _ in b)), "Win %": round(100 * sum(x for x, _ in b) / len(b), 1),
                          "Units won (1 per bet)": round(sum(p for _, p in b), 2)})
+    def at_book(r: dict) -> float:                       # profit of 1 unit at the book shown (FanDuel's number when it was better)
+        b = r.get("bet")
+        if isinstance(b, dict) and b.get("book") != "DraftKings" and b.get("result") in ("win", "loss", "push"):
+            return {"win": american_to_decimal(b["price"]) - 1, "push": 0.0}.get(b["result"], -1.0)
+        return american_to_decimal(r["price"]) - 1 if r["result"] == "win" else -1.0
+    units_bet = round(sum(at_book(r) for _, r in bets), 2)
+    n_fd = sum(1 for _, r in bets if isinstance(r.get("bet"), dict) and r["bet"].get("book") == "FanDuel")
     pm = [r.get("p_model") for _, r in bets if r.get("p_model") is not None]
     pk = [r.get("p_market") for _, r in bets if r.get("p_market") is not None]
-    return {"n": len(bets), "wins": int(sum(win)), "units": round(sum(profit), 2), "win": cs_win, "roi": cs_roi, "status": status[0],
+    return {"n": len(bets), "wins": int(sum(win)), "units": round(sum(profit), 2), "units_bet": units_bet, "n_fanduel": n_fd,
+            "win": cs_win, "roi": cs_roi, "status": status[0],
             "status_text": status[1], "bar55": bar, "expected_win": sum(pm) / len(pm) if pm else None,
             "fair_win": sum(pk) / len(pk) if pk else None, "weeks": per_week}
 
@@ -417,6 +426,24 @@ def build_parlays(pool: list[dict], target_american: int, tol: float = 0.20, max
         if len(kept) >= top:
             break
     return kept
+
+
+def _num(x):
+    """None for a missing value or a NaN (a row that went through a DataFrame)."""
+    return None if x is None or (isinstance(x, float) and x != x) else x
+
+
+def bet_at(r: dict, rule: dict) -> dict:
+    """Where to place a recommended UNDER single: FanDuel when it has DraftKings' number at a better price, or a higher number at a price
+    inside the rule's window; DraftKings otherwise. On the rule's bets this added +0.5 to +1.1 points of return per bet at the 2025 and 2026
+    closing lines and +1.0 at Wednesday's, every interval above 0 (matchup_model/research/how_to_bet_report.md, bet_timing_report.md)."""
+    fl, fu = _num(r.get("fd_line")), _num(r.get("fd_under_price"))
+    if fl is not None and fu is not None:
+        fl, fu = float(fl), int(fu)
+        if (fl == float(r["line"]) and american_to_decimal(fu) > american_to_decimal(r["price"])) or \
+                (fl > float(r["line"]) and rule["price_lo"] <= fu <= rule["price_hi"]):
+            return {"book": "FanDuel", "line": fl, "price": fu}
+    return {"book": "DraftKings", "line": float(r["line"]), "price": int(r["price"])}
 
 
 def best_single(pool: list[dict]) -> dict | None:
@@ -640,6 +667,7 @@ def build(season: int, week: int, model: dict, rows: list[dict], meta: dict, wee
     for r in singles:
         r["tier"] = tier(r["p_model"])
         r["why"] = why(r)
+        r["bet"] = bet_at(r, model["rule"])
     now = datetime.now(timezone.utc)
     from zoneinfo import ZoneInfo
     eastern = ZoneInfo("America/New_York")
@@ -692,15 +720,31 @@ def grade(week: int, season: int = 2026) -> dict | None:
     pw = pw[(pw["season"] == season) & (pw["week"] == week)].assign(nk=lambda d: d["player_display_name"].map(normalize_name))
     if pw.empty:
         return None
+    sn = D.snaps()
+    sn = sn[(sn["season"] == season) & (sn["week"] == week)].assign(nk=lambda d: d["player"].map(normalize_name))
+
+    def outcome(r: dict) -> float | None:
+        """The stat; 0 for a player who took offensive snaps but has no box-score line (nflverse lists only players with a stat, and
+        DraftKings settles his UNDER as a win); None if he did not play (DraftKings voids it). The audit's rows are settled the same way."""
+        nk = normalize_name(r["player"])
+        hit = pw[(pw["nk"] == nk) & (pw["team"] == r["team"])]
+        if not hit.empty:
+            return float(hit[MARKET_STAT[r["market"]]].iloc[0] or 0)
+        s = sn[(sn["nk"] == nk) & (sn["team"] == r["team"])]
+        return 0.0 if not s.empty and float(s["offense_snaps"].fillna(0).max()) > 0 else None
+
+    def result(a: float, line: float, under: bool = True) -> str:
+        return "push" if a == line else ("win" if (a < line) == under else "loss")
+
     def settle(r: dict) -> str:
-        hit = pw[(pw["nk"] == normalize_name(r["player"])) & (pw["team"] == r["team"])]
-        if hit.empty:
+        a = outcome(r)
+        if a is None:
             r["result"] = "void"
         else:
-            a = float(hit[MARKET_STAT[r["market"]]].iloc[0] or 0)
             r["actual"] = a
-            under = r.get("side", "under") == "under"    # everything is an UNDER except some WR2 tracking picks
-            r["result"] = "push" if a == r["line"] else ("win" if (a < r["line"]) == under else "loss")
+            r["result"] = result(a, r["line"], r.get("side", "under") == "under")    # everything is an UNDER except some WR2 tracking picks
+        if isinstance(r.get("bet"), dict):              # the same bet at the book the screen showed (FanDuel's number when it was better)
+            r["bet"]["result"] = "void" if a is None else result(a, r["bet"]["line"])
         return r["result"]
 
     res_by = {(r["player"], r["market"]): settle(r) for r in data["singles"]}
@@ -720,6 +764,18 @@ def grade(week: int, season: int = 2026) -> dict | None:
         data["graded"] = {"n": n, "win": round(100 * w / n, 1), "roi": round(100 * roi, 1)}
     week_path(week).write_text(json.dumps(data, indent=1, default=float), encoding="utf-8")
     return data.get("graded")
+
+
+def refresh_box_scores(season: int, say=print) -> bool:
+    """Re-download this season's nflverse box scores and snap counts before grading. The local cache only fills missing files, so a copy
+    saved before the week finished would grade everyone after it as void."""
+    from matchup_model.opp import data as D
+    ok = True
+    for sub, name in (("stats_player", f"stats_player_week_{season}.parquet"), ("snap_counts", f"snap_counts_{season}.parquet")):
+        ok = D._download(f"{D._REL}/{sub}/{name}", D.CACHE / name) and ok
+    D.clear_caches()
+    say(f"{season} box scores and snap counts {'re-downloaded' if ok else 'NOT all re-downloaded: grading with the copies on disk'}")
+    return ok
 
 
 def refresh_weather(season: int, week: int, say=print) -> dict:
@@ -838,6 +894,8 @@ def main(argv: list[str]) -> int:
             print(push_week_file(week, f"Week {week} weather refresh: {'; '.join(res['changed'])}"[:400]))
         return 0
     if "--grade" in argv:
+        if "--no-refresh" not in argv:                   # free: fresh nflverse box scores + snap counts (a stale copy voids everyone)
+            refresh_box_scores(season)
         print(grade(week, season))
         return 0
     model = load_model()

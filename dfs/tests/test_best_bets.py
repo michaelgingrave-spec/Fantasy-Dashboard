@@ -329,7 +329,8 @@ def test_screen_renders_a_saved_week(monkeypatch):
     at = AppTest.from_function(_screen).run(timeout=30)
     assert not at.exception
     text = " ".join(m.value for m in at.markdown)
-    assert "Highest-confidence single" in text and "Parlay near +300" in text
+    assert "Single most likely to win" in text and "Parlay near +300" in text and "Bonus-bet ticket near +5000" in text
+    assert any("How to bet these" in i.value for i in at.info)
     assert any("Nothing fits" in i.value for i in at.info)            # the +5000 ticket is empty in this fixture
     assert len(at.dataframe) >= 3
 
@@ -376,3 +377,62 @@ def test_help_and_unknown_options_never_buy_lines(monkeypatch, capsys, argv):
         assert code == 0 and "Recommended bets" in out
     else:
         assert code == 2 and "nothing bought" in out
+
+
+def test_bet_at_takes_fanduel_only_when_its_number_or_price_is_better():
+    base = {"line": 45.5, "price": -115}
+    assert BB.bet_at({**base, "fd_line": 45.5, "fd_under_price": -108}, RULE) == {"book": "FanDuel", "line": 45.5, "price": -108}
+    assert BB.bet_at({**base, "fd_line": 45.5, "fd_under_price": -120}, RULE)["book"] == "DraftKings"          # same number, worse price
+    assert BB.bet_at({**base, "fd_line": 46.5, "fd_under_price": -130}, RULE)["book"] == "FanDuel"             # higher number inside the window
+    assert BB.bet_at({**base, "fd_line": 46.5, "fd_under_price": -160}, RULE)["book"] == "DraftKings"          # higher number, price outside it
+    assert BB.bet_at({**base, "fd_line": 44.5, "fd_under_price": +100}, RULE)["book"] == "DraftKings"          # a lower number is worse for an UNDER
+    assert BB.bet_at({**base, "fd_line": float("nan"), "fd_under_price": float("nan")}, RULE) == {"book": "DraftKings", "line": 45.5, "price": -115}
+    assert BB.bet_at(base, RULE)["book"] == "DraftKings"
+
+
+def test_grade_scores_a_player_who_played_without_a_stat_line_as_zero(monkeypatch, tmp_path):
+    import pandas as pd
+    from matchup_model.opp import data as D
+    pw = pd.DataFrame([{"season": 2026, "week": 13, "player_display_name": "Has Line", "team": "KC", "receptions": 3, "receiving_yards": 30.0,
+                        "rushing_yards": 0.0}])
+    sn = pd.DataFrame([{"season": 2026, "week": 13, "player": "Played Blank", "team": "KC", "offense_snaps": 39.0},
+                       {"season": 2026, "week": 13, "player": "Other Team", "team": "LA", "offense_snaps": 20.0}])
+    monkeypatch.setattr(D, "player_weeks", lambda: pw)
+    monkeypatch.setattr(D, "snaps", lambda: sn)
+    leg = lambda player, line=2.5, team="KC", **k: {"player": player, "team": team, "market": "receptions", "side": "under", "line": line,  # noqa: E731
+                                                    "price": -115, "game": "LA @ KC", **k}
+    week = {"singles": [leg("Has Line"), leg("Played Blank", bet={"book": "FanDuel", "line": 3.5, "price": -120}), leg("Not Active"),
+                        leg("Other Team", team="KC"), leg("Has Line", bet={"book": "FanDuel", "line": 3.0, "price": -110})],
+            "tickets": {}}
+    path = tmp_path / "w.json"
+    monkeypatch.setattr(BB, "load_week", lambda w: json.loads(json.dumps(week)))
+    monkeypatch.setattr(BB, "week_path", lambda w: path)
+    BB.grade(13)
+    got = json.loads(path.read_text(encoding="utf-8"))["singles"]
+    assert [r["result"] for r in got] == ["loss", "win", "void", "void", "loss"]     # 3 vs 2.5; 0 vs 2.5; never played; snaps were for LA
+    assert got[1]["actual"] == 0.0 and got[1]["bet"]["result"] == "win" and got[4]["bet"]["result"] == "push"
+
+
+def test_live_record_counts_units_at_the_book_shown(monkeypatch):
+    singles = [{"player": "A", "game": "G1", "price": -110, "result": "win", "bet": {"book": "FanDuel", "line": 4.5, "price": +100, "result": "win"}},
+               {"player": "B", "game": "G2", "price": -110, "result": "loss", "bet": {"book": "FanDuel", "line": 5.5, "price": -120, "result": "push"}},
+               {"player": "C", "game": "G3", "price": -110, "result": "win"}]
+    monkeypatch.setattr(BB, "load_week", lambda w: {"singles": singles} if w == 13 else None)
+    live = BB.live_record(weeks=[13])
+    assert live["n"] == 3 and live["n_fanduel"] == 2
+    assert live["units"] == round(2 * (100 / 110) - 1, 2) and live["units_bet"] == round(1.0 + 0.0 + 100 / 110, 2)
+
+
+def test_screen_lists_singles_by_kickoff_with_the_book_to_bet_at(monkeypatch):
+    week = _week()
+    for i, l in enumerate(week["singles"]):
+        l["commence"] = f"2026-12-13T{18 + (7 - i) % 4:02d}:00:00Z"
+        l["bet"] = {"book": "FanDuel", "line": 5.5, "price": -110} if i == 0 else {"book": "DraftKings", "line": 4.5, "price": -115}
+    monkeypatch.setenv("BB_WEEK", json.dumps(week))
+    at = AppTest.from_function(_screen).run(timeout=30)
+    assert not at.exception
+    singles = next(d.value for d in at.dataframe if "Weather" in d.value.columns)
+    assert "Bet at" in singles.columns and "Confidence" not in singles.columns
+    assert "FanDuel 5.5 -110" in set(singles["Bet at"])
+    kick = [week["singles"][int(b.split()[0][1:])]["commence"] for b in singles["Bet"]]
+    assert kick == sorted(kick)
