@@ -1,80 +1,81 @@
 # Production-pipeline exam: model versions on the 2026 graded lines
 
-6020 graded lines, weeks 1-12, run through `dfs.props.edges_from_raw` under each version: v1 (original); v2 (WR/TE recalibration); v3 (fitted team volume, full injury boost); v4 (injury redistribution scaled); v5 (current: median correction). Every constant of v1-v3 was fixed from 2023-25 box scores; nothing there was fitted on 2026. v4's injury scales (`INJ_REDIST`) were fitted on 2022-26 box scores, of which 2026 is a small share (`injury_absorption_report.md` lists the fit with each season left out, 2026 included), so v4's lift on these lines is not a clean out-of-sample test. v5's median factors (`median_cal.py`) are learned for each week from the graded lines of the weeks before it, so they never see the week they are applied to, but the rule was chosen after looking at weeks 1-8: week 9 onward is the clean test. ROI is at a flat -110 (prices are not stored per line).
+6508 graded lines, weeks 1-13, run through `dfs.props.edges_from_raw` under each version: v1 (original); v2 (WR/TE recalibration); v3 (fitted team volume, full injury boost); v4 (injury redistribution scaled); v5 (current: median correction). Every constant of v1-v3 was fixed from 2023-25 box scores; nothing there was fitted on 2026. v4's injury scales (`INJ_REDIST`) were fitted on 2022-26 box scores, of which 2026 is a small share (`injury_absorption_report.md` lists the fit with each season left out, 2026 included), so v4's lift on these lines is not a clean out-of-sample test. v5's median factors (`median_cal.py`) are learned for each week from the graded lines of the weeks before it, so they never see the week they are applied to, but the rule was chosen after looking at weeks 1-8: week 9 onward is the clean test. ROI is at a flat -110 (prices are not stored per line).
 
-**Harness check** -- v1 (original) reproduces what the screen stored when the lines were pulled: our proj within 0.15 on 47% of rows, same lean 81%, same tier 60%, role_ratio within .02 60% (the rest is injury / data drift since the pull).
+**Harness check** -- v1 (original) reproduces what the screen stored when the lines were pulled: our proj within 0.15 on 45% of rows, same lean 80%, same tier 58%, role_ratio within .02 58% (the rest is injury / data drift since the pull).
 
 ## Win rate of the leans
 
 | lines | bets | win | ROI at -110 | OVER share | OVER win | UNDER win |
 |---|--:|--:|--:|--:|--:|--:|
-| all markets, v1 (original) | 5963 | 49.2% | -6.0% | 76% | 47.6% | 54.5% |
-| all markets, v2 (WR/TE recalibration) | 5963 | 51.2% | -2.2% | 64% | 48.7% | 55.8% |
-| all markets, v3 (fitted team volume, full injury boost) | 5963 | 51.2% | -2.2% | 64% | 48.7% | 55.8% |
-| all markets, v4 (injury redistribution scaled) | 5963 | 51.6% | -1.6% | 65% | 48.9% | 56.5% |
-| all markets, v5 (current: median correction) | 5963 | 54.1% | +3.3% | 39% | 51.5% | 55.8% |
-| receiving (rec yds + receptions), v1 (original) | 4288 | 48.8% | -6.8% | 80% | 47.3% | 55.1% |
-| receiving (rec yds + receptions), v2 (WR/TE recalibration) | 4288 | 51.6% | -1.5% | 64% | 48.8% | 56.6% |
-| receiving (rec yds + receptions), v3 (fitted team volume, full injury boost) | 4288 | 51.4% | -1.9% | 64% | 48.6% | 56.4% |
-| receiving (rec yds + receptions), v4 (injury redistribution scaled) | 4288 | 51.7% | -1.2% | 66% | 48.9% | 57.3% |
-| receiving (rec yds + receptions), v5 (current: median correction) | 4288 | 54.2% | +3.4% | 37% | 51.3% | 55.8% |
-| rec yds, v1 (original) | 2168 | 49.4% | -5.8% | 82% | 48.0% | 55.8% |
-| rec yds, v2 (WR/TE recalibration) | 2168 | 50.4% | -3.8% | 72% | 48.4% | 55.4% |
-| rec yds, v3 (fitted team volume, full injury boost) | 2168 | 49.8% | -5.0% | 76% | 48.1% | 55.1% |
-| rec yds, v4 (injury redistribution scaled) | 2168 | 50.0% | -4.5% | 77% | 48.3% | 55.9% |
-| rec yds, v5 (current: median correction) | 2168 | 52.9% | +1.0% | 43% | 50.3% | 54.9% |
-| receptions, v1 (original) | 2120 | 48.3% | -7.8% | 78% | 46.6% | 54.5% |
-| receptions, v2 (WR/TE recalibration) | 2120 | 52.9% | +0.9% | 56% | 49.3% | 57.4% |
-| receptions, v3 (fitted team volume, full injury boost) | 2120 | 53.1% | +1.3% | 53% | 49.4% | 57.1% |
-| receptions, v4 (injury redistribution scaled) | 2120 | 53.5% | +2.2% | 55% | 49.9% | 57.9% |
-| receptions, v5 (current: median correction) | 2120 | 55.4% | +5.8% | 30% | 52.9% | 56.5% |
-| rush yds, v1 (original) | 991 | 47.2% | -9.8% | 68% | 44.7% | 52.5% |
-| rush yds, v2 (WR/TE recalibration) | 991 | 47.2% | -9.8% | 68% | 44.7% | 52.5% |
-| rush yds, v3 (fitted team volume, full injury boost) | 991 | 47.9% | -8.5% | 67% | 45.2% | 53.5% |
-| rush yds, v4 (injury redistribution scaled) | 991 | 48.3% | -7.7% | 68% | 45.5% | 54.2% |
-| rush yds, v5 (current: median correction) | 991 | 53.0% | +1.1% | 40% | 48.2% | 56.2% |
-| pass yds, v1 (original) | 340 | 48.8% | -6.8% | 63% | 52.6% | 42.5% |
-| pass yds, v2 (WR/TE recalibration) | 340 | 48.8% | -6.8% | 63% | 52.6% | 42.5% |
-| pass yds, v3 (fitted team volume, full injury boost) | 340 | 49.4% | -5.7% | 63% | 53.1% | 43.3% |
-| pass yds, v4 (injury redistribution scaled) | 340 | 49.4% | -5.7% | 63% | 53.1% | 43.3% |
-| pass yds, v5 (current: median correction) | 340 | 51.5% | -1.7% | 60% | 54.9% | 46.3% |
-| pass TD, v1 (original) | 340 | 60.6% | +15.7% | 55% | 56.7% | 65.4% |
-| pass TD, v2 (WR/TE recalibration) | 340 | 60.6% | +15.7% | 55% | 56.7% | 65.4% |
-| pass TD, v3 (fitted team volume, full injury boost) | 340 | 60.6% | +15.7% | 53% | 57.0% | 64.6% |
-| pass TD, v4 (injury redistribution scaled) | 340 | 60.6% | +15.7% | 53% | 57.0% | 64.6% |
-| pass TD, v5 (current: median correction) | 340 | 59.4% | +13.4% | 43% | 57.1% | 61.1% |
+| all markets, v1 (original) | 6449 | 49.3% | -5.8% | 76% | 47.9% | 53.9% |
+| all markets, v2 (WR/TE recalibration) | 6449 | 51.3% | -2.0% | 64% | 49.0% | 55.4% |
+| all markets, v3 (fitted team volume, full injury boost) | 6449 | 51.3% | -2.0% | 64% | 49.1% | 55.5% |
+| all markets, v4 (injury redistribution scaled) | 6449 | 51.7% | -1.2% | 65% | 49.4% | 56.2% |
+| all markets, v5 (current: median correction) | 6449 | 54.1% | +3.3% | 39% | 52.0% | 55.4% |
+| receiving (rec yds + receptions), v1 (original) | 4642 | 49.2% | -6.1% | 80% | 47.8% | 54.9% |
+| receiving (rec yds + receptions), v2 (WR/TE recalibration) | 4642 | 51.9% | -0.8% | 64% | 49.4% | 56.5% |
+| receiving (rec yds + receptions), v3 (fitted team volume, full injury boost) | 4642 | 51.7% | -1.3% | 65% | 49.2% | 56.3% |
+| receiving (rec yds + receptions), v4 (injury redistribution scaled) | 4642 | 52.1% | -0.5% | 66% | 49.5% | 57.2% |
+| receiving (rec yds + receptions), v5 (current: median correction) | 4642 | 54.3% | +3.6% | 36% | 52.1% | 55.5% |
+| rec yds, v1 (original) | 2347 | 49.9% | -4.7% | 83% | 48.8% | 55.4% |
+| rec yds, v2 (WR/TE recalibration) | 2347 | 51.0% | -2.6% | 72% | 49.3% | 55.3% |
+| rec yds, v3 (fitted team volume, full injury boost) | 2347 | 50.5% | -3.6% | 76% | 49.1% | 55.1% |
+| rec yds, v4 (injury redistribution scaled) | 2347 | 50.7% | -3.1% | 78% | 49.2% | 56.0% |
+| rec yds, v5 (current: median correction) | 2347 | 53.1% | +1.4% | 43% | 51.3% | 54.4% |
+| receptions, v1 (original) | 2295 | 48.4% | -7.6% | 78% | 46.7% | 54.5% |
+| receptions, v2 (WR/TE recalibration) | 2295 | 52.9% | +1.0% | 56% | 49.4% | 57.4% |
+| receptions, v3 (fitted team volume, full injury boost) | 2295 | 52.9% | +1.1% | 53% | 49.4% | 56.9% |
+| receptions, v4 (injury redistribution scaled) | 2295 | 53.6% | +2.2% | 55% | 50.0% | 57.8% |
+| receptions, v5 (current: median correction) | 2295 | 55.5% | +5.9% | 29% | 53.3% | 56.4% |
+| rush yds, v1 (original) | 1069 | 46.5% | -11.2% | 68% | 44.2% | 51.3% |
+| rush yds, v2 (WR/TE recalibration) | 1069 | 46.5% | -11.2% | 68% | 44.2% | 51.3% |
+| rush yds, v3 (fitted team volume, full injury boost) | 1069 | 47.1% | -10.0% | 67% | 44.6% | 52.3% |
+| rush yds, v4 (injury redistribution scaled) | 1069 | 47.7% | -8.9% | 68% | 45.1% | 53.2% |
+| rush yds, v5 (current: median correction) | 1069 | 52.5% | +0.2% | 40% | 47.7% | 55.7% |
+| pass yds, v1 (original) | 367 | 49.9% | -4.8% | 63% | 53.9% | 43.0% |
+| pass yds, v2 (WR/TE recalibration) | 367 | 49.9% | -4.8% | 63% | 53.9% | 43.0% |
+| pass yds, v3 (fitted team volume, full injury boost) | 367 | 50.7% | -3.2% | 63% | 54.5% | 44.1% |
+| pass yds, v4 (injury redistribution scaled) | 367 | 50.7% | -3.2% | 63% | 54.5% | 44.1% |
+| pass yds, v5 (current: median correction) | 367 | 52.6% | +0.4% | 61% | 56.2% | 46.9% |
+| pass TD, v1 (original) | 367 | 59.1% | +12.9% | 54% | 56.0% | 62.9% |
+| pass TD, v2 (WR/TE recalibration) | 367 | 59.1% | +12.9% | 54% | 56.0% | 62.9% |
+| pass TD, v3 (fitted team volume, full injury boost) | 367 | 59.4% | +13.4% | 53% | 56.5% | 62.6% |
+| pass TD, v4 (injury redistribution scaled) | 367 | 59.4% | +13.4% | 53% | 56.5% | 62.6% |
+| pass TD, v5 (current: median correction) | 367 | 58.6% | +11.8% | 43% | 57.1% | 59.7% |
 
 ## Paired difference (v5 (current: median correction) minus each earlier version), same lines, player-clustered 95% CI
 
-- vs v1 (original), all markets: **+4.88 pts** (CI +3.11 to +6.63, n=5963)
-- vs v1 (original), receiving markets: **+5.32 pts** (CI +3.13 to +7.47, n=4288)
-- vs v1 (original), rush yds: **+5.75 pts** (CI +2.17 to +9.44, n=991)
-- vs v2 (WR/TE recalibration), all markets: **+2.88 pts** (CI +1.44 to +4.32, n=5963)
-- vs v2 (WR/TE recalibration), receiving markets: **+2.54 pts** (CI +0.71 to +4.34, n=4288)
-- vs v2 (WR/TE recalibration), rush yds: **+5.75 pts** (CI +2.15 to +9.34, n=991)
-- vs v3 (fitted team volume, full injury boost), all markets: **+2.87 pts** (CI +1.51 to +4.22, n=5963)
-- vs v3 (fitted team volume, full injury boost), receiving markets: **+2.75 pts** (CI +1.17 to +4.45, n=4288)
-- vs v3 (fitted team volume, full injury boost), rush yds: **+5.05 pts** (CI +2.20 to +7.91, n=991)
-- vs v4 (injury redistribution scaled), all markets: **+2.55 pts** (CI +1.24 to +3.91, n=5963)
-- vs v4 (injury redistribution scaled), receiving markets: **+2.40 pts** (CI +0.64 to +4.08, n=4288)
-- vs v4 (injury redistribution scaled), rush yds: **+4.64 pts** (CI +1.72 to +7.48, n=991)
+- vs v1 (original), all markets: **+4.79 pts** (CI +3.17 to +6.51, n=6449)
+- vs v1 (original), receiving markets: **+5.08 pts** (CI +2.86 to +7.18, n=4642)
+- vs v1 (original), rush yds: **+5.99 pts** (CI +2.63 to +9.06, n=1069)
+- vs v2 (WR/TE recalibration), all markets: **+2.81 pts** (CI +1.39 to +4.27, n=6449)
+- vs v2 (WR/TE recalibration), receiving markets: **+2.33 pts** (CI +0.61 to +4.06, n=4642)
+- vs v2 (WR/TE recalibration), rush yds: **+5.99 pts** (CI +2.78 to +9.41, n=1069)
+- vs v3 (fitted team volume, full injury boost), all markets: **+2.79 pts** (CI +1.55 to +4.03, n=6449)
+- vs v3 (fitted team volume, full injury boost), receiving markets: **+2.56 pts** (CI +0.93 to +4.16, n=4642)
+- vs v3 (fitted team volume, full injury boost), rush yds: **+5.33 pts** (CI +2.62 to +7.88, n=1069)
+- vs v4 (injury redistribution scaled), all markets: **+2.39 pts** (CI +1.07 to +3.70, n=6449)
+- vs v4 (injury redistribution scaled), receiving markets: **+2.13 pts** (CI +0.40 to +3.74, n=4642)
+- vs v4 (injury redistribution scaled), rush yds: **+4.77 pts** (CI +2.08 to +7.40, n=1069)
 
 Win % on receiving markets by week:
 
 | week | v1 (original) | v2 (WR/TE recalibration) | v3 (fitted team volume, full injury boost) | v4 (injury redistribution scaled) | v5 (current: median correction) | lines |
 |--:|--:|--:|--:|--:|--:|--:|
-| 1 | 52.6% | 55.4% | 51.2% | 53.0% | 53.0% | 285 |
+| 1 | 52.6% | 55.4% | 51.2% | 53.3% | 53.3% | 285 |
 | 2 | 47.2% | 46.9% | 49.9% | 50.1% | 50.1% | 346 |
 | 3 | 48.2% | 53.2% | 52.6% | 55.2% | 53.8% | 360 |
 | 4 | 55.8% | 56.5% | 56.0% | 56.5% | 54.5% | 397 |
 | 5 | 47.6% | 50.4% | 50.4% | 50.1% | 53.0% | 359 |
 | 6 | 51.0% | 53.2% | 52.4% | 52.7% | 53.0% | 363 |
 | 7 | 44.7% | 49.3% | 52.4% | 53.9% | 59.7% | 351 |
-| 8 | 49.0% | 51.3% | 51.3% | 50.1% | 58.0% | 359 |
+| 8 | 49.0% | 51.3% | 51.3% | 50.1% | 58.3% | 359 |
 | 9 | 54.1% | 56.3% | 55.2% | 55.7% | 55.7% | 379 |
 | 10 | 41.6% | 45.9% | 46.5% | 45.7% | 54.6% | 368 |
 | 11 | 49.9% | 52.5% | 49.6% | 49.0% | 53.1% | 345 |
 | 12 | 45.0% | 48.8% | 49.0% | 49.0% | 51.4% | 424 |
+| 13 | 53.4% | 55.9% | 55.4% | 56.5% | 55.1% | 356 |
 
 ## Where v5 (current: median correction) differs from v4 (injury redistribution scaled)
 
@@ -82,12 +83,12 @@ Lines picked by what the model did, not by how they turned out. `moved` is the c
 
 | lines | n | v4 (injury redistribution scaled) win | v5 (current: median correction) win | paired difference (player-clustered 95% CI) | OVER share v4 (injury redistribution scaled) -> v5 (current: median correction) |
 |---|--:|--:|--:|---|---|
-| all lines | 6020 | 51.6% | 54.1% | +2.55 pts [+1.24, +3.97] (n=5963) | 65% -> 39% |
+| all lines | 6508 | 51.7% | 54.1% | +2.39 pts [+1.03, +3.72] (n=6449) | 65% -> 39% |
 | projection moved >= 1% | 0 | | | | |
 | projection moved >= 5% | 0 | | | | |
 | projection moved >= 10% | 0 | | | | |
-| lean flipped by v5 (current: median correction) | 1635 | 45.3% | 54.7% | +9.39 pts [+4.38, +14.02] (n=1618) | 99% -> 1% |
-| projection moved < 1% | 6020 | 51.6% | 54.1% | +2.55 pts [+1.20, +3.86] (n=5963) | 65% -> 39% |
+| lean flipped by v5 (current: median correction) | 1798 | 45.7% | 54.3% | +8.65 pts [+3.75, +13.31] (n=1780) | 99% -> 1% |
+| projection moved < 1% | 6508 | 51.7% | 54.1% | +2.39 pts [+1.08, +3.65] (n=6449) | 65% -> 39% |
 
 ## Tier tables (all graded lines, win % and ROI at -110)
 
@@ -99,20 +100,20 @@ All bets:
 
 | conf | n | win% | ROI@-110% |
 |---|---|---|---|
-| — | 2652 | 50.2 | -4.1 |
-| lean | 1469 | 53.3 | 1.7 |
-| solid | 1143 | 53.1 | 1.4 |
-| strong | 598 | 54.0 | 3.0 |
-| high | 158 | 50.6 | -3.3 |
+| — | 2885 | 50.4 | -3.9 |
+| lean | 1593 | 53.8 | 2.8 |
+| solid | 1232 | 53.2 | 1.5 |
+| strong | 636 | 53.4 | 2.0 |
+| high | 162 | 51.2 | -2.2 |
 
 Recommended only:
 
 | conf | n | of all | win% | ROI@-110% |
 |---|---|---|---|---|
-| lean | 967 | 1469 | 53.0 | 1.2 |
-| solid | 549 | 1143 | 55.0 | 5.1 |
-| strong | 116 | 598 | 51.8 | -1.2 |
-| high | 1 | 158 | 100.0 | 90.9 |
+| lean | 1038 | 1593 | 53.7 | 2.5 |
+| solid | 608 | 1232 | 55.5 | 5.9 |
+| strong | 139 | 636 | 49.6 | -5.2 |
+| high | 1 | 162 | 100.0 | 90.9 |
 
 **v2 (WR/TE recalibration), restated**
 
@@ -120,20 +121,20 @@ All bets:
 
 | conf | n | win% | ROI@-110% |
 |---|---|---|---|
-| — | 2659 | 50.7 | -3.2 |
-| lean | 1630 | 50.5 | -3.7 |
-| solid | 1144 | 52.9 | 1.0 |
-| strong | 480 | 52.4 | 0.0 |
-| high | 107 | 53.3 | 1.8 |
+| — | 2861 | 50.6 | -3.5 |
+| lean | 1751 | 51.0 | -2.7 |
+| solid | 1246 | 52.8 | 0.7 |
+| strong | 531 | 52.8 | 0.9 |
+| high | 119 | 53.0 | 1.2 |
 
 Recommended only:
 
 | conf | n | of all | win% | ROI@-110% |
 |---|---|---|---|---|
-| lean | 1156 | 1630 | 50.3 | -3.9 |
-| solid | 568 | 1144 | 53.8 | 2.7 |
-| strong | 96 | 480 | 45.8 | -12.5 |
-| high | 2 | 107 | 50.0 | -4.5 |
+| lean | 1240 | 1751 | 50.9 | -2.8 |
+| solid | 608 | 1246 | 53.6 | 2.3 |
+| strong | 105 | 531 | 44.8 | -14.5 |
+| high | 2 | 119 | 50.0 | -4.5 |
 
 **v3 (fitted team volume, full injury boost), restated**
 
@@ -141,20 +142,20 @@ All bets:
 
 | conf | n | win% | ROI@-110% |
 |---|---|---|---|
-| — | 2803 | 49.8 | -4.9 |
-| lean | 1566 | 52.2 | -0.3 |
-| solid | 1140 | 51.0 | -2.7 |
-| strong | 421 | 57.8 | 10.3 |
-| high | 90 | 52.2 | -0.3 |
+| — | 2994 | 49.8 | -4.9 |
+| lean | 1693 | 52.1 | -0.5 |
+| solid | 1266 | 51.6 | -1.5 |
+| strong | 453 | 57.2 | 9.2 |
+| high | 102 | 54.9 | 4.8 |
 
 Recommended only:
 
 | conf | n | of all | win% | ROI@-110% |
 |---|---|---|---|---|
-| lean | 1140 | 1566 | 52.8 | 0.9 |
-| solid | 542 | 1140 | 51.3 | -2.1 |
-| strong | 62 | 421 | 56.5 | 7.8 |
-| high | 2 | 90 | 100.0 | 90.9 |
+| lean | 1235 | 1693 | 52.8 | 0.7 |
+| solid | 593 | 1266 | 51.6 | -1.5 |
+| strong | 64 | 453 | 56.2 | 7.4 |
+| high | 2 | 102 | 100.0 | 90.9 |
 
 **v4 (injury redistribution scaled), restated**
 
@@ -162,20 +163,20 @@ All bets:
 
 | conf | n | win% | ROI@-110% |
 |---|---|---|---|
-| — | 2823 | 50.1 | -4.4 |
-| lean | 1572 | 52.9 | 1.0 |
-| solid | 1109 | 51.5 | -1.7 |
-| strong | 436 | 57.0 | 8.8 |
-| high | 80 | 50.0 | -4.5 |
+| — | 3027 | 50.2 | -4.2 |
+| lean | 1691 | 52.7 | 0.6 |
+| solid | 1230 | 52.3 | -0.2 |
+| strong | 474 | 57.1 | 9.0 |
+| high | 86 | 50.0 | -4.5 |
 
 Recommended only:
 
 | conf | n | of all | win% | ROI@-110% |
 |---|---|---|---|---|
-| lean | 1123 | 1572 | 52.8 | 0.8 |
-| solid | 504 | 1109 | 51.8 | -1.1 |
-| strong | 62 | 436 | 56.5 | 7.8 |
-| high | 1 | 80 | 100.0 | 90.9 |
+| lean | 1211 | 1691 | 52.9 | 1.0 |
+| solid | 552 | 1230 | 52.7 | 0.7 |
+| strong | 65 | 474 | 56.9 | 8.7 |
+| high | 1 | 86 | 100.0 | 90.9 |
 
 **v5 (current: median correction), restated**
 
@@ -183,31 +184,31 @@ All bets:
 
 | conf | n | win% | ROI@-110% |
 |---|---|---|---|
-| — | 2737 | 53.1 | 1.4 |
-| lean | 1612 | 54.7 | 4.3 |
-| solid | 1176 | 55.7 | 6.4 |
-| strong | 426 | 53.8 | 2.7 |
-| high | 69 | 56.5 | 7.9 |
+| — | 2971 | 53.1 | 1.3 |
+| lean | 1735 | 55.1 | 5.1 |
+| solid | 1265 | 55.6 | 6.1 |
+| strong | 464 | 53.0 | 1.3 |
+| high | 73 | 57.5 | 9.8 |
 
 Recommended only:
 
 | conf | n | of all | win% | ROI@-110% |
 |---|---|---|---|---|
-| lean | 1080 | 1612 | 54.3 | 3.7 |
-| solid | 803 | 1176 | 56.8 | 8.5 |
-| strong | 250 | 426 | 55.1 | 5.1 |
-| high | 15 | 69 | 73.3 | 40.0 |
+| lean | 1151 | 1735 | 54.9 | 4.8 |
+| solid | 862 | 1265 | 57.0 | 8.8 |
+| strong | 273 | 464 | 53.7 | 2.5 |
+| high | 15 | 73 | 73.3 | 40.0 |
 
 ## Filters and role agreement
 
-- v1 (original): 6020 rows -> 3228 pass the always-on guard -> 1653 Recommended; role_ratio median 0.94, 66% inside the 0.85-1.20 band
-- v2 (WR/TE recalibration): 6020 rows -> 2896 pass the always-on guard -> 1822 Recommended; role_ratio median 1.03, 76% inside the 0.85-1.20 band
-- v3 (fitted team volume, full injury boost): 6020 rows -> 2770 pass the always-on guard -> 1746 Recommended; role_ratio median 1.02, 77% inside the 0.85-1.20 band
-- v4 (injury redistribution scaled): 6020 rows -> 2742 pass the always-on guard -> 1690 Recommended; role_ratio median 1.02, 76% inside the 0.85-1.20 band
-- v5 (current: median correction): 6020 rows -> 2906 pass the always-on guard -> 2148 Recommended; role_ratio median 1.02, 76% inside the 0.85-1.20 band
+- v1 (original): 6508 rows -> 3488 pass the always-on guard -> 1768 Recommended; role_ratio median 0.94, 66% inside the 0.85-1.20 band
+- v2 (WR/TE recalibration): 6508 rows -> 3137 pass the always-on guard -> 1955 Recommended; role_ratio median 1.03, 76% inside the 0.85-1.20 band
+- v3 (fitted team volume, full injury boost): 6508 rows -> 3021 pass the always-on guard -> 1894 Recommended; role_ratio median 1.02, 76% inside the 0.85-1.20 band
+- v4 (injury redistribution scaled): 6508 rows -> 2983 pass the always-on guard -> 1829 Recommended; role_ratio median 1.02, 76% inside the 0.85-1.20 band
+- v5 (current: median correction): 6508 rows -> 3125 pass the always-on guard -> 2301 Recommended; role_ratio median 1.02, 76% inside the 0.85-1.20 band
 
-- OVER share by market, v1 (original): pass TD 55%, pass yds 62%, rec yds 82%, receptions 78%, rush yds 68%
-- OVER share by market, v2 (WR/TE recalibration): pass TD 55%, pass yds 62%, rec yds 72%, receptions 56%, rush yds 68%
-- OVER share by market, v3 (fitted team volume, full injury boost): pass TD 52%, pass yds 62%, rec yds 76%, receptions 53%, rush yds 67%
-- OVER share by market, v4 (injury redistribution scaled): pass TD 52%, pass yds 62%, rec yds 77%, receptions 55%, rush yds 68%
-- OVER share by market, v5 (current: median correction): pass TD 43%, pass yds 60%, rec yds 43%, receptions 30%, rush yds 40%
+- OVER share by market, v1 (original): pass TD 54%, pass yds 63%, rec yds 83%, receptions 78%, rush yds 68%
+- OVER share by market, v2 (WR/TE recalibration): pass TD 54%, pass yds 63%, rec yds 72%, receptions 56%, rush yds 68%
+- OVER share by market, v3 (fitted team volume, full injury boost): pass TD 52%, pass yds 63%, rec yds 76%, receptions 53%, rush yds 67%
+- OVER share by market, v4 (injury redistribution scaled): pass TD 52%, pass yds 63%, rec yds 78%, receptions 55%, rush yds 68%
+- OVER share by market, v5 (current: median correction): pass TD 42%, pass yds 61%, rec yds 43%, receptions 29%, rush yds 40%
