@@ -2003,7 +2003,8 @@
    },
    "tier": "B",
    "why": "DK -127 (price says 53% under) \u00b7 our projection 2.1 vs line 2.5 | context: 7 other books say 54% at this number (Pinnacle 52%); last 3 avg 2.0, season 2.4; opp #5 of 32 vs WRs (1 = stingiest); team total 27.5",
-   "result": "void"
+   "result": "win",
+   "actual": 0.0
   },
   {
    "player": "Josh Downs",
@@ -3526,7 +3527,8 @@
    },
    "tier": "C",
    "why": "DK -115 (price says 51% under) \u00b7 our projection 18.0 vs line 18.5 | context: 8 other books say 52% at this number (Pinnacle 53%); last 3 avg 29.0, season 21.0; opp #12 of 32 vs WRs (1 = stingiest); team total 19.5; forecast rain 0.10 in; out: Chimere Dike",
-   "result": "void"
+   "result": "win",
+   "actual": 0.0
   },
   {
    "player": "Simi Fehoko",
@@ -3802,7 +3804,8 @@
    },
    "tier": "C",
    "why": "DK -114 (price says 50% under) \u00b7 our projection 11.3 vs line 16.5 | context: 8 other books say 51% at this number (Pinnacle 54%); last 3 avg 16.0, season 11.2; team total 19.8; forecast rain 0.26 in; out: Parker Washington, Brenton Strange, Bhayshul Tuten",
-   "result": "void"
+   "result": "win",
+   "actual": 0.0
   },
   {
    "player": "Matthew Golden",
@@ -7366,7 +7369,8 @@
    },
    "tier": "C",
    "why": "DK -108 (price says 49% under) \u00b7 our projection 22.8 vs line 24.5 | context: 8 other books say 50% at this number (Pinnacle 51%); last 3 avg 16.3, season 24.6; opp #6 of 32 vs WRs (1 = stingiest); team total 27.5",
-   "result": "void"
+   "result": "win",
+   "actual": 0.0
   },
   {
    "player": "Pat Bryant",
@@ -15694,7 +15698,8 @@
    "windy": false,
    "wet": true,
    "outdoor": true,
-   "result": "void"
+   "result": "win",
+   "actual": 0.0
   },
   {
    "player": "D'Andre Swift",
@@ -17512,7 +17517,8 @@
    "windy": false,
    "wet": false,
    "outdoor": true,
-   "result": "void"
+   "result": "win",
+   "actual": 0.0
   },
   {
    "player": "Pat Bryant",
@@ -17651,7 +17657,8 @@
    "windy": false,
    "wet": false,
    "outdoor": true,
-   "result": "void"
+   "result": "win",
+   "actual": 0.0
   },
   {
    "player": "Kevin Coleman Jr.",
@@ -18109,7 +18116,8 @@
    "windy": false,
    "wet": true,
    "outdoor": true,
-   "result": "void"
+   "result": "win",
+   "actual": 0.0
   },
   {
    "player": "Tony Pollard",
@@ -20233,8 +20241,8 @@
   ]
  },
  "graded": {
-  "n": 137,
-  "win": 48.2,
-  "roi": -9.5
+  "n": 141,
+  "win": 49.6,
+  "roi": -6.7
  }
 }
