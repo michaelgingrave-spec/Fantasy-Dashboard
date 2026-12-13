@@ -17,7 +17,7 @@
    "pinnacle",
    "williamhill_us"
   ],
-  "weather_at": "Sun Dec 13, 12:00 PM ET",
+  "weather_at": "Sun Dec 13, 1:00 PM ET",
   "generated_at": "Sun Dec 13, 8:27 AM ET"
  },
  "rule": {
@@ -70,12 +70,12 @@
    "n_books": 7,
    "p_pin": 0.5424146427314326,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -97,7 +97,7 @@
     "pos": "RB"
    },
    "tier": "A",
-   "why": "DK -143 (price says 56% under) \u00b7 our projection 1.4 vs line 1.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 54% at this number (Pinnacle 54%); last 3 avg 2.3, season 2.0; opp #23 of 32 vs RBs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -143 (price says 56% under) \u00b7 our projection 1.4 vs line 1.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 54% at this number (Pinnacle 54%); last 3 avg 2.3, season 2.0; opp #23 of 32 vs RBs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 1.5,
@@ -130,7 +130,7 @@
    "n_books": 8,
    "p_pin": 0.5591984138224048,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -190,7 +190,7 @@
    "n_books": 7,
    "p_pin": 0.5418848167539266,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -364,12 +364,12 @@
    "n_books": 7,
    "p_pin": 0.5432014773058607,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -391,7 +391,7 @@
     "pos": "TE"
    },
    "tier": "A",
-   "why": "DK -121 (price says 52% under) \u00b7 our projection 3.4 vs line 4.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 53% at this number (Pinnacle 54%); last 3 avg 3.0, season 5.3; opp #15 of 32 vs TEs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -121 (price says 52% under) \u00b7 our projection 3.4 vs line 4.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 53% at this number (Pinnacle 54%); last 3 avg 3.0, season 5.3; opp #15 of 32 vs TEs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "DraftKings",
     "line": 4.5,
@@ -424,12 +424,12 @@
    "n_books": 5,
    "p_pin": null,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -451,7 +451,7 @@
     "pos": "RB"
    },
    "tier": "A",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 12.4 vs line 14.5 \u00b7 NYG a 9.5-pt underdog | context: 5 other books say 50% at this number; last 3 avg 13.0, season 7.9; opp #1 of 32 vs RBs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 12.4 vs line 14.5 \u00b7 NYG a 9.5-pt underdog | context: 5 other books say 50% at this number; last 3 avg 13.0, season 7.9; opp #1 of 32 vs RBs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 15.5,
@@ -544,12 +544,12 @@
    "n_books": 8,
    "p_pin": 0.5021058838394474,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -571,7 +571,7 @@
     "pos": "QB"
    },
    "tier": "A",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 11.3 vs line 13.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 12.3, season 15.2; opp #16 of 32 vs QBs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 11.3 vs line 13.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 12.3, season 15.2; opp #16 of 32 vs QBs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "DraftKings",
     "line": 13.5,
@@ -658,12 +658,12 @@
    "n_books": 8,
    "p_pin": 0.5021058838394474,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -685,7 +685,7 @@
     "pos": "WR"
    },
    "tier": "A",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 50.2 vs line 62.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 53.0, season 70.9; opp #1 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 50.2 vs line 62.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 53.0, season 70.9; opp #1 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "DraftKings",
     "line": 62.5,
@@ -718,12 +718,12 @@
    "n_books": 7,
    "p_pin": 0.5199445750755795,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -745,7 +745,7 @@
     "pos": "WR"
    },
    "tier": "A",
-   "why": "DK -115 (price says 50% under) \u00b7 our projection 1.4 vs line 1.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 52% at this number (Pinnacle 52%); last 3 avg 1.3, season 1.5; opp #2 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -115 (price says 50% under) \u00b7 our projection 1.4 vs line 1.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 52% at this number (Pinnacle 52%); last 3 avg 1.3, season 1.5; opp #2 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "DraftKings",
     "line": 1.5,
@@ -892,12 +892,12 @@
    "n_books": 7,
    "p_pin": 0.5471308734450537,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -919,7 +919,7 @@
     "pos": "TE"
    },
    "tier": "A",
-   "why": "DK -146 (price says 56% under) \u00b7 our projection 1.3 vs line 1.5 | context: 7 other books say 54% at this number (Pinnacle 55%); last 3 avg 1.0, season 1.4; opp #3 of 32 vs TEs (1 = stingiest); team total 26.5; forecast 26\u00b0F",
+   "why": "DK -146 (price says 56% under) \u00b7 our projection 1.3 vs line 1.5 | context: 7 other books say 54% at this number (Pinnacle 55%); last 3 avg 1.0, season 1.4; opp #3 of 32 vs TEs (1 = stingiest); team total 26.5; forecast 27\u00b0F",
    "bet": {
     "book": "FanDuel",
     "line": 1.5,
@@ -1114,7 +1114,7 @@
    "n_books": 7,
    "p_pin": 0.5573641750553295,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -1288,7 +1288,7 @@
    "n_books": 9,
    "p_pin": 0.48658918544462354,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -1348,7 +1348,7 @@
    "n_books": 8,
    "p_pin": 0.4738819463977177,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -1528,7 +1528,7 @@
    "n_books": 7,
    "p_pin": 0.4581151832460733,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -1816,12 +1816,12 @@
    "n_books": 7,
    "p_pin": 0.5509966371714666,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -1843,7 +1843,7 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -139 (price says 55% under) \u00b7 our projection 2.5 vs line 2.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 54% at this number (Pinnacle 55%); last 3 avg 2.7, season 2.5; opp #2 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -139 (price says 55% under) \u00b7 our projection 2.5 vs line 2.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 54% at this number (Pinnacle 55%); last 3 avg 2.7, season 2.5; opp #2 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 2.5,
@@ -2056,7 +2056,7 @@
    "n_books": 7,
    "p_pin": 0.5585303332383936,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -2116,12 +2116,12 @@
    "n_books": 7,
    "p_pin": 0.534318687993521,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -2143,7 +2143,7 @@
     "pos": "TE"
    },
    "tier": "B",
-   "why": "DK -134 (price says 54% under) \u00b7 our projection 3.0 vs line 3.5 | context: 7 other books say 54% at this number (Pinnacle 53%); last 3 avg 2.0, season 3.5; opp #22 of 32 vs TEs (1 = stingiest); team total 24.0; forecast 26\u00b0F",
+   "why": "DK -134 (price says 54% under) \u00b7 our projection 3.0 vs line 3.5 | context: 7 other books say 54% at this number (Pinnacle 53%); last 3 avg 2.0, season 3.5; opp #22 of 32 vs TEs (1 = stingiest); team total 24.0; forecast 27\u00b0F",
    "bet": {
     "book": "DraftKings",
     "line": 3.5,
@@ -2176,7 +2176,7 @@
    "n_books": 7,
    "p_pin": 0.5284396778366649,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -2290,7 +2290,7 @@
    "n_books": 7,
    "p_pin": 0.5199445750755795,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -2524,7 +2524,7 @@
    "n_books": 7,
    "p_pin": 0.555522903427249,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -2638,7 +2638,7 @@
    "n_books": 7,
    "p_pin": 0.5175993554826387,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -2872,12 +2872,12 @@
    "n_books": 8,
    "p_pin": 0.49324397234732975,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -2899,7 +2899,7 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -117 (price says 51% under) \u00b7 our projection 42.3 vs line 34.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 49%); last 3 avg 55.0, season 64.8; opp #1 of 32 vs RBs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -117 (price says 51% under) \u00b7 our projection 42.3 vs line 34.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 49%); last 3 avg 55.0, season 64.8; opp #1 of 32 vs RBs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 34.5,
@@ -3232,7 +3232,7 @@
    "n_books": 8,
    "p_pin": 0.4844047834500299,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -3706,7 +3706,7 @@
    "n_books": 8,
    "p_pin": 0.5157254313631818,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -3760,10 +3760,10 @@
    "n_books": 8,
    "p_pin": 0.5135982905436541,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -4120,10 +4120,10 @@
    "n_books": 7,
    "p_pin": null,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -4300,7 +4300,7 @@
    "n_books": 8,
    "p_pin": 0.5108873094905881,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -4648,12 +4648,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -4675,7 +4675,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 18.3 vs line 18.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 10.0, season 19.3; opp #10 of 32 vs WRs (1 = stingiest); team total 24.5; forecast rain 0.06 in",
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 18.3 vs line 18.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 10.0, season 19.3; opp #10 of 32 vs WRs (1 = stingiest); team total 24.5; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 18.5,
@@ -5128,7 +5128,7 @@
    "n_books": 8,
    "p_pin": 0.4636319845857418,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -5422,12 +5422,12 @@
    "n_books": 8,
    "p_pin": 0.5021058838394474,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -5449,7 +5449,7 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 28.6 vs line 38.5 | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 37.3, season 49.2; opp #2 of 32 vs TEs (1 = stingiest); team total 26.5; forecast 26\u00b0F",
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 28.6 vs line 38.5 | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 37.3, season 49.2; opp #2 of 32 vs TEs (1 = stingiest); team total 26.5; forecast 27\u00b0F",
    "bet": {
     "book": "FanDuel",
     "line": 38.5,
@@ -5482,7 +5482,7 @@
    "n_books": 7,
    "p_pin": 0.51901703080759,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -5656,7 +5656,7 @@
    "n_books": 8,
    "p_pin": 0.49797767351561234,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -5716,12 +5716,12 @@
    "n_books": 8,
    "p_pin": 0.4850900770970984,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -5743,7 +5743,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 38.9 vs line 31.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 49%); last 3 avg 63.0, season 44.9; opp #1 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 38.9 vs line 31.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 49%); last 3 avg 63.0, season 44.9; opp #1 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 32.5,
@@ -6136,7 +6136,7 @@
    "n_books": 8,
    "p_pin": 0.515165018233875,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -6190,10 +6190,10 @@
    "n_books": 8,
    "p_pin": 0.47102728015784395,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -6304,12 +6304,12 @@
    "n_books": 9,
    "p_pin": 0.49004197093494223,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -6331,7 +6331,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 42.6 vs line 50.5 | context: 9 other books say 49% at this number (Pinnacle 49%); last 3 avg 47.0, season 51.6; opp #11 of 32 vs WRs (1 = stingiest); team total 26.5; forecast 26\u00b0F",
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 42.6 vs line 50.5 | context: 9 other books say 49% at this number (Pinnacle 49%); last 3 avg 47.0, season 51.6; opp #11 of 32 vs WRs (1 = stingiest); team total 26.5; forecast 27\u00b0F",
    "bet": {
     "book": "FanDuel",
     "line": 51.5,
@@ -6418,10 +6418,10 @@
    "n_books": 7,
    "p_pin": 0.48945992664108945,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -6538,7 +6538,7 @@
    "n_books": 8,
    "p_pin": 0.48355346719521697,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -6652,12 +6652,12 @@
    "n_books": 8,
    "p_pin": 0.4978941161605526,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -6679,7 +6679,7 @@
     "pos": "QB"
    },
    "tier": "C",
-   "why": "DK -108 (price says 49% under) \u00b7 our projection 22.4 vs line 31.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 37.7, season 33.6; opp #9 of 32 vs QBs (1 = stingiest); team total 26.5; forecast 26\u00b0F",
+   "why": "DK -108 (price says 49% under) \u00b7 our projection 22.4 vs line 31.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 37.7, season 33.6; opp #9 of 32 vs QBs (1 = stingiest); team total 26.5; forecast 27\u00b0F",
    "bet": {
     "book": "DraftKings",
     "line": 31.5,
@@ -6832,7 +6832,7 @@
    "n_books": 8,
    "p_pin": 0.5167991567481071,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -6946,10 +6946,10 @@
    "n_books": 7,
    "p_pin": null,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -7180,12 +7180,12 @@
    "n_books": 8,
    "p_pin": 0.48221931248021227,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -7207,7 +7207,7 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 8.6 vs line 18.5 | context: 8 other books say 48% at this number (Pinnacle 48%); last 3 avg 7.0, season 19.0; opp #26 of 32 vs RBs (1 = stingiest); team total 24.0; forecast 26\u00b0F; listed Questionable",
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 8.6 vs line 18.5 | context: 8 other books say 48% at this number (Pinnacle 48%); last 3 avg 7.0, season 19.0; opp #26 of 32 vs RBs (1 = stingiest); team total 24.0; forecast 27\u00b0F; listed Questionable",
    "bet": {
     "book": "FanDuel",
     "line": 19.5,
@@ -7240,12 +7240,12 @@
    "n_books": 7,
    "p_pin": 0.5126539564703898,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -7267,7 +7267,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 4.0 vs line 4.5 | context: 7 other books say 50% at this number (Pinnacle 51%); last 3 avg 3.7, season 5.0; opp #14 of 32 vs WRs (1 = stingiest); team total 24.0; forecast 26\u00b0F",
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 4.0 vs line 4.5 | context: 7 other books say 50% at this number (Pinnacle 51%); last 3 avg 3.7, season 5.0; opp #14 of 32 vs WRs (1 = stingiest); team total 24.0; forecast 27\u00b0F",
    "bet": {
     "book": "DraftKings",
     "line": 4.5,
@@ -7540,10 +7540,10 @@
    "n_books": 8,
    "p_pin": 0.47513587454375505,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -7600,12 +7600,12 @@
    "n_books": 8,
    "p_pin": 0.476487257170395,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -7627,7 +7627,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 71.6 vs line 72.5 | context: 8 other books say 50% at this number (Pinnacle 48%); last 3 avg 81.7, season 85.7; opp #7 of 32 vs WRs (1 = stingiest); team total 24.0; forecast 26\u00b0F",
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 71.6 vs line 72.5 | context: 8 other books say 50% at this number (Pinnacle 48%); last 3 avg 81.7, season 85.7; opp #7 of 32 vs WRs (1 = stingiest); team total 24.0; forecast 27\u00b0F",
    "bet": {
     "book": "DraftKings",
     "line": 72.5,
@@ -7660,12 +7660,12 @@
    "n_books": 8,
    "p_pin": 0.48298587178373753,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -7687,7 +7687,7 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 24.9 vs line 31.5 | context: 8 other books say 48% at this number (Pinnacle 48%); last 3 avg 20.0, season 34.2; opp #28 of 32 vs TEs (1 = stingiest); team total 24.0; forecast 26\u00b0F",
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 24.9 vs line 31.5 | context: 8 other books say 48% at this number (Pinnacle 48%); last 3 avg 20.0, season 34.2; opp #28 of 32 vs TEs (1 = stingiest); team total 24.0; forecast 27\u00b0F",
    "bet": {
     "book": "FanDuel",
     "line": 32.5,
@@ -7840,12 +7840,12 @@
    "n_books": 9,
    "p_pin": 0.517269169230204,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -7867,7 +7867,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 20.0 vs line 20.5 | context: 9 other books say 51% at this number (Pinnacle 52%); last 3 avg 28.0, season 26.8; opp #10 of 32 vs WRs (1 = stingiest); team total 24.5; forecast rain 0.06 in",
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 20.0 vs line 20.5 | context: 9 other books say 51% at this number (Pinnacle 52%); last 3 avg 28.0, season 26.8; opp #10 of 32 vs WRs (1 = stingiest); team total 24.5; forecast rain 0.10 in",
    "bet": {
     "book": "DraftKings",
     "line": 20.5,
@@ -8080,10 +8080,10 @@
    "n_books": 8,
    "p_pin": 0.49261422472584826,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -8140,10 +8140,10 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -8260,12 +8260,12 @@
    "n_books": 8,
    "p_pin": 0.4825870568327771,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -8287,7 +8287,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 63.2 vs line 73.5 | context: 8 other books say 50% at this number (Pinnacle 48%); last 3 avg 68.3, season 90.3; opp #7 of 32 vs WRs (1 = stingiest); team total 24.0; forecast 26\u00b0F",
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 63.2 vs line 73.5 | context: 8 other books say 50% at this number (Pinnacle 48%); last 3 avg 68.3, season 90.3; opp #7 of 32 vs WRs (1 = stingiest); team total 24.0; forecast 27\u00b0F",
    "bet": {
     "book": "DraftKings",
     "line": 73.5,
@@ -8380,12 +8380,12 @@
    "n_books": 8,
    "p_pin": 0.5201555531022984,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -8407,7 +8407,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 82.1 vs line 101.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 113.7, season 114.8; opp #10 of 32 vs WRs (1 = stingiest); team total 24.5; forecast rain 0.06 in",
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 82.1 vs line 101.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 113.7, season 114.8; opp #10 of 32 vs WRs (1 = stingiest); team total 24.5; forecast rain 0.10 in",
    "bet": {
     "book": "DraftKings",
     "line": 101.5,
@@ -8800,12 +8800,12 @@
    "n_books": 7,
    "p_pin": 0.48378049487369973,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -8827,7 +8827,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 17.6 vs line 16.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 50% at this number (Pinnacle 48%); last 3 avg 34.7, season 23.2; opp #1 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 17.6 vs line 16.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 50% at this number (Pinnacle 48%); last 3 avg 34.7, season 23.2; opp #1 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 17.5,
@@ -8920,12 +8920,12 @@
    "n_books": 8,
    "p_pin": 0.5206721433248739,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -8947,7 +8947,7 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -110 (price says 49% under) \u00b7 our projection 45.6 vs line 44.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 52%); last 3 avg 40.7, season 58.1; opp #5 of 32 vs TEs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -110 (price says 49% under) \u00b7 our projection 45.6 vs line 44.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 52%); last 3 avg 40.7, season 58.1; opp #5 of 32 vs TEs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 45.5,
@@ -9040,7 +9040,7 @@
    "n_books": 8,
    "p_pin": 0.5195413478113912,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -9100,10 +9100,10 @@
    "n_books": 8,
    "p_pin": 0.5162195051263003,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -9278,12 +9278,12 @@
    "n_books": 8,
    "p_pin": 0.5021058838394474,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -9305,7 +9305,7 @@
     "pos": "QB"
    },
    "tier": "A",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 11.3 vs line 13.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 12.3, season 15.2; opp #16 of 32 vs QBs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 11.3 vs line 13.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 12.3, season 15.2; opp #16 of 32 vs QBs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "DraftKings",
     "line": 13.5,
@@ -9339,12 +9339,12 @@
    "n_books": 5,
    "p_pin": null,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -9366,7 +9366,7 @@
     "pos": "RB"
    },
    "tier": "A",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 12.4 vs line 14.5 \u00b7 NYG a 9.5-pt underdog | context: 5 other books say 50% at this number; last 3 avg 13.0, season 7.9; opp #1 of 32 vs RBs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 12.4 vs line 14.5 \u00b7 NYG a 9.5-pt underdog | context: 5 other books say 50% at this number; last 3 avg 13.0, season 7.9; opp #1 of 32 vs RBs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 15.5,
@@ -9571,7 +9571,7 @@
    "n_books": 7,
    "p_pin": 0.4581151832460733,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -9632,7 +9632,7 @@
    "n_books": 9,
    "p_pin": 0.48658918544462354,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -9693,7 +9693,7 @@
    "n_books": 8,
    "p_pin": 0.4738819463977177,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -9974,12 +9974,12 @@
    "n_books": 8,
    "p_pin": 0.5021058838394474,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -10001,7 +10001,7 @@
     "pos": "WR"
    },
    "tier": "A",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 50.2 vs line 62.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 53.0, season 70.9; opp #1 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 50.2 vs line 62.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 53.0, season 70.9; opp #1 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "DraftKings",
     "line": 62.5,
@@ -10035,12 +10035,12 @@
    "n_books": 7,
    "p_pin": 0.5199445750755795,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -10062,7 +10062,7 @@
     "pos": "WR"
    },
    "tier": "A",
-   "why": "DK -115 (price says 50% under) \u00b7 our projection 1.4 vs line 1.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 52% at this number (Pinnacle 52%); last 3 avg 1.3, season 1.5; opp #2 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -115 (price says 50% under) \u00b7 our projection 1.4 vs line 1.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 52% at this number (Pinnacle 52%); last 3 avg 1.3, season 1.5; opp #2 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "DraftKings",
     "line": 1.5,
@@ -10151,12 +10151,12 @@
    "n_books": 7,
    "p_pin": 0.5432014773058607,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -10178,7 +10178,7 @@
     "pos": "TE"
    },
    "tier": "A",
-   "why": "DK -121 (price says 52% under) \u00b7 our projection 3.4 vs line 4.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 53% at this number (Pinnacle 54%); last 3 avg 3.0, season 5.3; opp #15 of 32 vs TEs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -121 (price says 52% under) \u00b7 our projection 3.4 vs line 4.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 53% at this number (Pinnacle 54%); last 3 avg 3.0, season 5.3; opp #15 of 32 vs TEs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "DraftKings",
     "line": 4.5,
@@ -10267,7 +10267,7 @@
    "n_books": 7,
    "p_pin": 0.5418848167539266,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -10328,7 +10328,7 @@
    "n_books": 8,
    "p_pin": 0.5591984138224048,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -10389,12 +10389,12 @@
    "n_books": 7,
    "p_pin": 0.5424146427314326,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -10416,7 +10416,7 @@
     "pos": "RB"
    },
    "tier": "A",
-   "why": "DK -143 (price says 56% under) \u00b7 our projection 1.4 vs line 1.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 54% at this number (Pinnacle 54%); last 3 avg 2.3, season 2.0; opp #23 of 32 vs RBs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -143 (price says 56% under) \u00b7 our projection 1.4 vs line 1.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 54% at this number (Pinnacle 54%); last 3 avg 2.3, season 2.0; opp #23 of 32 vs RBs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 1.5,
@@ -10450,7 +10450,7 @@
    "n_books": 8,
    "p_pin": 0.48355346719521697,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -10566,12 +10566,12 @@
    "n_books": 8,
    "p_pin": 0.4978941161605526,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -10593,7 +10593,7 @@
     "pos": "QB"
    },
    "tier": "C",
-   "why": "DK -108 (price says 49% under) \u00b7 our projection 22.4 vs line 31.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 37.7, season 33.6; opp #9 of 32 vs QBs (1 = stingiest); team total 26.5; forecast 26\u00b0F",
+   "why": "DK -108 (price says 49% under) \u00b7 our projection 22.4 vs line 31.5 | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 37.7, season 33.6; opp #9 of 32 vs QBs (1 = stingiest); team total 26.5; forecast 27\u00b0F",
    "bet": {
     "book": "DraftKings",
     "line": 31.5,
@@ -10749,10 +10749,10 @@
    "n_books": 7,
    "p_pin": null,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -10871,7 +10871,7 @@
    "n_books": 8,
    "p_pin": 0.5157254313631818,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -10926,10 +10926,10 @@
    "n_books": 8,
    "p_pin": 0.5135982905436541,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -11475,7 +11475,7 @@
    "n_books": 8,
    "p_pin": 0.4844047834500299,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -11890,7 +11890,7 @@
    "n_books": 7,
    "p_pin": 0.5175993554826387,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -12067,12 +12067,12 @@
    "n_books": 8,
    "p_pin": 0.49324397234732975,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -12094,7 +12094,7 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -117 (price says 51% under) \u00b7 our projection 42.3 vs line 34.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 49%); last 3 avg 55.0, season 64.8; opp #1 of 32 vs RBs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -117 (price says 51% under) \u00b7 our projection 42.3 vs line 34.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 49%); last 3 avg 55.0, season 64.8; opp #1 of 32 vs RBs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 34.5,
@@ -12128,10 +12128,10 @@
    "n_books": 8,
    "p_pin": 0.5162195051263003,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -12738,10 +12738,10 @@
    "n_books": 8,
    "p_pin": 0.49261422472584826,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -12799,10 +12799,10 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -12921,12 +12921,12 @@
    "n_books": 8,
    "p_pin": 0.4825870568327771,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -12948,7 +12948,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 63.2 vs line 73.5 | context: 8 other books say 50% at this number (Pinnacle 48%); last 3 avg 68.3, season 90.3; opp #7 of 32 vs WRs (1 = stingiest); team total 24.0; forecast 26\u00b0F",
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 63.2 vs line 73.5 | context: 8 other books say 50% at this number (Pinnacle 48%); last 3 avg 68.3, season 90.3; opp #7 of 32 vs WRs (1 = stingiest); team total 24.0; forecast 27\u00b0F",
    "bet": {
     "book": "DraftKings",
     "line": 73.5,
@@ -13043,12 +13043,12 @@
    "n_books": 8,
    "p_pin": 0.5201555531022984,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -13070,7 +13070,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 82.1 vs line 101.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 113.7, season 114.8; opp #10 of 32 vs WRs (1 = stingiest); team total 24.5; forecast rain 0.06 in",
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 82.1 vs line 101.5 | context: 8 other books say 51% at this number (Pinnacle 52%); last 3 avg 113.7, season 114.8; opp #10 of 32 vs WRs (1 = stingiest); team total 24.5; forecast rain 0.10 in",
    "bet": {
     "book": "DraftKings",
     "line": 101.5,
@@ -13409,10 +13409,10 @@
    "n_books": 8,
    "p_pin": 0.47513587454375505,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -13470,12 +13470,12 @@
    "n_books": 8,
    "p_pin": 0.476487257170395,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -13497,7 +13497,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 71.6 vs line 72.5 | context: 8 other books say 50% at this number (Pinnacle 48%); last 3 avg 81.7, season 85.7; opp #7 of 32 vs WRs (1 = stingiest); team total 24.0; forecast 26\u00b0F",
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 71.6 vs line 72.5 | context: 8 other books say 50% at this number (Pinnacle 48%); last 3 avg 81.7, season 85.7; opp #7 of 32 vs WRs (1 = stingiest); team total 24.0; forecast 27\u00b0F",
    "bet": {
     "book": "DraftKings",
     "line": 72.5,
@@ -13531,12 +13531,12 @@
    "n_books": 8,
    "p_pin": 0.48298587178373753,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -13558,7 +13558,7 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 24.9 vs line 31.5 | context: 8 other books say 48% at this number (Pinnacle 48%); last 3 avg 20.0, season 34.2; opp #28 of 32 vs TEs (1 = stingiest); team total 24.0; forecast 26\u00b0F",
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 24.9 vs line 31.5 | context: 8 other books say 48% at this number (Pinnacle 48%); last 3 avg 20.0, season 34.2; opp #28 of 32 vs TEs (1 = stingiest); team total 24.0; forecast 27\u00b0F",
    "bet": {
     "book": "FanDuel",
     "line": 32.5,
@@ -13714,12 +13714,12 @@
    "n_books": 9,
    "p_pin": 0.517269169230204,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -13741,7 +13741,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 20.0 vs line 20.5 | context: 9 other books say 51% at this number (Pinnacle 52%); last 3 avg 28.0, season 26.8; opp #10 of 32 vs WRs (1 = stingiest); team total 24.5; forecast rain 0.06 in",
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 20.0 vs line 20.5 | context: 9 other books say 51% at this number (Pinnacle 52%); last 3 avg 28.0, season 26.8; opp #10 of 32 vs WRs (1 = stingiest); team total 24.5; forecast rain 0.10 in",
    "bet": {
     "book": "DraftKings",
     "line": 20.5,
@@ -13897,7 +13897,7 @@
    "n_books": 8,
    "p_pin": 0.5167991567481071,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -14013,10 +14013,10 @@
    "n_books": 7,
    "p_pin": null,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -14251,12 +14251,12 @@
    "n_books": 8,
    "p_pin": 0.48221931248021227,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -14278,7 +14278,7 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 8.6 vs line 18.5 | context: 8 other books say 48% at this number (Pinnacle 48%); last 3 avg 7.0, season 19.0; opp #26 of 32 vs RBs (1 = stingiest); team total 24.0; forecast 26\u00b0F; listed Questionable",
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 8.6 vs line 18.5 | context: 8 other books say 48% at this number (Pinnacle 48%); last 3 avg 7.0, season 19.0; opp #26 of 32 vs RBs (1 = stingiest); team total 24.0; forecast 27\u00b0F; listed Questionable",
    "bet": {
     "book": "FanDuel",
     "line": 19.5,
@@ -14617,7 +14617,7 @@
    "n_books": 8,
    "p_pin": 0.515165018233875,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -14672,10 +14672,10 @@
    "n_books": 8,
    "p_pin": 0.47102728015784395,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -14788,12 +14788,12 @@
    "n_books": 9,
    "p_pin": 0.49004197093494223,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -14815,7 +14815,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 42.6 vs line 50.5 | context: 9 other books say 49% at this number (Pinnacle 49%); last 3 avg 47.0, season 51.6; opp #11 of 32 vs WRs (1 = stingiest); team total 26.5; forecast 26\u00b0F",
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 42.6 vs line 50.5 | context: 9 other books say 49% at this number (Pinnacle 49%); last 3 avg 47.0, season 51.6; opp #11 of 32 vs WRs (1 = stingiest); team total 26.5; forecast 27\u00b0F",
    "bet": {
     "book": "FanDuel",
     "line": 51.5,
@@ -14849,12 +14849,12 @@
    "n_books": 7,
    "p_pin": 0.5126539564703898,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -14876,7 +14876,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 4.0 vs line 4.5 | context: 7 other books say 50% at this number (Pinnacle 51%); last 3 avg 3.7, season 5.0; opp #14 of 32 vs WRs (1 = stingiest); team total 24.0; forecast 26\u00b0F",
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 4.0 vs line 4.5 | context: 7 other books say 50% at this number (Pinnacle 51%); last 3 avg 3.7, season 5.0; opp #14 of 32 vs WRs (1 = stingiest); team total 24.0; forecast 27\u00b0F",
    "bet": {
     "book": "DraftKings",
     "line": 4.5,
@@ -15215,7 +15215,7 @@
    "n_books": 8,
    "p_pin": 0.4636319845857418,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -15514,12 +15514,12 @@
    "n_books": 8,
    "p_pin": 0.5021058838394474,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -15541,7 +15541,7 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -114 (price says 50% under) \u00b7 our projection 28.6 vs line 38.5 | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 37.3, season 49.2; opp #2 of 32 vs TEs (1 = stingiest); team total 26.5; forecast 26\u00b0F",
+   "why": "DK -114 (price says 50% under) \u00b7 our projection 28.6 vs line 38.5 | context: 8 other books say 51% at this number (Pinnacle 50%); last 3 avg 37.3, season 49.2; opp #2 of 32 vs TEs (1 = stingiest); team total 26.5; forecast 27\u00b0F",
    "bet": {
     "book": "FanDuel",
     "line": 38.5,
@@ -15636,10 +15636,10 @@
    "n_books": 7,
    "p_pin": 0.48945992664108945,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.6,
+    "wind": 8.3,
     "rain": 0.0,
     "temp": 57.0,
     "windy": false,
@@ -15758,7 +15758,7 @@
    "n_books": 8,
    "p_pin": 0.5108873094905881,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -16112,12 +16112,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -16139,7 +16139,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 18.3 vs line 18.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 10.0, season 19.3; opp #10 of 32 vs WRs (1 = stingiest); team total 24.5; forecast rain 0.06 in",
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 18.3 vs line 18.5 | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 10.0, season 19.3; opp #10 of 32 vs WRs (1 = stingiest); team total 24.5; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 18.5,
@@ -16234,7 +16234,7 @@
    "n_books": 7,
    "p_pin": 0.51901703080759,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -16350,7 +16350,7 @@
    "n_books": 8,
    "p_pin": 0.5195413478113912,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -16655,12 +16655,12 @@
    "n_books": 7,
    "p_pin": 0.48378049487369973,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -16682,7 +16682,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -110 (price says 50% under) \u00b7 our projection 17.6 vs line 16.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 50% at this number (Pinnacle 48%); last 3 avg 34.7, season 23.2; opp #1 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -110 (price says 50% under) \u00b7 our projection 17.6 vs line 16.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 50% at this number (Pinnacle 48%); last 3 avg 34.7, season 23.2; opp #1 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 17.5,
@@ -16899,12 +16899,12 @@
    "n_books": 8,
    "p_pin": 0.5206721433248739,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -16926,7 +16926,7 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -110 (price says 49% under) \u00b7 our projection 45.6 vs line 44.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 52%); last 3 avg 40.7, season 58.1; opp #5 of 32 vs TEs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -110 (price says 49% under) \u00b7 our projection 45.6 vs line 44.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 52%); last 3 avg 40.7, season 58.1; opp #5 of 32 vs TEs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 45.5,
@@ -17143,7 +17143,7 @@
    "n_books": 8,
    "p_pin": 0.49797767351561234,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -17204,12 +17204,12 @@
    "n_books": 8,
    "p_pin": 0.4850900770970984,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -17231,7 +17231,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 38.9 vs line 31.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 49%); last 3 avg 63.0, season 44.9; opp #1 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 38.9 vs line 31.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 49%); last 3 avg 63.0, season 44.9; opp #1 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 32.5,
@@ -17265,7 +17265,7 @@
    "n_books": 7,
    "p_pin": 0.555522903427249,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -17381,7 +17381,7 @@
    "n_books": 7,
    "p_pin": 0.5199445750755795,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -17436,7 +17436,7 @@
    "n_books": 7,
    "p_pin": 0.5284396778366649,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:02Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -17552,12 +17552,12 @@
    "n_books": 7,
    "p_pin": 0.534318687993521,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -17579,7 +17579,7 @@
     "pos": "TE"
    },
    "tier": "B",
-   "why": "DK -134 (price says 54% under) \u00b7 our projection 3.0 vs line 3.5 | context: 7 other books say 54% at this number (Pinnacle 53%); last 3 avg 2.0, season 3.5; opp #22 of 32 vs TEs (1 = stingiest); team total 24.0; forecast 26\u00b0F",
+   "why": "DK -134 (price says 54% under) \u00b7 our projection 3.0 vs line 3.5 | context: 7 other books say 54% at this number (Pinnacle 53%); last 3 avg 2.0, season 3.5; opp #22 of 32 vs TEs (1 = stingiest); team total 24.0; forecast 27\u00b0F",
    "bet": {
     "book": "DraftKings",
     "line": 3.5,
@@ -18101,7 +18101,7 @@
    "n_books": 7,
    "p_pin": 0.5585303332383936,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -18162,12 +18162,12 @@
    "n_books": 7,
    "p_pin": 0.5471308734450537,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 4.5,
+    "wind": 4.0,
     "rain": 0.0,
-    "temp": 26.0,
+    "temp": 27.0,
     "windy": false,
     "wet": false,
     "freezing": true
@@ -18189,7 +18189,7 @@
     "pos": "TE"
    },
    "tier": "A",
-   "why": "DK -146 (price says 56% under) \u00b7 our projection 1.3 vs line 1.5 | context: 7 other books say 54% at this number (Pinnacle 55%); last 3 avg 1.0, season 1.4; opp #3 of 32 vs TEs (1 = stingiest); team total 26.5; forecast 26\u00b0F",
+   "why": "DK -146 (price says 56% under) \u00b7 our projection 1.3 vs line 1.5 | context: 7 other books say 54% at this number (Pinnacle 55%); last 3 avg 1.0, season 1.4; opp #3 of 32 vs TEs (1 = stingiest); team total 26.5; forecast 27\u00b0F",
    "bet": {
     "book": "FanDuel",
     "line": 1.5,
@@ -18284,12 +18284,12 @@
    "n_books": 7,
    "p_pin": 0.5509966371714666,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:04Z",
+    "fetched_at": "2026-12-13T18:00:02Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.5,
-    "rain": 0.06,
-    "temp": 48.0,
+    "wind": 5.8,
+    "rain": 0.1,
+    "temp": 46.0,
     "windy": false,
     "wet": true,
     "freezing": false
@@ -18311,7 +18311,7 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -139 (price says 55% under) \u00b7 our projection 2.5 vs line 2.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 54% at this number (Pinnacle 55%); last 3 avg 2.7, season 2.5; opp #2 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+   "why": "DK -139 (price says 55% under) \u00b7 our projection 2.5 vs line 2.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 54% at this number (Pinnacle 55%); last 3 avg 2.7, season 2.5; opp #2 of 32 vs WRs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
    "bet": {
     "book": "FanDuel",
     "line": 2.5,
@@ -18345,7 +18345,7 @@
    "n_books": 7,
    "p_pin": 0.5573641750553295,
    "wx": {
-    "fetched_at": "2026-12-13T17:00:03Z",
+    "fetched_at": "2026-12-13T18:00:01Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -18410,12 +18410,12 @@
      "n_books": 7,
      "p_pin": 0.5424146427314326,
      "wx": {
-      "fetched_at": "2026-12-13T17:00:04Z",
+      "fetched_at": "2026-12-13T18:00:02Z",
       "roof": "outdoors",
       "outdoor": true,
-      "wind": 6.5,
-      "rain": 0.06,
-      "temp": 48.0,
+      "wind": 5.8,
+      "rain": 0.1,
+      "temp": 46.0,
       "windy": false,
       "wet": true,
       "freezing": false
@@ -18437,7 +18437,7 @@
       "pos": "RB"
      },
      "tier": "A",
-     "why": "DK -143 (price says 56% under) \u00b7 our projection 1.4 vs line 1.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 54% at this number (Pinnacle 54%); last 3 avg 2.3, season 2.0; opp #23 of 32 vs RBs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+     "why": "DK -143 (price says 56% under) \u00b7 our projection 1.4 vs line 1.5 \u00b7 NYG a 9.5-pt underdog | context: 7 other books say 54% at this number (Pinnacle 54%); last 3 avg 2.3, season 2.0; opp #23 of 32 vs RBs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
      "bet": {
       "book": "FanDuel",
       "line": 1.5,
@@ -18721,12 +18721,12 @@
      "n_books": 8,
      "p_pin": 0.5021058838394474,
      "wx": {
-      "fetched_at": "2026-12-13T17:00:04Z",
+      "fetched_at": "2026-12-13T18:00:02Z",
       "roof": "outdoors",
       "outdoor": true,
-      "wind": 6.5,
-      "rain": 0.06,
-      "temp": 48.0,
+      "wind": 5.8,
+      "rain": 0.1,
+      "temp": 46.0,
       "windy": false,
       "wet": true,
       "freezing": false
@@ -18748,7 +18748,7 @@
       "pos": "QB"
      },
      "tier": "A",
-     "why": "DK -112 (price says 50% under) \u00b7 our projection 11.3 vs line 13.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 12.3, season 15.2; opp #16 of 32 vs QBs (1 = stingiest); team total 15.0; forecast rain 0.06 in",
+     "why": "DK -112 (price says 50% under) \u00b7 our projection 11.3 vs line 13.5 \u00b7 NYG a 9.5-pt underdog | context: 8 other books say 49% at this number (Pinnacle 50%); last 3 avg 12.3, season 15.2; opp #16 of 32 vs QBs (1 = stingiest); team total 15.0; forecast rain 0.10 in",
      "bet": {
       "book": "DraftKings",
       "line": 13.5,
@@ -18782,7 +18782,7 @@
      "n_books": 7,
      "p_pin": 0.4581151832460733,
      "wx": {
-      "fetched_at": "2026-12-13T17:00:03Z",
+      "fetched_at": "2026-12-13T18:00:01Z",
       "roof": "outdoors",
       "outdoor": true,
       "wind": 1.4,
@@ -18843,7 +18843,7 @@
      "n_books": 8,
      "p_pin": 0.48355346719521697,
      "wx": {
-      "fetched_at": "2026-12-13T17:00:02Z",
+      "fetched_at": "2026-12-13T18:00:01Z",
       "roof": "dome",
       "outdoor": false
      },
