@@ -17,7 +17,7 @@
    "pinnacle",
    "williamhill_us"
   ],
-  "weather_at": "Sun Dec 13, 1:00 PM ET",
+  "weather_at": "Sun Dec 13, 2:00 PM ET",
   "generated_at": "Sun Dec 13, 8:27 AM ET"
  },
  "rule": {
@@ -70,7 +70,7 @@
    "n_books": 7,
    "p_pin": 0.5424146427314326,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -101,8 +101,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 1.5,
-    "price": -136
-   }
+    "price": -136,
+    "result": "win"
+   },
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "DK Metcalf",
@@ -130,7 +133,7 @@
    "n_books": 8,
    "p_pin": 0.5591984138224048,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -161,8 +164,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 3.5,
-    "price": -130
-   }
+    "price": -130,
+    "result": "win"
+   },
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Germie Bernard",
@@ -190,7 +196,7 @@
    "n_books": 7,
    "p_pin": 0.5418848167539266,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -221,8 +227,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 2.5,
-    "price": -135
-   }
+    "price": -135,
+    "result": "loss"
+   },
+   "actual": 3.0,
+   "result": "loss"
   },
   {
    "player": "Calvin Ridley",
@@ -275,8 +284,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 1.5,
-    "price": -134
-   }
+    "price": -134,
+    "result": "win"
+   },
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Kaytron Allen",
@@ -335,8 +347,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 28.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 55.0,
+   "result": "loss"
   },
   {
    "player": "Isaiah Likely",
@@ -364,7 +379,7 @@
    "n_books": 7,
    "p_pin": 0.5432014773058607,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -395,8 +410,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 4.5,
-    "price": -121
-   }
+    "price": -121,
+    "result": "loss"
+   },
+   "actual": 7.0,
+   "result": "loss"
   },
   {
    "player": "Tyrone Tracy Jr.",
@@ -424,7 +442,7 @@
    "n_books": 5,
    "p_pin": null,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -455,8 +473,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 15.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 5.0,
+   "result": "win"
   },
   {
    "player": "Jaylen Wright",
@@ -515,8 +536,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 29.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 21.0,
+   "result": "win"
   },
   {
    "player": "J.J. McCarthy",
@@ -544,7 +568,7 @@
    "n_books": 8,
    "p_pin": 0.5021058838394474,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -575,8 +599,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 13.5,
-    "price": -112
-   }
+    "price": -112,
+    "result": "loss"
+   },
+   "actual": 35.0,
+   "result": "loss"
   },
   {
    "player": "Elic Ayomanor",
@@ -629,8 +656,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 2.5,
-    "price": -108
-   }
+    "price": -108,
+    "result": "loss"
+   },
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Malik Nabers",
@@ -658,7 +688,7 @@
    "n_books": 8,
    "p_pin": 0.5021058838394474,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -689,8 +719,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 62.5,
-    "price": -115
-   }
+    "price": -115,
+    "result": "loss"
+   },
+   "actual": 66.0,
+   "result": "loss"
   },
   {
    "player": "Darnell Mooney",
@@ -718,7 +751,7 @@
    "n_books": 7,
    "p_pin": 0.5199445750755795,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -749,8 +782,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 1.5,
-    "price": -115
-   }
+    "price": -115,
+    "result": "win"
+   },
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Cam Ward",
@@ -803,8 +839,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 16.5,
-    "price": -110
-   }
+    "price": -110,
+    "result": "loss"
+   },
+   "actual": 33.0,
+   "result": "loss"
   },
   {
    "player": "RJ Harvey",
@@ -863,8 +902,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 3.5,
-    "price": -147
-   }
+    "price": -147,
+    "result": "loss"
+   },
+   "actual": 7.0,
+   "result": "loss"
   },
   {
    "player": "Dawson Knox",
@@ -892,7 +934,7 @@
    "n_books": 7,
    "p_pin": 0.5471308734450537,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -923,8 +965,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 1.5,
-    "price": -122
-   }
+    "price": -122,
+    "result": "loss"
+   },
+   "actual": 2.0,
+   "result": "loss"
   },
   {
    "player": "Carnell Tate",
@@ -977,8 +1022,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 79.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 112.0,
+   "result": "loss"
   },
   {
    "player": "Elic Ayomanor",
@@ -1031,8 +1079,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 32.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 38.0,
+   "result": "loss"
   },
   {
    "player": "Xavier Restrepo",
@@ -1085,8 +1136,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 35.5,
-    "price": -112
-   }
+    "price": -112,
+    "result": "win"
+   },
+   "actual": 19.0,
+   "result": "win"
   },
   {
    "player": "Michael Pittman Jr.",
@@ -1114,7 +1168,7 @@
    "n_books": 7,
    "p_pin": 0.5573641750553295,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -1145,8 +1199,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 1.5,
-    "price": -145
-   }
+    "price": -145,
+    "result": "win"
+   },
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Marlin Klein",
@@ -1205,8 +1262,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 1.5,
-    "price": -142
-   }
+    "price": -142,
+    "result": "loss"
+   },
+   "actual": 2.0,
+   "result": "loss"
   },
   {
    "player": "Gunnar Helm",
@@ -1259,8 +1319,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 20.5,
-    "price": -110
-   }
+    "price": -110,
+    "result": "loss"
+   },
+   "actual": 63.0,
+   "result": "loss"
   },
   {
    "player": "DK Metcalf",
@@ -1288,7 +1351,7 @@
    "n_books": 9,
    "p_pin": 0.48658918544462354,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -1319,8 +1382,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 41.5,
-    "price": -114
-   }
+    "price": -114,
+    "result": "loss"
+   },
+   "actual": 91.0,
+   "result": "loss"
   },
   {
    "player": "Jaylen Warren",
@@ -1348,7 +1414,7 @@
    "n_books": 8,
    "p_pin": 0.4738819463977177,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -1379,8 +1445,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 17.5,
-    "price": -109
-   }
+    "price": -109,
+    "result": "loss"
+   },
+   "actual": 22.0,
+   "result": "loss"
   },
   {
    "player": "Tommy Tremble",
@@ -1439,8 +1508,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 2.5,
-    "price": -140
-   }
+    "price": -140,
+    "result": "loss"
+   },
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Tee Higgins",
@@ -1499,8 +1571,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 4.5,
-    "price": -125
-   }
+    "price": -125,
+    "result": "win"
+   },
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Jaylen Warren",
@@ -1528,7 +1603,7 @@
    "n_books": 7,
    "p_pin": 0.4581151832460733,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -1559,8 +1634,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 2.5,
-    "price": -106
-   }
+    "price": -106,
+    "result": "loss"
+   },
+   "actual": 3.0,
+   "result": "loss"
   },
   {
    "player": "Tony Pollard",
@@ -1613,8 +1691,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 17.5,
-    "price": -107
-   }
+    "price": -107,
+    "result": "win"
+   },
+   "actual": 16.0,
+   "result": "win"
   },
   {
    "player": "Tyler Warren",
@@ -1673,8 +1754,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 4.5,
-    "price": -138
-   }
+    "price": -138,
+    "result": "win"
+   },
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Daniel Bellinger",
@@ -1727,8 +1811,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 1.5,
-    "price": -107
-   }
+    "price": -107,
+    "result": "win"
+   },
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Braelon Allen",
@@ -1787,8 +1874,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 1.5,
-    "price": -137
-   }
+    "price": -137,
+    "result": "win"
+   },
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Malachi Fields",
@@ -1816,7 +1906,7 @@
    "n_books": 7,
    "p_pin": 0.5509966371714666,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -1847,8 +1937,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 2.5,
-    "price": -136
-   }
+    "price": -136,
+    "result": "win"
+   },
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Marvin Harrison Jr.",
@@ -1907,8 +2000,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 2.5,
-    "price": -130
-   }
+    "price": -130,
+    "result": "loss"
+   },
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Chris Godwin",
@@ -1967,8 +2063,10 @@
    "bet": {
     "book": "FanDuel",
     "line": 2.5,
-    "price": -130
-   }
+    "price": -130,
+    "result": "void"
+   },
+   "result": "void"
   },
   {
    "player": "Breece Hall",
@@ -2027,8 +2125,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 2.5,
-    "price": -135
-   }
+    "price": -135,
+    "result": "loss"
+   },
+   "actual": 3.0,
+   "result": "loss"
   },
   {
    "player": "Pat Freiermuth",
@@ -2056,7 +2157,7 @@
    "n_books": 7,
    "p_pin": 0.5585303332383936,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -2087,8 +2188,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 2.5,
-    "price": -137
-   }
+    "price": -137,
+    "result": "loss"
+   },
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Tucker Kraft",
@@ -2116,7 +2220,7 @@
    "n_books": 7,
    "p_pin": 0.534318687993521,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -2147,8 +2251,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 3.5,
-    "price": -134
-   }
+    "price": -134,
+    "result": "loss"
+   },
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Ashton Jeanty",
@@ -2176,7 +2283,7 @@
    "n_books": 7,
    "p_pin": 0.5284396778366649,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -2201,8 +2308,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 3.5,
-    "price": -131
-   }
+    "price": -131,
+    "result": "loss"
+   },
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Chris Olave",
@@ -2261,8 +2371,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 5.5,
-    "price": -131
-   }
+    "price": -131,
+    "result": "loss"
+   },
+   "actual": 7.0,
+   "result": "loss"
   },
   {
    "player": "Tre Tucker",
@@ -2290,7 +2403,7 @@
    "n_books": 7,
    "p_pin": 0.5199445750755795,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -2315,8 +2428,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 2.5,
-    "price": -125
-   }
+    "price": -125,
+    "result": "loss"
+   },
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Noah Fant",
@@ -2375,8 +2491,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 1.5,
-    "price": -122
-   }
+    "price": -122,
+    "result": "win"
+   },
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Sean Tucker",
@@ -2435,8 +2554,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 8.5,
-    "price": -123
-   }
+    "price": -123,
+    "result": "loss"
+   },
+   "actual": 24.0,
+   "result": "loss"
   },
   {
    "player": "Bo Nix",
@@ -2495,8 +2617,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 9.5,
-    "price": -120
-   }
+    "price": -120,
+    "result": "win"
+   },
+   "actual": 6.0,
+   "result": "win"
   },
   {
    "player": "David Njoku",
@@ -2524,7 +2649,7 @@
    "n_books": 7,
    "p_pin": 0.555522903427249,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -2549,8 +2674,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 2.5,
-    "price": -124
-   }
+    "price": -124,
+    "result": "win"
+   },
+   "actual": 2.0,
+   "result": "win"
   },
   {
    "player": "Zachariah Branch",
@@ -2609,8 +2737,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 1.5,
-    "price": -122
-   }
+    "price": -122,
+    "result": "loss"
+   },
+   "actual": 3.0,
+   "result": "loss"
   },
   {
    "player": "Fernando Mendoza",
@@ -2638,7 +2769,7 @@
    "n_books": 7,
    "p_pin": 0.5175993554826387,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -2663,8 +2794,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 18.5,
-    "price": -117
-   }
+    "price": -117,
+    "result": "loss"
+   },
+   "actual": 19.0,
+   "result": "loss"
   },
   {
    "player": "Jawhar Jordan",
@@ -2723,8 +2857,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 22.5,
-    "price": -117
-   }
+    "price": -117,
+    "result": "loss"
+   },
+   "actual": 29.0,
+   "result": "loss"
   },
   {
    "player": "Jayden Daniels",
@@ -2783,8 +2920,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 28.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 75.0,
+   "result": "loss"
   },
   {
    "player": "Bryce Young",
@@ -2843,8 +2983,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 2.5,
-    "price": -116
-   }
+    "price": -116,
+    "result": "win"
+   },
+   "actual": -3.0,
+   "result": "win"
   },
   {
    "player": "Cam Skattebo",
@@ -2872,7 +3015,7 @@
    "n_books": 8,
    "p_pin": 0.49324397234732975,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -2903,8 +3046,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 34.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 45.0,
+   "result": "loss"
   },
   {
    "player": "Joe Burrow",
@@ -2963,8 +3109,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 8.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 20.0,
+   "result": "loss"
   },
   {
    "player": "Geno Smith",
@@ -3023,8 +3172,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 4.5,
-    "price": -115
-   }
+    "price": -115,
+    "result": "loss"
+   },
+   "actual": 26.0,
+   "result": "loss"
   },
   {
    "player": "Chase Brown",
@@ -3083,8 +3235,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 3.5,
-    "price": -119
-   }
+    "price": -119,
+    "result": "loss"
+   },
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Patrick Mahomes",
@@ -3143,8 +3298,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 13.5,
-    "price": -114
-   }
+    "price": -114,
+    "result": "loss"
+   },
+   "actual": 22.0,
+   "result": "loss"
   },
   {
    "player": "Caleb Williams",
@@ -3203,8 +3361,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 12.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 20.0,
+   "result": "loss"
   },
   {
    "player": "Mike Washington Jr.",
@@ -3232,7 +3393,7 @@
    "n_books": 8,
    "p_pin": 0.4844047834500299,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -3257,8 +3418,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 30.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 58.0,
+   "result": "loss"
   },
   {
    "player": "Jacory Croskey-Merritt",
@@ -3317,8 +3481,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 48.5,
-    "price": -114
-   }
+    "price": -114,
+    "result": "loss"
+   },
+   "actual": 130.0,
+   "result": "loss"
   },
   {
    "player": "Chase Brown",
@@ -3377,8 +3544,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 29.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 80.0,
+   "result": "loss"
   },
   {
    "player": "Salvon Ahmed",
@@ -3437,8 +3607,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 27.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player": "Breece Hall",
@@ -3497,8 +3670,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 48.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 41.0,
+   "result": "win"
   },
   {
    "player": "Travis Etienne Jr.",
@@ -3557,8 +3733,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 49.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 22.0,
+   "result": "win"
   },
   {
    "player": "Shedeur Sanders",
@@ -3617,8 +3796,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 29.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 23.0,
+   "result": "win"
   },
   {
    "player": "Jordyn Tyson",
@@ -3677,8 +3859,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 3.5,
-    "price": -117
-   }
+    "price": -117,
+    "result": "win"
+   },
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Ashton Jeanty",
@@ -3706,7 +3891,7 @@
    "n_books": 8,
    "p_pin": 0.5157254313631818,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -3731,8 +3916,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 43.5,
-    "price": -112
-   }
+    "price": -112,
+    "result": "loss"
+   },
+   "actual": 54.0,
+   "result": "loss"
   },
   {
    "player": "Brock Purdy",
@@ -3760,7 +3948,7 @@
    "n_books": 8,
    "p_pin": 0.5135982905436541,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -3791,8 +3979,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 17.5,
-    "price": -112
-   }
+    "price": -112,
+    "result": "loss"
+   },
+   "actual": 28.0,
+   "result": "loss"
   },
   {
    "player": "Raheim Sanders",
@@ -3851,8 +4042,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 32.5,
-    "price": -112
-   }
+    "price": -112,
+    "result": "loss"
+   },
+   "actual": 107.0,
+   "result": "loss"
   },
   {
    "player": "Zavion Thomas",
@@ -3911,8 +4105,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 17.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Evan Engram",
@@ -3971,8 +4168,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 19.5,
-    "price": -116
-   }
+    "price": -116,
+    "result": "loss"
+   },
+   "actual": 27.0,
+   "result": "loss"
   },
   {
    "player": "Justice Hill",
@@ -4031,8 +4231,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 17.5,
-    "price": -116
-   }
+    "price": -116,
+    "result": "win"
+   },
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player": "Joe Milton",
@@ -4091,8 +4294,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 19.5,
-    "price": -111
-   }
+    "price": -111,
+    "result": "win"
+   },
+   "actual": 12.0,
+   "result": "win"
   },
   {
    "player": "Kaelon Black",
@@ -4120,7 +4326,7 @@
    "n_books": 7,
    "p_pin": null,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -4151,8 +4357,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 21.5,
-    "price": -111
-   }
+    "price": -111,
+    "result": "loss"
+   },
+   "actual": 54.0,
+   "result": "loss"
   },
   {
    "player": "Justice Hill",
@@ -4211,8 +4420,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 20.5,
-    "price": -111
-   }
+    "price": -111,
+    "result": "loss"
+   },
+   "actual": 84.0,
+   "result": "loss"
   },
   {
    "player": "Garrett Wilson",
@@ -4271,8 +4483,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 4.5,
-    "price": -114
-   }
+    "price": -114,
+    "result": "loss"
+   },
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Tre Tucker",
@@ -4300,7 +4515,7 @@
    "n_books": 8,
    "p_pin": 0.5108873094905881,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -4325,8 +4540,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 30.5,
-    "price": -115
-   }
+    "price": -115,
+    "result": "loss"
+   },
+   "actual": 87.0,
+   "result": "loss"
   },
   {
    "player": "Breece Hall",
@@ -4385,8 +4603,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 16.5,
-    "price": -115
-   }
+    "price": -115,
+    "result": "win"
+   },
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player": "Treylon Burks",
@@ -4445,8 +4666,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 33.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Marvin Harrison Jr.",
@@ -4505,8 +4729,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 28.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 38.0,
+   "result": "loss"
   },
   {
    "player": "Sam LaPorta",
@@ -4559,8 +4786,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 42.5,
-    "price": -115
-   }
+    "price": -115,
+    "result": "win"
+   },
+   "actual": 28.0,
+   "result": "win"
   },
   {
    "player": "Ted Hurst III",
@@ -4619,8 +4849,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 31.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 75.0,
+   "result": "loss"
   },
   {
    "player": "Rashid Shaheed",
@@ -4648,7 +4881,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -4679,8 +4912,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 18.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 17.0,
+   "result": "win"
   },
   {
    "player": "Bijan Robinson",
@@ -4739,8 +4975,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 30.5,
-    "price": -115
-   }
+    "price": -115,
+    "result": "win"
+   },
+   "actual": 23.0,
+   "result": "win"
   },
   {
    "player": "Emeka Egbuka",
@@ -4799,8 +5038,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 46.5,
-    "price": -115
-   }
+    "price": -115,
+    "result": "win"
+   },
+   "actual": 39.0,
+   "result": "win"
   },
   {
    "player": "Ja'Marr Chase",
@@ -4859,8 +5101,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 86.5,
-    "price": -114
-   }
+    "price": -114,
+    "result": "win"
+   },
+   "actual": 80.0,
+   "result": "win"
   },
   {
    "player": "Josh Downs",
@@ -4919,8 +5164,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 50.5,
-    "price": -114
-   }
+    "price": -114,
+    "result": "win"
+   },
+   "actual": 17.0,
+   "result": "win"
   },
   {
    "player": "Rashee Rice",
@@ -4979,8 +5227,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 44.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 25.0,
+   "result": "win"
   },
   {
    "player": "Tyler Warren",
@@ -5039,8 +5290,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 38.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 34.0,
+   "result": "win"
   },
   {
    "player": "Darius Cooper",
@@ -5099,8 +5353,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 27.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 2.0,
+   "result": "win"
   },
   {
    "player": "Ladd McConkey",
@@ -5128,7 +5385,7 @@
    "n_books": 8,
    "p_pin": 0.4636319845857418,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -5153,8 +5410,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 56.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 60.0,
+   "result": "loss"
   },
   {
    "player": "Nico Collins",
@@ -5213,8 +5473,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 62.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 83.0,
+   "result": "loss"
   },
   {
    "player": "Chig Okonkwo",
@@ -5273,8 +5536,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 40.5,
-    "price": -114
-   }
+    "price": -114,
+    "result": "win"
+   },
+   "actual": 12.0,
+   "result": "win"
   },
   {
    "player": "Tank Dell",
@@ -5333,8 +5599,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 33.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 30.0,
+   "result": "win"
   },
   {
    "player": "Cade Otton",
@@ -5393,8 +5662,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 26.5,
-    "price": -114
-   }
+    "price": -114,
+    "result": "loss"
+   },
+   "actual": 65.0,
+   "result": "loss"
   },
   {
    "player": "Dalton Kincaid",
@@ -5422,7 +5694,7 @@
    "n_books": 8,
    "p_pin": 0.5021058838394474,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -5453,8 +5725,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 38.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 38.0,
+   "result": "win"
   },
   {
    "player": "Ladd McConkey",
@@ -5482,7 +5757,7 @@
    "n_books": 7,
    "p_pin": 0.51901703080759,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -5507,8 +5782,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 4.5,
-    "price": -114
-   }
+    "price": -114,
+    "result": "loss"
+   },
+   "actual": 6.0,
+   "result": "loss"
   },
   {
    "player": "Dylan Sampson",
@@ -5567,8 +5845,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 20.5,
-    "price": -114
-   }
+    "price": -114,
+    "result": "loss"
+   },
+   "actual": 56.0,
+   "result": "loss"
   },
   {
    "player": "Caleb Douglas",
@@ -5627,8 +5908,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 48.5,
-    "price": -115
-   }
+    "price": -115,
+    "result": "win"
+   },
+   "actual": 34.0,
+   "result": "win"
   },
   {
    "player": "Pat Freiermuth",
@@ -5656,7 +5940,7 @@
    "n_books": 8,
    "p_pin": 0.49797767351561234,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -5687,8 +5971,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 20.5,
-    "price": -114
-   }
+    "price": -114,
+    "result": "loss"
+   },
+   "actual": 52.0,
+   "result": "loss"
   },
   {
    "player": "Malachi Fields",
@@ -5716,7 +6003,7 @@
    "n_books": 8,
    "p_pin": 0.4850900770970984,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -5747,8 +6034,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 32.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Samaje Perine",
@@ -5807,8 +6097,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 29.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 14.0,
+   "result": "win"
   },
   {
    "player": "Chase Brown",
@@ -5867,8 +6160,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 21.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 30.0,
+   "result": "loss"
   },
   {
    "player": "Mike Gesicki",
@@ -5927,8 +6223,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 18.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 39.0,
+   "result": "loss"
   },
   {
    "player": "Emmett Johnson",
@@ -5987,8 +6286,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 17.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Kenneth Walker III",
@@ -6047,8 +6349,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 17.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 16.0,
+   "result": "win"
   },
   {
    "player": "Kalif Raymond",
@@ -6107,8 +6412,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 20.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 55.0,
+   "result": "loss"
   },
   {
    "player": "David Njoku",
@@ -6136,7 +6444,7 @@
    "n_books": 8,
    "p_pin": 0.515165018233875,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -6161,8 +6469,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 20.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 24.0,
+   "result": "loss"
   },
   {
    "player": "Tyler Higbee",
@@ -6190,7 +6501,7 @@
    "n_books": 8,
    "p_pin": 0.47102728015784395,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -6221,8 +6532,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 28.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 37.0,
+   "result": "loss"
   },
   {
    "player": "Jameson Williams",
@@ -6275,8 +6589,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 61.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 132.0,
+   "result": "loss"
   },
   {
    "player": "DJ Moore",
@@ -6304,7 +6621,7 @@
    "n_books": 9,
    "p_pin": 0.49004197093494223,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -6335,8 +6652,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 51.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 98.0,
+   "result": "loss"
   },
   {
    "player": "Nicholas Singleton",
@@ -6389,8 +6709,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 4.5,
-    "price": -110
-   }
+    "price": -110,
+    "result": "win"
+   },
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Konata Mumpfield",
@@ -6418,7 +6741,7 @@
    "n_books": 7,
    "p_pin": 0.48945992664108945,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -6449,8 +6772,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 3.5,
-    "price": -104
-   }
+    "price": -104,
+    "result": "loss"
+   },
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Kyle Pitts",
@@ -6509,8 +6835,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 2.5,
-    "price": -102
-   }
+    "price": -102,
+    "result": "loss"
+   },
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Justin Herbert",
@@ -6538,7 +6867,7 @@
    "n_books": 8,
    "p_pin": 0.48355346719521697,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -6563,8 +6892,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 25.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 57.0,
+   "result": "loss"
   },
   {
    "player": "Baker Mayfield",
@@ -6623,8 +6955,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 15.5,
-    "price": -108
-   }
+    "price": -108,
+    "result": "win"
+   },
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Josh Allen",
@@ -6652,7 +6987,7 @@
    "n_books": 8,
    "p_pin": 0.4978941161605526,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -6683,8 +7018,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 31.5,
-    "price": -108
-   }
+    "price": -108,
+    "result": "loss"
+   },
+   "actual": 49.0,
+   "result": "loss"
   },
   {
    "player": "Travis Kelce",
@@ -6743,8 +7081,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 48.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 100.0,
+   "result": "loss"
   },
   {
    "player": "Anthony Gould",
@@ -6803,8 +7144,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 19.5,
-    "price": -112
-   }
+    "price": -112,
+    "result": "loss"
+   },
+   "actual": 24.0,
+   "result": "loss"
   },
   {
    "player": "Brock Bowers",
@@ -6832,7 +7176,7 @@
    "n_books": 8,
    "p_pin": 0.5167991567481071,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -6857,8 +7201,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 65.5,
-    "price": -112
-   }
+    "price": -112,
+    "result": "win"
+   },
+   "actual": 55.0,
+   "result": "win"
   },
   {
    "player": "Dyami Brown",
@@ -6917,8 +7264,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 18.5,
-    "price": -112
-   }
+    "price": -112,
+    "result": "win"
+   },
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Deebo Samuel",
@@ -6946,7 +7296,7 @@
    "n_books": 7,
    "p_pin": null,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -6977,8 +7327,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 29.5,
-    "price": -112
-   }
+    "price": -112,
+    "result": "loss"
+   },
+   "actual": 80.0,
+   "result": "loss"
   },
   {
    "player": "Amon-Ra St. Brown",
@@ -7031,8 +7384,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 84.5,
-    "price": -112
-   }
+    "price": -112,
+    "result": "loss"
+   },
+   "actual": 92.0,
+   "result": "loss"
   },
   {
    "player": "Zay Flowers",
@@ -7091,8 +7447,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 82.5,
-    "price": -112
-   }
+    "price": -112,
+    "result": "loss"
+   },
+   "actual": 104.0,
+   "result": "loss"
   },
   {
    "player": "Bucky Irving",
@@ -7151,8 +7510,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 19.5,
-    "price": -112
-   }
+    "price": -112,
+    "result": "win"
+   },
+   "actual": 10.0,
+   "result": "win"
   },
   {
    "player": "Josh Jacobs",
@@ -7180,7 +7542,7 @@
    "n_books": 8,
    "p_pin": 0.48221931248021227,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -7211,8 +7573,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 19.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player": "Christian Watson",
@@ -7240,7 +7605,7 @@
    "n_books": 7,
    "p_pin": 0.5126539564703898,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -7271,8 +7636,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 4.5,
-    "price": -112
-   }
+    "price": -112,
+    "result": "loss"
+   },
+   "actual": 6.0,
+   "result": "loss"
   },
   {
    "player": "Makai Lemon",
@@ -7331,8 +7699,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 37.5,
-    "price": -111
-   }
+    "price": -111,
+    "result": "loss"
+   },
+   "actual": 47.0,
+   "result": "loss"
   },
   {
    "player": "Laquon Treadwell",
@@ -7391,8 +7762,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 19.5,
-    "price": -111
-   }
+    "price": -111,
+    "result": "loss"
+   },
+   "actual": 56.0,
+   "result": "loss"
   },
   {
    "player": "RJ Harvey",
@@ -7451,8 +7825,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 24.5,
-    "price": -111
-   }
+    "price": -111,
+    "result": "loss"
+   },
+   "actual": 66.0,
+   "result": "loss"
   },
   {
    "player": "Stefon Diggs",
@@ -7511,8 +7888,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 50.5,
-    "price": -111
-   }
+    "price": -111,
+    "result": "win"
+   },
+   "actual": 48.0,
+   "result": "win"
   },
   {
    "player": "Konata Mumpfield",
@@ -7540,7 +7920,7 @@
    "n_books": 8,
    "p_pin": 0.47513587454375505,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -7571,8 +7951,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 49.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 47.0,
+   "result": "win"
   },
   {
    "player": "Matthew Golden",
@@ -7600,7 +7983,7 @@
    "n_books": 8,
    "p_pin": 0.476487257170395,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -7631,8 +8014,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 72.5,
-    "price": -111
-   }
+    "price": -111,
+    "result": "loss"
+   },
+   "actual": 94.0,
+   "result": "loss"
   },
   {
    "player": "Tucker Kraft",
@@ -7660,7 +8046,7 @@
    "n_books": 8,
    "p_pin": 0.48298587178373753,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -7691,8 +8077,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 32.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 47.0,
+   "result": "loss"
   },
   {
    "player": "Tetairoa McMillan",
@@ -7751,8 +8140,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 68.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 71.0,
+   "result": "loss"
   },
   {
    "player": "Chris Olave",
@@ -7811,8 +8203,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 63.5,
-    "price": -111
-   }
+    "price": -111,
+    "result": "loss"
+   },
+   "actual": 146.0,
+   "result": "loss"
   },
   {
    "player": "Cooper Kupp",
@@ -7840,7 +8235,7 @@
    "n_books": 9,
    "p_pin": 0.517269169230204,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -7871,8 +8266,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 20.5,
-    "price": -111
-   }
+    "price": -111,
+    "result": "win"
+   },
+   "actual": 2.0,
+   "result": "win"
   },
   {
    "player": "Tee Higgins",
@@ -7931,8 +8329,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 61.5,
-    "price": -110
-   }
+    "price": -110,
+    "result": "win"
+   },
+   "actual": 46.0,
+   "result": "win"
   },
   {
    "player": "Luther Burden III",
@@ -7991,8 +8392,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 56.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 61.0,
+   "result": "loss"
   },
   {
    "player": "Xavier Hutchinson",
@@ -8051,8 +8455,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 32.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 47.0,
+   "result": "loss"
   },
   {
    "player": "Mike Evans",
@@ -8080,7 +8487,7 @@
    "n_books": 8,
    "p_pin": 0.49261422472584826,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -8111,8 +8518,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 55.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 18.0,
+   "result": "win"
   },
   {
    "player": "Colby Parkinson",
@@ -8140,7 +8550,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -8171,8 +8581,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 21.5,
-    "price": -110
-   }
+    "price": -110,
+    "result": "loss"
+   },
+   "actual": 43.0,
+   "result": "loss"
   },
   {
    "player": "Mark Andrews",
@@ -8231,8 +8644,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 25.5,
-    "price": -110
-   }
+    "price": -110,
+    "result": "win"
+   },
+   "actual": 19.0,
+   "result": "win"
   },
   {
    "player": "Christian Watson",
@@ -8260,7 +8676,7 @@
    "n_books": 8,
    "p_pin": 0.4825870568327771,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -8291,8 +8707,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 73.5,
-    "price": -110
-   }
+    "price": -110,
+    "result": "win"
+   },
+   "actual": 48.0,
+   "result": "win"
   },
   {
    "player": "Jalen Coker",
@@ -8351,8 +8770,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 50.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 90.0,
+   "result": "loss"
   },
   {
    "player": "Jaxon Smith-Njigba",
@@ -8380,7 +8802,7 @@
    "n_books": 8,
    "p_pin": 0.5201555531022984,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -8411,8 +8833,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 101.5,
-    "price": -110
-   }
+    "price": -110,
+    "result": "loss"
+   },
+   "actual": 171.0,
+   "result": "loss"
   },
   {
    "player": "Kyle Pitts",
@@ -8471,8 +8896,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 21.5,
-    "price": -110
-   }
+    "price": -110,
+    "result": "loss"
+   },
+   "actual": 28.0,
+   "result": "loss"
   },
   {
    "player": "Greg Dulcich",
@@ -8531,8 +8959,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 25.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 34.0,
+   "result": "loss"
   },
   {
    "player": "Ja'Kobi Lane",
@@ -8591,8 +9022,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 24.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 80.0,
+   "result": "loss"
   },
   {
    "player": "Chuba Hubbard",
@@ -8651,8 +9085,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 21.5,
-    "price": -109
-   }
+    "price": -109,
+    "result": "win"
+   },
+   "actual": 21.0,
+   "result": "win"
   },
   {
    "player": "Darren Waller",
@@ -8711,8 +9148,10 @@
    "bet": {
     "book": "FanDuel",
     "line": 22.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "void"
+   },
+   "result": "void"
   },
   {
    "player": "Tommy Tremble",
@@ -8771,8 +9210,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 21.5,
-    "price": -109
-   }
+    "price": -109,
+    "result": "loss"
+   },
+   "actual": 87.0,
+   "result": "loss"
   },
   {
    "player": "Darnell Mooney",
@@ -8800,7 +9242,7 @@
    "n_books": 7,
    "p_pin": 0.48378049487369973,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -8831,8 +9273,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 17.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "win"
+   },
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Dalton Schultz",
@@ -8891,8 +9336,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 20.5,
-    "price": -108
-   }
+    "price": -108,
+    "result": "loss"
+   },
+   "actual": 31.0,
+   "result": "loss"
   },
   {
    "player": "Isaiah Likely",
@@ -8920,7 +9368,7 @@
    "n_books": 8,
    "p_pin": 0.5206721433248739,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -8951,8 +9399,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 45.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 66.0,
+   "result": "loss"
   },
   {
    "player": "Chris Bell",
@@ -9011,8 +9462,11 @@
    "bet": {
     "book": "FanDuel",
     "line": 18.5,
-    "price": -113
-   }
+    "price": -113,
+    "result": "loss"
+   },
+   "actual": 36.0,
+   "result": "loss"
   },
   {
    "player": "Germie Bernard",
@@ -9040,7 +9494,7 @@
    "n_books": 8,
    "p_pin": 0.5195413478113912,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -9071,8 +9525,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 19.5,
-    "price": -109
-   }
+    "price": -109,
+    "result": "loss"
+   },
+   "actual": 26.0,
+   "result": "loss"
   },
   {
    "player": "Kyren Williams",
@@ -9100,7 +9557,7 @@
    "n_books": 8,
    "p_pin": 0.5162195051263003,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -9131,8 +9588,11 @@
    "bet": {
     "book": "DraftKings",
     "line": 16.5,
-    "price": -107
-   }
+    "price": -107,
+    "result": "win"
+   },
+   "actual": 0.0,
+   "result": "win"
   }
  ],
  "pool": [
@@ -9278,7 +9738,7 @@
    "n_books": 8,
    "p_pin": 0.5021058838394474,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -9339,7 +9799,7 @@
    "n_books": 5,
    "p_pin": null,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -9571,7 +10031,7 @@
    "n_books": 7,
    "p_pin": 0.4581151832460733,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -9632,7 +10092,7 @@
    "n_books": 9,
    "p_pin": 0.48658918544462354,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -9693,7 +10153,7 @@
    "n_books": 8,
    "p_pin": 0.4738819463977177,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -9974,7 +10434,7 @@
    "n_books": 8,
    "p_pin": 0.5021058838394474,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -10035,7 +10495,7 @@
    "n_books": 7,
    "p_pin": 0.5199445750755795,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -10151,7 +10611,7 @@
    "n_books": 7,
    "p_pin": 0.5432014773058607,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -10267,7 +10727,7 @@
    "n_books": 7,
    "p_pin": 0.5418848167539266,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -10328,7 +10788,7 @@
    "n_books": 8,
    "p_pin": 0.5591984138224048,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -10389,7 +10849,7 @@
    "n_books": 7,
    "p_pin": 0.5424146427314326,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -10450,7 +10910,7 @@
    "n_books": 8,
    "p_pin": 0.48355346719521697,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -10566,7 +11026,7 @@
    "n_books": 8,
    "p_pin": 0.4978941161605526,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -10749,7 +11209,7 @@
    "n_books": 7,
    "p_pin": null,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -10871,7 +11331,7 @@
    "n_books": 8,
    "p_pin": 0.5157254313631818,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -10926,7 +11386,7 @@
    "n_books": 8,
    "p_pin": 0.5135982905436541,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -11475,7 +11935,7 @@
    "n_books": 8,
    "p_pin": 0.4844047834500299,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -11890,7 +12350,7 @@
    "n_books": 7,
    "p_pin": 0.5175993554826387,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -12067,7 +12527,7 @@
    "n_books": 8,
    "p_pin": 0.49324397234732975,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -12128,7 +12588,7 @@
    "n_books": 8,
    "p_pin": 0.5162195051263003,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -12738,7 +13198,7 @@
    "n_books": 8,
    "p_pin": 0.49261422472584826,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -12799,7 +13259,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -12921,7 +13381,7 @@
    "n_books": 8,
    "p_pin": 0.4825870568327771,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -13043,7 +13503,7 @@
    "n_books": 8,
    "p_pin": 0.5201555531022984,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -13409,7 +13869,7 @@
    "n_books": 8,
    "p_pin": 0.47513587454375505,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -13470,7 +13930,7 @@
    "n_books": 8,
    "p_pin": 0.476487257170395,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -13531,7 +13991,7 @@
    "n_books": 8,
    "p_pin": 0.48298587178373753,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -13714,7 +14174,7 @@
    "n_books": 9,
    "p_pin": 0.517269169230204,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -13897,7 +14357,7 @@
    "n_books": 8,
    "p_pin": 0.5167991567481071,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -14013,7 +14473,7 @@
    "n_books": 7,
    "p_pin": null,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -14251,7 +14711,7 @@
    "n_books": 8,
    "p_pin": 0.48221931248021227,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -14617,7 +15077,7 @@
    "n_books": 8,
    "p_pin": 0.515165018233875,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -14672,7 +15132,7 @@
    "n_books": 8,
    "p_pin": 0.47102728015784395,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -14788,7 +15248,7 @@
    "n_books": 9,
    "p_pin": 0.49004197093494223,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -14849,7 +15309,7 @@
    "n_books": 7,
    "p_pin": 0.5126539564703898,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -15215,7 +15675,7 @@
    "n_books": 8,
    "p_pin": 0.4636319845857418,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -15514,7 +15974,7 @@
    "n_books": 8,
    "p_pin": 0.5021058838394474,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -15636,7 +16096,7 @@
    "n_books": 7,
    "p_pin": 0.48945992664108945,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 8.3,
@@ -15758,7 +16218,7 @@
    "n_books": 8,
    "p_pin": 0.5108873094905881,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -16112,7 +16572,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -16234,7 +16694,7 @@
    "n_books": 7,
    "p_pin": 0.51901703080759,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -16350,7 +16810,7 @@
    "n_books": 8,
    "p_pin": 0.5195413478113912,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -16655,7 +17115,7 @@
    "n_books": 7,
    "p_pin": 0.48378049487369973,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -16899,7 +17359,7 @@
    "n_books": 8,
    "p_pin": 0.5206721433248739,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -17143,7 +17603,7 @@
    "n_books": 8,
    "p_pin": 0.49797767351561234,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -17204,7 +17664,7 @@
    "n_books": 8,
    "p_pin": 0.4850900770970984,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -17265,7 +17725,7 @@
    "n_books": 7,
    "p_pin": 0.555522903427249,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -17381,7 +17841,7 @@
    "n_books": 7,
    "p_pin": 0.5199445750755795,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -17436,7 +17896,7 @@
    "n_books": 7,
    "p_pin": 0.5284396778366649,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -17552,7 +18012,7 @@
    "n_books": 7,
    "p_pin": 0.534318687993521,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -18101,7 +18561,7 @@
    "n_books": 7,
    "p_pin": 0.5585303332383936,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -18162,7 +18622,7 @@
    "n_books": 7,
    "p_pin": 0.5471308734450537,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 4.0,
@@ -18284,7 +18744,7 @@
    "n_books": 7,
    "p_pin": 0.5509966371714666,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:02Z",
+    "fetched_at": "2026-12-13T19:00:07Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 5.8,
@@ -18345,7 +18805,7 @@
    "n_books": 7,
    "p_pin": 0.5573641750553295,
    "wx": {
-    "fetched_at": "2026-12-13T18:00:01Z",
+    "fetched_at": "2026-12-13T19:00:06Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 1.4,
@@ -18410,7 +18870,7 @@
      "n_books": 7,
      "p_pin": 0.5424146427314326,
      "wx": {
-      "fetched_at": "2026-12-13T18:00:02Z",
+      "fetched_at": "2026-12-13T19:00:07Z",
       "roof": "outdoors",
       "outdoor": true,
       "wind": 5.8,
@@ -18450,7 +18910,8 @@
    "american": -143,
    "p_model": 0.6608948602149886,
    "p_implied": 0.5884773662551441,
-   "ev": 0.12305909812756788
+   "ev": 0.12305909812756788,
+   "result": "win"
   },
   "p300": {
    "legs": [
@@ -18575,7 +19036,8 @@
    "american": 261,
    "p_model": 0.3828476351306775,
    "p_implied": 0.27672955974842767,
-   "ev": 0.38347213604040276
+   "ev": 0.38347213604040276,
+   "result": "loss"
   },
   "p5000": {
    "legs": [
@@ -18721,7 +19183,7 @@
      "n_books": 8,
      "p_pin": 0.5021058838394474,
      "wx": {
-      "fetched_at": "2026-12-13T18:00:02Z",
+      "fetched_at": "2026-12-13T19:00:07Z",
       "roof": "outdoors",
       "outdoor": true,
       "wind": 5.8,
@@ -18782,7 +19244,7 @@
      "n_books": 7,
      "p_pin": 0.4581151832460733,
      "wx": {
-      "fetched_at": "2026-12-13T18:00:01Z",
+      "fetched_at": "2026-12-13T19:00:06Z",
       "roof": "outdoors",
       "outdoor": true,
       "wind": 1.4,
@@ -18843,7 +19305,7 @@
      "n_books": 8,
      "p_pin": 0.48355346719521697,
      "wx": {
-      "fetched_at": "2026-12-13T18:00:01Z",
+      "fetched_at": "2026-12-13T19:00:06Z",
       "roof": "dome",
       "outdoor": false
      },
@@ -18938,7 +19400,8 @@
    "american": 4786,
    "p_model": 0.04518922153054957,
    "p_implied": 0.02046534053281174,
-   "ev": 1.2080854925476778
+   "ev": 1.2080854925476778,
+   "result": "loss"
   }
  },
  "record": {
@@ -18997,7 +19460,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 80.0,
+   "result": "win"
   },
   {
    "player": "Tee Higgins",
@@ -19015,7 +19480,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 46.0,
+   "result": "win"
   },
   {
    "player": "Josh Downs",
@@ -19033,7 +19500,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 17.0,
+   "result": "win"
   },
   {
    "player": "Travis Kelce",
@@ -19051,7 +19520,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 100.0,
+   "result": "loss"
   },
   {
    "player": "Rashee Rice",
@@ -19069,7 +19540,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 25.0,
+   "result": "win"
   },
   {
    "player": "Chase Brown",
@@ -19087,7 +19560,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 30.0,
+   "result": "loss"
   },
   {
    "player": "Andrei Iosivas",
@@ -19105,7 +19580,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Xavier Worthy",
@@ -19123,7 +19600,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Mike Gesicki",
@@ -19141,7 +19620,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 39.0,
+   "result": "loss"
   },
   {
    "player": "Emmett Johnson",
@@ -19159,7 +19640,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Kenneth Walker III",
@@ -19177,7 +19660,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 16.0,
+   "result": "win"
   },
   {
    "player": "Ja'Marr Chase",
@@ -19195,7 +19680,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 7.0,
+   "result": "win"
   },
   {
    "player": "Tee Higgins",
@@ -19213,7 +19700,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Chase Brown",
@@ -19231,7 +19720,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Kenneth Walker III",
@@ -19249,7 +19740,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 3.0,
+   "result": "loss"
   },
   {
    "player": "Emmett Johnson",
@@ -19267,7 +19760,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Jack Endries",
@@ -19285,7 +19780,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 2.0,
+   "result": "loss"
   },
   {
    "player": "Chase Brown",
@@ -19303,7 +19800,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 80.0,
+   "result": "loss"
   },
   {
    "player": "Samaje Perine",
@@ -19321,7 +19820,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 14.0,
+   "result": "win"
   },
   {
    "player": "Patrick Mahomes",
@@ -19339,7 +19840,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 22.0,
+   "result": "loss"
   },
   {
    "player": "Emmett Johnson",
@@ -19357,7 +19860,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 4.0,
+   "result": "win"
   },
   {
    "player": "Joe Burrow",
@@ -19375,7 +19880,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 20.0,
+   "result": "loss"
   },
   {
    "player": "Luther Burden III",
@@ -19393,7 +19900,9 @@
    "in_rule": true,
    "windy": true,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 61.0,
+   "result": "loss"
   },
   {
    "player": "Rome Odunze",
@@ -19411,7 +19920,9 @@
    "in_rule": false,
    "windy": true,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 63.0,
+   "result": "loss"
   },
   {
    "player": "Caleb Douglas",
@@ -19429,7 +19940,9 @@
    "in_rule": true,
    "windy": true,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 34.0,
+   "result": "win"
   },
   {
    "player": "Greg Dulcich",
@@ -19447,7 +19960,9 @@
    "in_rule": true,
    "windy": true,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 34.0,
+   "result": "loss"
   },
   {
    "player": "Kalif Raymond",
@@ -19465,7 +19980,9 @@
    "in_rule": true,
    "windy": true,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 55.0,
+   "result": "loss"
   },
   {
    "player": "Chris Bell",
@@ -19483,7 +20000,9 @@
    "in_rule": true,
    "windy": true,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 36.0,
+   "result": "loss"
   },
   {
    "player": "Zavion Thomas",
@@ -19501,7 +20020,9 @@
    "in_rule": true,
    "windy": true,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Jaylen Wright",
@@ -19519,7 +20040,9 @@
    "in_rule": true,
    "windy": true,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 21.0,
+   "result": "win"
   },
   {
    "player": "Kaytron Allen",
@@ -19537,7 +20060,9 @@
    "in_rule": true,
    "windy": true,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 55.0,
+   "result": "loss"
   },
   {
    "player": "Salvon Ahmed",
@@ -19555,7 +20080,9 @@
    "in_rule": true,
    "windy": true,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player": "Caleb Williams",
@@ -19573,7 +20100,9 @@
    "in_rule": true,
    "windy": true,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 20.0,
+   "result": "loss"
   },
   {
    "player": "DeVonta Smith",
@@ -19591,7 +20120,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Tyler Warren",
@@ -19609,7 +20140,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 34.0,
+   "result": "win"
   },
   {
    "player": "Makai Lemon",
@@ -19627,7 +20160,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 47.0,
+   "result": "loss"
   },
   {
    "player": "Darius Cooper",
@@ -19645,7 +20180,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 2.0,
+   "result": "win"
   },
   {
    "player": "Laquon Treadwell",
@@ -19663,7 +20200,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 56.0,
+   "result": "loss"
   },
   {
    "player": "Anthony Gould",
@@ -19681,7 +20220,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 24.0,
+   "result": "loss"
   },
   {
    "player": "Jonathan Taylor",
@@ -19699,7 +20240,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 28.0,
+   "result": "loss"
   },
   {
    "player": "Tyler Warren",
@@ -19717,7 +20260,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Anthony Richardson",
@@ -19735,7 +20280,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 61.0,
+   "result": "loss"
   },
   {
    "player": "Joe Milton",
@@ -19753,7 +20300,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 12.0,
+   "result": "win"
   },
   {
    "player": "Brock Bowers",
@@ -19771,7 +20320,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 55.0,
+   "result": "win"
   },
   {
    "player": "Ladd McConkey",
@@ -19789,7 +20340,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 60.0,
+   "result": "loss"
   },
   {
    "player": "Tre Tucker",
@@ -19807,7 +20360,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 87.0,
+   "result": "loss"
   },
   {
    "player": "Tre Harris",
@@ -19825,7 +20380,8 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "result": "void"
   },
   {
    "player": "Ashton Jeanty",
@@ -19843,7 +20399,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 29.0,
+   "result": "loss"
   },
   {
    "player": "Michael Mayer",
@@ -19861,7 +20419,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 27.0,
+   "result": "loss"
   },
   {
    "player": "Quentin Johnston",
@@ -19879,7 +20439,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 136.0,
+   "result": "loss"
   },
   {
    "player": "David Njoku",
@@ -19897,7 +20459,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 24.0,
+   "result": "loss"
   },
   {
    "player": "Brock Bowers",
@@ -19915,7 +20479,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Ladd McConkey",
@@ -19933,7 +20499,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 6.0,
+   "result": "loss"
   },
   {
    "player": "Ashton Jeanty",
@@ -19951,7 +20519,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "David Njoku",
@@ -19969,7 +20539,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 2.0,
+   "result": "win"
   },
   {
    "player": "Tre Tucker",
@@ -19987,7 +20559,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Jack Bech",
@@ -20005,7 +20579,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 2.0,
+   "result": "loss"
   },
   {
    "player": "Ashton Jeanty",
@@ -20023,7 +20599,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 54.0,
+   "result": "loss"
   },
   {
    "player": "Mike Washington Jr.",
@@ -20041,7 +20619,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 58.0,
+   "result": "loss"
   },
   {
    "player": "Justin Herbert",
@@ -20059,7 +20639,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 57.0,
+   "result": "loss"
   },
   {
    "player": "Fernando Mendoza",
@@ -20077,7 +20659,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 19.0,
+   "result": "loss"
   },
   {
    "player": "Keaton Mitchell",
@@ -20095,7 +20679,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Garrett Wilson",
@@ -20113,7 +20699,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 46.0,
+   "result": "win"
   },
   {
    "player": "Pat Bryant",
@@ -20131,7 +20719,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 79.0,
+   "result": "loss"
   },
   {
    "player": "Jaylen Waddle",
@@ -20149,7 +20739,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 57.0,
+   "result": "loss"
   },
   {
    "player": "Omar Cooper Jr.",
@@ -20167,7 +20759,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 19.0,
+   "result": "win"
   },
   {
    "player": "Adonai Mitchell",
@@ -20185,7 +20779,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "RJ Harvey",
@@ -20203,7 +20799,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 66.0,
+   "result": "loss"
   },
   {
    "player": "Courtland Sutton",
@@ -20221,7 +20819,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player": "Mason Taylor",
@@ -20239,7 +20839,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 54.0,
+   "result": "loss"
   },
   {
    "player": "Evan Engram",
@@ -20257,7 +20859,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 27.0,
+   "result": "loss"
   },
   {
    "player": "Kenyon Sadiq",
@@ -20275,7 +20879,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 24.0,
+   "result": "loss"
   },
   {
    "player": "Breece Hall",
@@ -20293,7 +20899,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player": "Garrett Wilson",
@@ -20311,7 +20919,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "RJ Harvey",
@@ -20329,7 +20939,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 7.0,
+   "result": "loss"
   },
   {
    "player": "Adonai Mitchell",
@@ -20347,7 +20959,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Breece Hall",
@@ -20365,7 +20979,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 3.0,
+   "result": "loss"
   },
   {
    "player": "Braelon Allen",
@@ -20383,7 +20999,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Breece Hall",
@@ -20401,7 +21019,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 41.0,
+   "result": "win"
   },
   {
    "player": "Braelon Allen",
@@ -20419,7 +21039,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 62.0,
+   "result": "loss"
   },
   {
    "player": "RJ Harvey",
@@ -20437,7 +21059,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player": "Bo Nix",
@@ -20455,7 +21079,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 6.0,
+   "result": "win"
   },
   {
    "player": "Geno Smith",
@@ -20473,7 +21099,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 26.0,
+   "result": "loss"
   },
   {
    "player": "Nico Collins",
@@ -20491,7 +21119,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 83.0,
+   "result": "loss"
   },
   {
    "player": "Stefon Diggs",
@@ -20509,7 +21139,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 48.0,
+   "result": "win"
   },
   {
    "player": "Chig Okonkwo",
@@ -20527,7 +21159,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 12.0,
+   "result": "win"
   },
   {
    "player": "Tank Dell",
@@ -20545,7 +21179,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 30.0,
+   "result": "win"
   },
   {
    "player": "Treylon Burks",
@@ -20563,7 +21199,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Xavier Hutchinson",
@@ -20581,7 +21219,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 47.0,
+   "result": "loss"
   },
   {
    "player": "Marvin Harrison Jr.",
@@ -20599,7 +21239,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 38.0,
+   "result": "loss"
   },
   {
    "player": "Dalton Schultz",
@@ -20617,7 +21259,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 31.0,
+   "result": "loss"
   },
   {
    "player": "Dyami Brown",
@@ -20635,7 +21279,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Marvin Harrison Jr.",
@@ -20653,7 +21299,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Marlin Klein",
@@ -20671,7 +21319,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 2.0,
+   "result": "loss"
   },
   {
    "player": "Jacory Croskey-Merritt",
@@ -20689,7 +21339,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 130.0,
+   "result": "loss"
   },
   {
    "player": "Woody Marks",
@@ -20707,7 +21359,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 40.0,
+   "result": "win"
   },
   {
    "player": "Jayden Daniels",
@@ -20725,7 +21379,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 75.0,
+   "result": "loss"
   },
   {
    "player": "Jawhar Jordan",
@@ -20743,7 +21399,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 29.0,
+   "result": "loss"
   },
   {
    "player": "Austin Ekeler",
@@ -20761,7 +21419,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 26.0,
+   "result": "loss"
   },
   {
    "player": "C.J. Stroud",
@@ -20779,7 +21439,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 11.0,
+   "result": "win"
   },
   {
    "player": "Mike Evans",
@@ -20797,7 +21459,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 18.0,
+   "result": "win"
   },
   {
    "player": "George Kittle",
@@ -20815,7 +21479,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 20.0,
+   "result": "win"
   },
   {
    "player": "Konata Mumpfield",
@@ -20833,7 +21499,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 47.0,
+   "result": "win"
   },
   {
    "player": "Christian McCaffrey",
@@ -20851,7 +21519,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 37.0,
+   "result": "loss"
   },
   {
    "player": "Keenan Allen",
@@ -20869,7 +21539,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 29.0,
+   "result": "win"
   },
   {
    "player": "Deebo Samuel",
@@ -20887,7 +21559,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 80.0,
+   "result": "loss"
   },
   {
    "player": "Tyler Higbee",
@@ -20905,7 +21579,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 37.0,
+   "result": "loss"
   },
   {
    "player": "Colby Parkinson",
@@ -20923,7 +21599,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 43.0,
+   "result": "loss"
   },
   {
    "player": "Kyren Williams",
@@ -20941,7 +21619,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Konata Mumpfield",
@@ -20959,7 +21639,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Blake Corum",
@@ -20977,7 +21659,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Kyren Williams",
@@ -20995,7 +21679,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 35.0,
+   "result": "loss"
   },
   {
    "player": "Kaelon Black",
@@ -21013,7 +21699,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 54.0,
+   "result": "loss"
   },
   {
    "player": "Brock Purdy",
@@ -21031,7 +21719,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 28.0,
+   "result": "loss"
   },
   {
    "player": "Deebo Samuel",
@@ -21049,7 +21739,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 2.0,
+   "result": "win"
   },
   {
    "player": "Matthew Stafford",
@@ -21067,7 +21759,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": -4.0,
+   "result": "win"
   },
   {
    "player": "Jakobi Meyers",
@@ -21085,7 +21779,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 88.0,
+   "result": "loss"
   },
   {
    "player": "DK Metcalf",
@@ -21103,7 +21799,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 91.0,
+   "result": "loss"
   },
   {
    "player": "Josh Cameron",
@@ -21121,7 +21819,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 49.0,
+   "result": "loss"
   },
   {
    "player": "Brenton Strange",
@@ -21139,7 +21839,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Pat Freiermuth",
@@ -21157,7 +21859,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 52.0,
+   "result": "loss"
   },
   {
    "player": "Germie Bernard",
@@ -21175,7 +21879,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 26.0,
+   "result": "loss"
   },
   {
    "player": "Jaylen Warren",
@@ -21193,7 +21899,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 22.0,
+   "result": "loss"
   },
   {
    "player": "DK Metcalf",
@@ -21211,7 +21919,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Jaylen Warren",
@@ -21229,7 +21939,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 3.0,
+   "result": "loss"
   },
   {
    "player": "Germie Bernard",
@@ -21247,7 +21959,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 3.0,
+   "result": "loss"
   },
   {
    "player": "Pat Freiermuth",
@@ -21265,7 +21979,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Michael Pittman Jr.",
@@ -21283,7 +21999,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Rico Dowdle",
@@ -21301,7 +22019,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 8.0,
+   "result": "win"
   },
   {
    "player": "Trevor Lawrence",
@@ -21319,7 +22039,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 2.0,
+   "result": "win"
   },
   {
    "player": "Mason Rudolph",
@@ -21337,7 +22059,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 6.0,
+   "result": "loss"
   },
   {
    "player": "Amon-Ra St. Brown",
@@ -21355,7 +22079,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 92.0,
+   "result": "loss"
   },
   {
    "player": "Carnell Tate",
@@ -21373,7 +22099,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 112.0,
+   "result": "loss"
   },
   {
    "player": "Jameson Williams",
@@ -21391,7 +22119,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 132.0,
+   "result": "loss"
   },
   {
    "player": "Sam LaPorta",
@@ -21409,7 +22139,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 28.0,
+   "result": "win"
   },
   {
    "player": "Xavier Restrepo",
@@ -21427,7 +22159,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 19.0,
+   "result": "win"
   },
   {
    "player": "Elic Ayomanor",
@@ -21445,7 +22179,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 38.0,
+   "result": "loss"
   },
   {
    "player": "Gunnar Helm",
@@ -21463,7 +22199,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 63.0,
+   "result": "loss"
   },
   {
    "player": "Tony Pollard",
@@ -21481,7 +22219,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 16.0,
+   "result": "win"
   },
   {
    "player": "Tony Pollard",
@@ -21499,7 +22239,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Elic Ayomanor",
@@ -21517,7 +22259,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Daniel Bellinger",
@@ -21535,7 +22279,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Calvin Ridley",
@@ -21553,7 +22299,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Cam Ward",
@@ -21571,7 +22319,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 33.0,
+   "result": "loss"
   },
   {
    "player": "Nicholas Singleton",
@@ -21589,7 +22339,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Jared Goff",
@@ -21607,7 +22359,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": false
+   "outdoor": false,
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Zay Flowers",
@@ -21625,7 +22379,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 104.0,
+   "result": "loss"
   },
   {
    "player": "Emeka Egbuka",
@@ -21643,7 +22399,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 39.0,
+   "result": "win"
   },
   {
    "player": "Ted Hurst III",
@@ -21661,7 +22419,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 75.0,
+   "result": "loss"
   },
   {
    "player": "Cade Otton",
@@ -21679,7 +22439,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 65.0,
+   "result": "loss"
   },
   {
    "player": "Mark Andrews",
@@ -21697,7 +22459,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 19.0,
+   "result": "win"
   },
   {
    "player": "Ja'Kobi Lane",
@@ -21715,7 +22479,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 80.0,
+   "result": "loss"
   },
   {
    "player": "Bucky Irving",
@@ -21733,7 +22499,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 10.0,
+   "result": "win"
   },
   {
    "player": "Chris Godwin",
@@ -21751,7 +22519,8 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "result": "void"
   },
   {
    "player": "Justice Hill",
@@ -21769,7 +22538,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player": "Chris Godwin",
@@ -21787,7 +22558,8 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "result": "void"
   },
   {
    "player": "Justice Hill",
@@ -21805,7 +22577,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 84.0,
+   "result": "loss"
   },
   {
    "player": "Baker Mayfield",
@@ -21823,7 +22597,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Sean Tucker",
@@ -21841,7 +22617,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 24.0,
+   "result": "loss"
   },
   {
    "player": "Jacoby Brissett",
@@ -21859,7 +22637,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": -6.0,
+   "result": "win"
   },
   {
    "player": "Christian Watson",
@@ -21877,7 +22657,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 48.0,
+   "result": "win"
   },
   {
    "player": "Matthew Golden",
@@ -21895,7 +22677,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 94.0,
+   "result": "loss"
   },
   {
    "player": "DJ Moore",
@@ -21913,7 +22697,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 98.0,
+   "result": "loss"
   },
   {
    "player": "Khalil Shakir",
@@ -21931,7 +22717,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 68.0,
+   "result": "loss"
   },
   {
    "player": "Dalton Kincaid",
@@ -21949,7 +22737,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 38.0,
+   "result": "win"
   },
   {
    "player": "Tucker Kraft",
@@ -21967,7 +22757,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 47.0,
+   "result": "loss"
   },
   {
    "player": "Josh Jacobs",
@@ -21985,7 +22777,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 15.0,
+   "result": "win"
   },
   {
    "player": "Christian Watson",
@@ -22003,7 +22797,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 6.0,
+   "result": "loss"
   },
   {
    "player": "Tucker Kraft",
@@ -22021,7 +22817,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Savion Williams",
@@ -22039,7 +22837,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 3.0,
+   "result": "loss"
   },
   {
    "player": "Keon Coleman",
@@ -22057,7 +22857,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Dawson Knox",
@@ -22075,7 +22877,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 2.0,
+   "result": "loss"
   },
   {
    "player": "Josh Allen",
@@ -22093,7 +22897,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 49.0,
+   "result": "loss"
   },
   {
    "player": "Kaleb Johnson",
@@ -22111,7 +22917,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Ray Davis",
@@ -22129,7 +22937,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 6.0,
+   "result": "loss"
   },
   {
    "player": "Savion Williams",
@@ -22147,7 +22957,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 28.0,
+   "result": "loss"
   },
   {
    "player": "Jordan Love",
@@ -22165,7 +22977,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Ty Johnson",
@@ -22183,7 +22997,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Tetairoa McMillan",
@@ -22201,7 +23017,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 71.0,
+   "result": "loss"
   },
   {
    "player": "Chris Olave",
@@ -22219,7 +23037,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 146.0,
+   "result": "loss"
   },
   {
    "player": "Jalen Coker",
@@ -22237,7 +23057,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 90.0,
+   "result": "loss"
   },
   {
    "player": "Jordyn Tyson",
@@ -22255,7 +23077,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 26.0,
+   "result": "win"
   },
   {
    "player": "Devaughn Vele",
@@ -22273,7 +23097,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 31.0,
+   "result": "loss"
   },
   {
    "player": "Chuba Hubbard",
@@ -22291,7 +23117,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 21.0,
+   "result": "win"
   },
   {
    "player": "Darren Waller",
@@ -22309,7 +23137,8 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "result": "void"
   },
   {
    "player": "Tommy Tremble",
@@ -22327,7 +23156,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 87.0,
+   "result": "loss"
   },
   {
    "player": "Chris Olave",
@@ -22345,7 +23176,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 7.0,
+   "result": "loss"
   },
   {
    "player": "Jordyn Tyson",
@@ -22363,7 +23196,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 3.0,
+   "result": "win"
   },
   {
    "player": "Tommy Tremble",
@@ -22381,7 +23216,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 5.0,
+   "result": "loss"
   },
   {
    "player": "Noah Fant",
@@ -22399,7 +23236,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Travis Etienne Jr.",
@@ -22417,7 +23256,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 22.0,
+   "result": "win"
   },
   {
    "player": "Audric Estime",
@@ -22435,7 +23276,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 8.0,
+   "result": "win"
   },
   {
    "player": "Spencer Rattler",
@@ -22453,7 +23296,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 18.0,
+   "result": "loss"
   },
   {
    "player": "Jonathon Brooks",
@@ -22471,7 +23316,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 35.0,
+   "result": "loss"
   },
   {
    "player": "Alvin Kamara",
@@ -22489,7 +23336,9 @@
    "in_rule": false,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Bryce Young",
@@ -22507,7 +23356,9 @@
    "in_rule": true,
    "windy": false,
    "wet": false,
-   "outdoor": true
+   "outdoor": true,
+   "actual": -3.0,
+   "result": "win"
   },
   {
    "player": "Jaxon Smith-Njigba",
@@ -22525,7 +23376,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 171.0,
+   "result": "loss"
   },
   {
    "player": "Malik Nabers",
@@ -22543,7 +23396,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 66.0,
+   "result": "loss"
   },
   {
    "player": "Isaiah Likely",
@@ -22561,7 +23416,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 66.0,
+   "result": "loss"
   },
   {
    "player": "Malachi Fields",
@@ -22579,7 +23436,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "AJ Barner",
@@ -22597,7 +23456,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 10.0,
+   "result": "win"
   },
   {
    "player": "Cooper Kupp",
@@ -22615,7 +23476,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 2.0,
+   "result": "win"
   },
   {
    "player": "Rashid Shaheed",
@@ -22633,7 +23496,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 17.0,
+   "result": "win"
   },
   {
    "player": "Darnell Mooney",
@@ -22651,7 +23516,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Jaxon Smith-Njigba",
@@ -22669,7 +23536,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 7.0,
+   "result": "win"
   },
   {
    "player": "Malik Nabers",
@@ -22687,7 +23556,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 7.0,
+   "result": "loss"
   },
   {
    "player": "Isaiah Likely",
@@ -22705,7 +23576,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 7.0,
+   "result": "loss"
   },
   {
    "player": "Malachi Fields",
@@ -22723,7 +23596,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Darnell Mooney",
@@ -22741,7 +23616,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Cam Skattebo",
@@ -22759,7 +23636,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 1.0,
+   "result": "win"
   },
   {
    "player": "Cam Skattebo",
@@ -22777,7 +23656,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 45.0,
+   "result": "loss"
   },
   {
    "player": "Emanuel Wilson",
@@ -22795,7 +23676,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 72.0,
+   "result": "loss"
   },
   {
    "player": "Tyrone Tracy Jr.",
@@ -22813,7 +23696,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 5.0,
+   "result": "win"
   },
   {
    "player": "J.J. McCarthy",
@@ -22831,7 +23716,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 35.0,
+   "result": "loss"
   },
   {
    "player": "Sam Darnold",
@@ -22849,7 +23736,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   },
   {
    "player": "Drake London",
@@ -22867,7 +23756,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 126.0,
+   "result": "loss"
   },
   {
    "player": "Harold Fannin Jr.",
@@ -22885,7 +23776,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 45.0,
+   "result": "loss"
   },
   {
    "player": "KC Concepcion",
@@ -22903,7 +23796,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 79.0,
+   "result": "loss"
   },
   {
    "player": "Bijan Robinson",
@@ -22921,7 +23816,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 23.0,
+   "result": "win"
   },
   {
    "player": "Denzel Boston",
@@ -22939,7 +23836,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 12.0,
+   "result": "win"
   },
   {
    "player": "Kyle Pitts",
@@ -22957,7 +23856,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 28.0,
+   "result": "loss"
   },
   {
    "player": "Jahan Dotson",
@@ -22975,7 +23876,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 7.0,
+   "result": "win"
   },
   {
    "player": "Dylan Sampson",
@@ -22993,7 +23896,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 56.0,
+   "result": "loss"
   },
   {
    "player": "Drake London",
@@ -23011,7 +23916,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 8.0,
+   "result": "loss"
   },
   {
    "player": "Kyle Pitts",
@@ -23029,7 +23936,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 4.0,
+   "result": "loss"
   },
   {
    "player": "Zachariah Branch",
@@ -23047,7 +23956,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 3.0,
+   "result": "loss"
   },
   {
    "player": "Dylan Sampson",
@@ -23065,7 +23976,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 45.0,
+   "result": "loss"
   },
   {
    "player": "Raheim Sanders",
@@ -23083,7 +23996,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 107.0,
+   "result": "loss"
   },
   {
    "player": "Shedeur Sanders",
@@ -23101,7 +24016,9 @@
    "in_rule": true,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 23.0,
+   "result": "win"
   },
   {
    "player": "Andy Dalton",
@@ -23119,7 +24036,9 @@
    "in_rule": false,
    "windy": false,
    "wet": true,
-   "outdoor": true
+   "outdoor": true,
+   "actual": 0.0,
+   "result": "win"
   }
  ],
  "wr2": {
@@ -23149,7 +24068,9 @@
     "slot_share": 0.231,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 7.0,
+    "result": "win"
    },
    {
     "player": "Jahan Dotson",
@@ -23172,7 +24093,9 @@
     "slot_share": 0.231,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 1.0,
+    "result": "win"
    },
    {
     "player": "Khalil Shakir",
@@ -23195,7 +24118,9 @@
     "slot_share": 0.529,
     "spot": "slot",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 9.0,
+    "result": "win"
    },
    {
     "player": "Matthew Golden",
@@ -23218,7 +24143,9 @@
     "slot_share": 0.239,
     "spot": "outside",
     "also_recommended": true,
-    "against_single": false
+    "against_single": false,
+    "actual": 94.0,
+    "result": "loss"
    },
    {
     "player": "Matthew Golden",
@@ -23241,7 +24168,9 @@
     "slot_share": 0.239,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 4.0,
+    "result": "win"
    },
    {
     "player": "Chris Bell",
@@ -23264,7 +24193,9 @@
     "slot_share": 0.218,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 3.0,
+    "result": "loss"
    },
    {
     "player": "Omar Cooper Jr.",
@@ -23287,7 +24218,9 @@
     "slot_share": 0.589,
     "spot": "slot",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 3.0,
+    "result": "loss"
    },
    {
     "player": "Treylon Burks",
@@ -23310,7 +24243,9 @@
     "slot_share": 0.268,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": true
+    "against_single": true,
+    "actual": 0.0,
+    "result": "loss"
    },
    {
     "player": "Laquon Treadwell",
@@ -23333,7 +24268,9 @@
     "slot_share": 0.154,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": true
+    "against_single": true,
+    "actual": 56.0,
+    "result": "win"
    },
    {
     "player": "Laquon Treadwell",
@@ -23356,7 +24293,9 @@
     "slot_share": 0.154,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 5.0,
+    "result": "win"
    },
    {
     "player": "Makai Lemon",
@@ -23379,7 +24318,9 @@
     "slot_share": 0.635,
     "spot": "slot",
     "also_recommended": true,
-    "against_single": false
+    "against_single": false,
+    "actual": 47.0,
+    "result": "loss"
    },
    {
     "player": "Makai Lemon",
@@ -23402,7 +24343,9 @@
     "slot_share": 0.635,
     "spot": "slot",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 4.0,
+    "result": "loss"
    },
    {
     "player": "Rashee Rice",
@@ -23425,7 +24368,9 @@
     "slot_share": 0.438,
     "spot": "outside",
     "also_recommended": true,
-    "against_single": false
+    "against_single": false,
+    "actual": 25.0,
+    "result": "win"
    },
    {
     "player": "Jack Bech",
@@ -23448,7 +24393,9 @@
     "slot_share": 0.593,
     "spot": "slot",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 54.0,
+    "result": "loss"
    },
    {
     "player": "Jack Bech",
@@ -23471,7 +24418,9 @@
     "slot_share": 0.593,
     "spot": "slot",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 2.0,
+    "result": "loss"
    },
    {
     "player": "Jalen Coker",
@@ -23494,7 +24443,9 @@
     "slot_share": 0.43,
     "spot": "outside",
     "also_recommended": true,
-    "against_single": false
+    "against_single": false,
+    "actual": 90.0,
+    "result": "loss"
    },
    {
     "player": "Malachi Fields",
@@ -23517,7 +24468,9 @@
     "slot_share": 0.199,
     "spot": "outside",
     "also_recommended": true,
-    "against_single": false
+    "against_single": false,
+    "actual": 0.0,
+    "result": "win"
    },
    {
     "player": "Malachi Fields",
@@ -23540,7 +24493,9 @@
     "slot_share": 0.199,
     "spot": "outside",
     "also_recommended": true,
-    "against_single": false
+    "against_single": false,
+    "actual": 0.0,
+    "result": "win"
    },
    {
     "player": "Cooper Kupp",
@@ -23563,7 +24518,9 @@
     "slot_share": 0.45,
     "spot": "outside",
     "also_recommended": true,
-    "against_single": false
+    "against_single": false,
+    "actual": 2.0,
+    "result": "win"
    },
    {
     "player": "Cooper Kupp",
@@ -23586,7 +24543,9 @@
     "slot_share": 0.45,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 1.0,
+    "result": "win"
    },
    {
     "player": "Ted Hurst III",
@@ -23609,7 +24568,9 @@
     "slot_share": 0.282,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": true
+    "against_single": true,
+    "actual": 75.0,
+    "result": "win"
    },
    {
     "player": "Ted Hurst III",
@@ -23632,7 +24593,9 @@
     "slot_share": 0.282,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 6.0,
+    "result": "win"
    },
    {
     "player": "Jameson Williams",
@@ -23655,7 +24618,9 @@
     "slot_share": 0.219,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": true
+    "against_single": true,
+    "actual": 132.0,
+    "result": "win"
    },
    {
     "player": "Jameson Williams",
@@ -23678,8 +24643,15 @@
     "slot_share": 0.219,
     "spot": "outside",
     "also_recommended": false,
-    "against_single": false
+    "against_single": false,
+    "actual": 6.0,
+    "result": "win"
    }
   ]
+ },
+ "graded": {
+  "n": 152,
+  "win": 40.1,
+  "roi": -25.2
  }
 }
