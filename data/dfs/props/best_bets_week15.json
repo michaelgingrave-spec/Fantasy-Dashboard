@@ -19,7 +19,7 @@
    "pinnacle",
    "williamhill_us"
   ],
-  "weather_at": "Sat Dec 19, 11:39 AM ET",
+  "weather_at": "Sun Dec 20, 10:00 AM ET",
   "generated_at": "Sat Dec 19, 11:40 AM ET"
  },
  "rule": {
@@ -72,12 +72,12 @@
    "n_books": 7,
    "p_pin": 0.5199445750755795,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -132,7 +132,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -360,12 +360,12 @@
    "n_books": 7,
    "p_pin": 0.5133790008997833,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -387,7 +387,7 @@
     "pos": "RB"
    },
    "tier": "A",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 43.3 vs line 45.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 49% at this number (Pinnacle 51%); last 3 avg 78.3, season 49.1; opp #9 of 32 vs RBs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 43.3 vs line 45.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 49% at this number (Pinnacle 51%); last 3 avg 78.3, season 49.1; opp #9 of 32 vs RBs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "FanDuel",
     "line": 47.5,
@@ -420,12 +420,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -480,12 +480,12 @@
    "n_books": 7,
    "p_pin": 0.5345059946841065,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -507,7 +507,7 @@
     "pos": "RB"
    },
    "tier": "A",
-   "why": "DK -116 (price says 51% under) \u00b7 our projection 13.2 vs line 20.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 53% at this number (Pinnacle 53%); last 3 avg 18.7, season 24.2; opp #16 of 32 vs RBs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -116 (price says 51% under) \u00b7 our projection 13.2 vs line 20.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 53% at this number (Pinnacle 53%); last 3 avg 18.7, season 24.2; opp #16 of 32 vs RBs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 20.5,
@@ -540,7 +540,7 @@
    "n_books": 8,
    "p_pin": 0.46399596793602815,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -594,12 +594,12 @@
    "n_books": 7,
    "p_pin": 0.5794621026894865,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -621,7 +621,7 @@
     "pos": "WR"
    },
    "tier": "A",
-   "why": "DK -149 (price says 56% under) \u00b7 our projection 3.3 vs line 3.5 | context: 7 other books say 56% at this number (Pinnacle 58%); last 3 avg 3.0, season 4.5; opp #21 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 22 mph",
+   "why": "DK -149 (price says 56% under) \u00b7 our projection 3.3 vs line 3.5 | context: 7 other books say 56% at this number (Pinnacle 58%); last 3 avg 3.0, season 4.5; opp #21 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 3.5,
@@ -654,12 +654,12 @@
    "n_books": 8,
    "p_pin": 0.4866209991002167,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -714,12 +714,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -774,12 +774,12 @@
    "n_books": 7,
    "p_pin": 0.5754599184217098,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -801,7 +801,7 @@
     "pos": "TE"
    },
    "tier": "A",
-   "why": "DK -147 (price says 56% under) \u00b7 our projection 1.4 vs line 1.5 | context: 7 other books say 57% at this number (Pinnacle 58%); last 3 avg 2.3, season 2.0; opp #10 of 32 vs TEs (1 = stingiest); team total 24.0; forecast wind 22 mph",
+   "why": "DK -147 (price says 56% under) \u00b7 our projection 1.4 vs line 1.5 | context: 7 other books say 57% at this number (Pinnacle 58%); last 3 avg 2.3, season 2.0; opp #10 of 32 vs TEs (1 = stingiest); team total 24.0; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 1.5,
@@ -834,7 +834,7 @@
    "n_books": 7,
    "p_pin": 0.5580991017096494,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -888,7 +888,7 @@
    "n_books": 7,
    "p_pin": 0.5498210585797701,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -1002,12 +1002,12 @@
    "n_books": 8,
    "p_pin": 0.45557776279873435,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -1062,12 +1062,12 @@
    "n_books": 9,
    "p_pin": 0.4626587912250524,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -1089,7 +1089,7 @@
     "pos": "QB"
    },
    "tier": "A",
-   "why": "DK -108 (price says 49% under) \u00b7 our projection 9.2 vs line 13.5 \u00b7 NE a 10.5-pt underdog | context: 9 other books say 48% at this number (Pinnacle 46%); last 3 avg 15.3, season 11.2; opp #24 of 32 vs QBs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -108 (price says 49% under) \u00b7 our projection 9.2 vs line 13.5 \u00b7 NE a 10.5-pt underdog | context: 9 other books say 48% at this number (Pinnacle 46%); last 3 avg 15.3, season 11.2; opp #24 of 32 vs QBs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "FanDuel",
     "line": 15.5,
@@ -1122,12 +1122,12 @@
    "n_books": 7,
    "p_pin": 0.5321946618447039,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -1182,7 +1182,7 @@
    "n_books": 7,
    "p_pin": 0.5168918918918919,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -1236,12 +1236,12 @@
    "n_books": 8,
    "p_pin": 0.511632272325685,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -1350,12 +1350,12 @@
    "n_books": 8,
    "p_pin": 0.5220625315179022,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -1410,12 +1410,12 @@
    "n_books": 7,
    "p_pin": 0.4509283819628648,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -1638,7 +1638,7 @@
    "n_books": 8,
    "p_pin": 0.5576157525800619,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -1692,12 +1692,12 @@
    "n_books": 7,
    "p_pin": 0.538400318344608,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -1719,7 +1719,7 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -110 (price says 49% under) \u00b7 our projection 2.0 vs line 2.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 51% at this number (Pinnacle 54%); last 3 avg 2.0, season 2.4; opp #1 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -110 (price says 49% under) \u00b7 our projection 2.0 vs line 2.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 51% at this number (Pinnacle 54%); last 3 avg 2.0, season 2.4; opp #1 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 2.5,
@@ -1752,12 +1752,12 @@
    "n_books": 7,
    "p_pin": 0.5713702544563886,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -1779,7 +1779,7 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -143 (price says 56% under) \u00b7 our projection 2.6 vs line 2.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 56% at this number (Pinnacle 57%); last 3 avg 3.3, season 3.2; opp #1 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -143 (price says 56% under) \u00b7 our projection 2.6 vs line 2.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 56% at this number (Pinnacle 57%); last 3 avg 3.3, season 3.2; opp #1 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "FanDuel",
     "line": 2.5,
@@ -1812,7 +1812,7 @@
    "n_books": 8,
    "p_pin": 0.5412124539251825,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -1866,12 +1866,12 @@
    "n_books": 8,
    "p_pin": 0.4941054311247939,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -2046,12 +2046,12 @@
    "n_books": 6,
    "p_pin": null,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -2106,10 +2106,10 @@
    "n_books": 7,
    "p_pin": 0.5293093080639476,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -2166,7 +2166,7 @@
    "n_books": 7,
    "p_pin": 0.5635965299740279,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -2220,12 +2220,12 @@
    "n_books": 7,
    "p_pin": 0.5445113525056423,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -2280,7 +2280,7 @@
    "n_books": 7,
    "p_pin": 0.5284396778366649,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -2334,10 +2334,10 @@
    "n_books": 7,
    "p_pin": 0.5671898628565468,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -2394,12 +2394,12 @@
    "n_books": 7,
    "p_pin": 0.5617785378366823,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -2454,12 +2454,12 @@
    "n_books": 4,
    "p_pin": 0.5263157894736842,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -2514,12 +2514,12 @@
    "n_books": 7,
    "p_pin": 0.5284396778366649,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -2574,7 +2574,7 @@
    "n_books": 7,
    "p_pin": 0.5199445750755795,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -2628,12 +2628,12 @@
    "n_books": 7,
    "p_pin": 0.5580991017096494,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -2655,7 +2655,7 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -125 (price says 52% under) \u00b7 our projection 1.1 vs line 1.5 | context: 7 other books say 54% at this number (Pinnacle 56%); last 3 avg 1.3, season 1.2; opp #21 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 22 mph",
+   "why": "DK -125 (price says 52% under) \u00b7 our projection 1.1 vs line 1.5 | context: 7 other books say 54% at this number (Pinnacle 56%); last 3 avg 1.3, season 1.2; opp #21 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 1.5,
@@ -2688,7 +2688,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -2802,12 +2802,12 @@
    "n_books": 7,
    "p_pin": 0.5752425155380165,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -2862,10 +2862,10 @@
    "n_books": 7,
    "p_pin": 0.5592485549132948,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -2922,12 +2922,12 @@
    "n_books": 7,
    "p_pin": 0.46568752288017223,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -2982,7 +2982,7 @@
    "n_books": 8,
    "p_pin": 0.5189259098086276,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -3156,7 +3156,7 @@
    "n_books": 7,
    "p_pin": 0.516813656616046,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -3210,12 +3210,12 @@
    "n_books": 9,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -3324,12 +3324,12 @@
    "n_books": 8,
    "p_pin": 0.5220625315179022,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -3384,7 +3384,7 @@
    "n_books": 7,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -3438,12 +3438,12 @@
    "n_books": 7,
    "p_pin": 0.48005542492442066,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -3498,10 +3498,10 @@
    "n_books": 9,
    "p_pin": 0.552019544331057,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -3558,7 +3558,7 @@
    "n_books": 6,
    "p_pin": 0.4681754725750388,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -3726,10 +3726,10 @@
    "n_books": 7,
    "p_pin": 0.48335566777885897,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -3786,12 +3786,12 @@
    "n_books": 8,
    "p_pin": 0.4844047834500299,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -3906,12 +3906,12 @@
    "n_books": 9,
    "p_pin": 0.5119230887679982,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -4134,12 +4134,12 @@
    "n_books": 8,
    "p_pin": 0.5180479770491223,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -4194,7 +4194,7 @@
    "n_books": 8,
    "p_pin": 0.5451742213999384,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -4248,7 +4248,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -4362,12 +4362,12 @@
    "n_books": 8,
    "p_pin": 0.496539870895509,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -4422,12 +4422,12 @@
    "n_books": 8,
    "p_pin": 0.5194136615490533,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -4482,10 +4482,10 @@
    "n_books": 8,
    "p_pin": 0.5207944192795663,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -4542,7 +4542,7 @@
    "n_books": 7,
    "p_pin": 0.4936802190857383,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -4596,10 +4596,10 @@
    "n_books": 8,
    "p_pin": 0.5120631181269703,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -4656,10 +4656,10 @@
    "n_books": 7,
    "p_pin": 0.534318687993521,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -4716,10 +4716,10 @@
    "n_books": 7,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -4776,7 +4776,7 @@
    "n_books": 8,
    "p_pin": 0.5147270113896181,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -4830,7 +4830,7 @@
    "n_books": 8,
    "p_pin": 0.4843106323831537,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -4884,7 +4884,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -4938,12 +4938,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -4998,12 +4998,12 @@
    "n_books": 8,
    "p_pin": 0.5063197809142617,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -5025,7 +5025,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 36.4 vs line 41.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 38.7, season 41.6; opp #26 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 22 mph",
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 36.4 vs line 41.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 38.7, season 41.6; opp #26 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 20 mph",
    "bet": {
     "book": "FanDuel",
     "line": 41.5,
@@ -5058,12 +5058,12 @@
    "n_books": 8,
    "p_pin": 0.5315337009858264,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -5118,7 +5118,7 @@
    "n_books": 8,
    "p_pin": 0.4677478655173823,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -5172,7 +5172,7 @@
    "n_books": 7,
    "p_pin": 0.4644588045234248,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -5226,12 +5226,12 @@
    "n_books": 8,
    "p_pin": 0.5311894632990162,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -5286,7 +5286,7 @@
    "n_books": 8,
    "p_pin": 0.5042871286173767,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -5400,10 +5400,10 @@
    "n_books": 7,
    "p_pin": 0.46064772882698607,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -5460,7 +5460,7 @@
    "n_books": 8,
    "p_pin": 0.5180203907597586,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -5514,7 +5514,7 @@
    "n_books": 8,
    "p_pin": 0.47156032216333515,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -5568,7 +5568,7 @@
    "n_books": 9,
    "p_pin": 0.5071558541516185,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -5622,12 +5622,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -5682,12 +5682,12 @@
    "n_books": 7,
    "p_pin": 0.5178047581060049,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -5802,7 +5802,7 @@
    "n_books": 8,
    "p_pin": 0.4895171273820306,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -5856,7 +5856,7 @@
    "n_books": 9,
    "p_pin": 0.5580011752065361,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -5910,7 +5910,7 @@
    "n_books": 8,
    "p_pin": 0.4803805875325703,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -5964,12 +5964,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -6024,10 +6024,10 @@
    "n_books": 8,
    "p_pin": 0.538838139393112,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -6084,10 +6084,10 @@
    "n_books": 8,
    "p_pin": 0.48451303315872973,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -6144,12 +6144,12 @@
    "n_books": 7,
    "p_pin": 0.49017104645861903,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -6204,7 +6204,7 @@
    "n_books": 8,
    "p_pin": 0.5334534192949888,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -6258,7 +6258,7 @@
    "n_books": 8,
    "p_pin": 0.5309506036507255,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -6312,7 +6312,7 @@
    "n_books": 8,
    "p_pin": 0.5086663618052107,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -6366,7 +6366,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -6420,12 +6420,12 @@
    "n_books": 8,
    "p_pin": 0.5042122999157539,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -6480,12 +6480,12 @@
    "n_books": 8,
    "p_pin": 0.5788770448412505,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -6507,7 +6507,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 30.7 vs line 30.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 54% at this number (Pinnacle 58%); last 3 avg 41.7, season 43.0; opp #2 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 30.7 vs line 30.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 54% at this number (Pinnacle 58%); last 3 avg 41.7, season 43.0; opp #2 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 30.5,
@@ -6540,12 +6540,12 @@
    "n_books": 8,
    "p_pin": 0.5163295983839118,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -6567,7 +6567,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 30.8 vs line 24.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 52% at this number (Pinnacle 52%); last 3 avg 48.3, season 44.9; opp #2 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 30.8 vs line 24.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 52% at this number (Pinnacle 52%); last 3 avg 48.3, season 44.9; opp #2 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 24.5,
@@ -6600,12 +6600,12 @@
    "n_books": 8,
    "p_pin": 0.48893745191489174,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -6660,12 +6660,12 @@
    "n_books": 8,
    "p_pin": 0.5020510951544079,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -6720,7 +6720,7 @@
    "n_books": 8,
    "p_pin": 0.47564021253197536,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -6774,7 +6774,7 @@
    "n_books": 8,
    "p_pin": 0.5220625315179022,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -6948,7 +6948,7 @@
    "n_books": 8,
    "p_pin": 0.52722555921157,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -7002,12 +7002,12 @@
    "n_books": 8,
    "p_pin": 0.517269169230204,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -7029,7 +7029,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 17.7 vs line 20.5 | context: 8 other books say 52% at this number (Pinnacle 52%); last 3 avg 24.0, season 20.2; opp #26 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 22 mph",
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 17.7 vs line 20.5 | context: 8 other books say 52% at this number (Pinnacle 52%); last 3 avg 24.0, season 20.2; opp #26 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 20.5,
@@ -7062,7 +7062,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -7116,7 +7116,7 @@
    "n_books": 7,
    "p_pin": 0.4873460435296103,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -7170,12 +7170,12 @@
    "n_books": 9,
    "p_pin": 0.48945992664108945,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -7230,7 +7230,7 @@
    "n_books": 8,
    "p_pin": 0.4843106323831537,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -7284,7 +7284,7 @@
    "n_books": 7,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -7338,10 +7338,10 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -7398,12 +7398,12 @@
    "n_books": 6,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -7458,12 +7458,12 @@
    "n_books": 8,
    "p_pin": 0.5383608351476586,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -7518,10 +7518,10 @@
    "n_books": 8,
    "p_pin": 0.5069723950388093,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -7578,7 +7578,7 @@
    "n_books": 9,
    "p_pin": 0.48933077137674946,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -7866,12 +7866,12 @@
    "n_books": 8,
    "p_pin": 0.4906592119559821,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -7926,7 +7926,7 @@
    "n_books": 8,
    "p_pin": 0.5384583437699346,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -7980,7 +7980,7 @@
    "n_books": 8,
    "p_pin": 0.5008957576127558,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -8034,7 +8034,7 @@
    "n_books": 9,
    "p_pin": 0.468905347777298,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -8088,12 +8088,12 @@
    "n_books": 8,
    "p_pin": 0.5757053191957119,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -8148,7 +8148,7 @@
    "n_books": 7,
    "p_pin": 0.47581391436022547,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -8202,12 +8202,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -8229,7 +8229,7 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 27.3 vs line 26.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 38.0, season 38.2; opp #24 of 32 vs TEs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 27.3 vs line 26.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 38.0, season 38.2; opp #24 of 32 vs TEs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 26.5,
@@ -8262,10 +8262,10 @@
    "n_books": 8,
    "p_pin": 0.48427672955974843,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -8322,12 +8322,12 @@
    "n_books": 8,
    "p_pin": 0.5156893676168463,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -8382,10 +8382,10 @@
    "n_books": 8,
    "p_pin": 0.5150974340305751,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -8442,10 +8442,10 @@
    "n_books": 8,
    "p_pin": 0.4801157681409952,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -8616,12 +8616,12 @@
    "n_books": 8,
    "p_pin": 0.4626879974502988,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -8676,12 +8676,12 @@
    "n_books": 8,
    "p_pin": 0.5198842318590048,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -8736,7 +8736,7 @@
    "n_books": 8,
    "p_pin": 0.4804093265716075,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -8790,7 +8790,7 @@
    "n_books": 7,
    "p_pin": 0.4936802190857383,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -8844,7 +8844,7 @@
    "n_books": 8,
    "p_pin": 0.4913957631661087,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -8898,12 +8898,12 @@
    "n_books": 9,
    "p_pin": 0.5186911073488009,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -8958,12 +8958,12 @@
    "n_books": 8,
    "p_pin": 0.5245655072936606,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -9018,12 +9018,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -9078,10 +9078,10 @@
    "n_books": 8,
    "p_pin": 0.5319771838686109,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -9138,10 +9138,10 @@
    "n_books": 9,
    "p_pin": 0.5137173080673062,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -9198,10 +9198,10 @@
    "n_books": 8,
    "p_pin": 0.4834452232105403,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -9258,12 +9258,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -9318,12 +9318,12 @@
    "n_books": 8,
    "p_pin": 0.5084288604180714,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -9552,7 +9552,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -9606,7 +9606,7 @@
    "n_books": 8,
    "p_pin": 0.4845197237986501,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -9660,7 +9660,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -9714,7 +9714,7 @@
    "n_books": 8,
    "p_pin": 0.5126007777535513,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -9768,12 +9768,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -9795,7 +9795,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 29.0 vs line 28.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 29.3, season 42.3; opp #2 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 29.0 vs line 28.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 29.3, season 42.3; opp #2 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 28.5,
@@ -9888,10 +9888,10 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -9948,12 +9948,12 @@
    "n_books": 7,
    "p_pin": 0.48343022002130365,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -10062,7 +10062,7 @@
    "n_books": 9,
    "p_pin": 0.46823097783863415,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -10116,12 +10116,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -10176,12 +10176,12 @@
    "n_books": 8,
    "p_pin": 0.504546857468391,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -10236,12 +10236,12 @@
    "n_books": 7,
    "p_pin": 0.5177806875197877,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -10296,10 +10296,10 @@
    "n_books": 8,
    "p_pin": 0.4834452232105403,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -10356,7 +10356,7 @@
    "n_books": 8,
    "p_pin": 0.5177806875197877,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -10410,12 +10410,12 @@
    "n_books": 8,
    "p_pin": 0.5165547767894597,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -10470,12 +10470,12 @@
    "n_books": 7,
    "p_pin": 0.4852289512555392,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -10530,12 +10530,12 @@
    "n_books": 7,
    "p_pin": 0.47288032829735643,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -10590,12 +10590,12 @@
    "n_books": 7,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -10617,7 +10617,7 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 20.9 vs line 18.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 50% at this number (Pinnacle 50%); last 3 avg 45.3, season 32.8; opp #24 of 32 vs TEs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 20.9 vs line 18.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 50% at this number (Pinnacle 50%); last 3 avg 45.3, season 32.8; opp #24 of 32 vs TEs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 18.5,
@@ -10650,7 +10650,7 @@
    "n_books": 7,
    "p_pin": 0.4978941161605526,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -10704,12 +10704,12 @@
    "n_books": 9,
    "p_pin": 0.5201514542938739,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -10731,7 +10731,7 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -107 (price says 49% under) \u00b7 our projection 14.1 vs line 17.5 | context: 9 other books say 50% at this number (Pinnacle 52%); last 3 avg 32.3, season 22.8; opp #26 of 32 vs RBs (1 = stingiest); team total 24.0; forecast wind 22 mph",
+   "why": "DK -107 (price says 49% under) \u00b7 our projection 14.1 vs line 17.5 | context: 9 other books say 50% at this number (Pinnacle 52%); last 3 avg 32.3, season 22.8; opp #26 of 32 vs RBs (1 = stingiest); team total 24.0; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 17.5,
@@ -10764,12 +10764,12 @@
    "n_books": 7,
    "p_pin": 0.4978941161605526,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -10824,7 +10824,7 @@
    "n_books": 7,
    "p_pin": 0.48216833095577744,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -10878,12 +10878,12 @@
    "n_books": 7,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -10938,7 +10938,7 @@
    "n_books": 8,
    "p_pin": 0.5263157894736842,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -11052,7 +11052,7 @@
    "n_books": 7,
    "p_pin": 0.48005542492442066,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -11108,12 +11108,12 @@
    "n_books": 8,
    "p_pin": 0.511632272325685,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -11169,12 +11169,12 @@
    "n_books": 8,
    "p_pin": 0.45557776279873435,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -11230,12 +11230,12 @@
    "n_books": 9,
    "p_pin": 0.4626587912250524,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -11257,7 +11257,7 @@
     "pos": "QB"
    },
    "tier": "A",
-   "why": "DK -108 (price says 49% under) \u00b7 our projection 9.2 vs line 13.5 \u00b7 NE a 10.5-pt underdog | context: 9 other books say 48% at this number (Pinnacle 46%); last 3 avg 15.3, season 11.2; opp #24 of 32 vs QBs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -108 (price says 49% under) \u00b7 our projection 9.2 vs line 13.5 \u00b7 NE a 10.5-pt underdog | context: 9 other books say 48% at this number (Pinnacle 46%); last 3 avg 15.3, season 11.2; opp #24 of 32 vs QBs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "FanDuel",
     "line": 15.5,
@@ -11291,12 +11291,12 @@
    "n_books": 8,
    "p_pin": 0.4866209991002167,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -11352,7 +11352,7 @@
    "n_books": 8,
    "p_pin": 0.46399596793602815,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -11529,12 +11529,12 @@
    "n_books": 7,
    "p_pin": 0.5133790008997833,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -11556,7 +11556,7 @@
     "pos": "RB"
    },
    "tier": "A",
-   "why": "DK -112 (price says 50% under) \u00b7 our projection 43.3 vs line 45.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 49% at this number (Pinnacle 51%); last 3 avg 78.3, season 49.1; opp #9 of 32 vs RBs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -112 (price says 50% under) \u00b7 our projection 43.3 vs line 45.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 49% at this number (Pinnacle 51%); last 3 avg 78.3, season 49.1; opp #9 of 32 vs RBs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "FanDuel",
     "line": 47.5,
@@ -11590,12 +11590,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -11651,7 +11651,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -11706,12 +11706,12 @@
    "n_books": 8,
    "p_pin": 0.4941054311247939,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -11767,12 +11767,12 @@
    "n_books": 7,
    "p_pin": 0.4509283819628648,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -11889,7 +11889,7 @@
    "n_books": 8,
    "p_pin": 0.5576157525800619,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -11944,12 +11944,12 @@
    "n_books": 7,
    "p_pin": 0.538400318344608,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -11971,7 +11971,7 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -110 (price says 49% under) \u00b7 our projection 2.0 vs line 2.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 51% at this number (Pinnacle 54%); last 3 avg 2.0, season 2.4; opp #1 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -110 (price says 49% under) \u00b7 our projection 2.0 vs line 2.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 51% at this number (Pinnacle 54%); last 3 avg 2.0, season 2.4; opp #1 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 2.5,
@@ -12005,12 +12005,12 @@
    "n_books": 8,
    "p_pin": 0.5220625315179022,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -12066,12 +12066,12 @@
    "n_books": 7,
    "p_pin": 0.5321946618447039,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -12127,12 +12127,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -12188,7 +12188,7 @@
    "n_books": 7,
    "p_pin": 0.5580991017096494,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -12243,12 +12243,12 @@
    "n_books": 7,
    "p_pin": 0.5345059946841065,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -12270,7 +12270,7 @@
     "pos": "RB"
    },
    "tier": "A",
-   "why": "DK -116 (price says 51% under) \u00b7 our projection 13.2 vs line 20.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 53% at this number (Pinnacle 53%); last 3 avg 18.7, season 24.2; opp #16 of 32 vs RBs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -116 (price says 51% under) \u00b7 our projection 13.2 vs line 20.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 53% at this number (Pinnacle 53%); last 3 avg 18.7, season 24.2; opp #16 of 32 vs RBs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 20.5,
@@ -12304,12 +12304,12 @@
    "n_books": 7,
    "p_pin": 0.5199445750755795,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -12365,12 +12365,12 @@
    "n_books": 9,
    "p_pin": 0.5186911073488009,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -12426,10 +12426,10 @@
    "n_books": 8,
    "p_pin": 0.48427672955974843,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -12487,7 +12487,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -12542,7 +12542,7 @@
    "n_books": 7,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -12597,10 +12597,10 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -12658,12 +12658,12 @@
    "n_books": 6,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -12719,10 +12719,10 @@
    "n_books": 7,
    "p_pin": 0.46064772882698607,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -12780,7 +12780,7 @@
    "n_books": 8,
    "p_pin": 0.5180203907597586,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -12835,7 +12835,7 @@
    "n_books": 8,
    "p_pin": 0.47156032216333515,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -12890,7 +12890,7 @@
    "n_books": 9,
    "p_pin": 0.5071558541516185,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -12945,12 +12945,12 @@
    "n_books": 8,
    "p_pin": 0.5194136615490533,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -13006,10 +13006,10 @@
    "n_books": 8,
    "p_pin": 0.5207944192795663,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -13067,7 +13067,7 @@
    "n_books": 7,
    "p_pin": 0.4936802190857383,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -13183,10 +13183,10 @@
    "n_books": 7,
    "p_pin": 0.48335566777885897,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -13244,12 +13244,12 @@
    "n_books": 8,
    "p_pin": 0.4844047834500299,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -13366,12 +13366,12 @@
    "n_books": 9,
    "p_pin": 0.5119230887679982,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -13427,10 +13427,10 @@
    "n_books": 9,
    "p_pin": 0.552019544331057,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -13488,7 +13488,7 @@
    "n_books": 6,
    "p_pin": 0.4681754725750388,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -13604,7 +13604,7 @@
    "n_books": 7,
    "p_pin": 0.516813656616046,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -13659,12 +13659,12 @@
    "n_books": 9,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -13720,7 +13720,7 @@
    "n_books": 8,
    "p_pin": 0.5189259098086276,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -13775,7 +13775,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -13830,12 +13830,12 @@
    "n_books": 7,
    "p_pin": 0.46568752288017223,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -13891,7 +13891,7 @@
    "n_books": 7,
    "p_pin": 0.48005542492442066,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -14007,12 +14007,12 @@
    "n_books": 9,
    "p_pin": 0.5201514542938739,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -14034,7 +14034,7 @@
     "pos": "RB"
    },
    "tier": "C",
-   "why": "DK -107 (price says 49% under) \u00b7 our projection 14.1 vs line 17.5 | context: 9 other books say 50% at this number (Pinnacle 52%); last 3 avg 32.3, season 22.8; opp #26 of 32 vs RBs (1 = stingiest); team total 24.0; forecast wind 22 mph",
+   "why": "DK -107 (price says 49% under) \u00b7 our projection 14.1 vs line 17.5 | context: 9 other books say 50% at this number (Pinnacle 52%); last 3 avg 32.3, season 22.8; opp #26 of 32 vs RBs (1 = stingiest); team total 24.0; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 17.5,
@@ -14068,12 +14068,12 @@
    "n_books": 7,
    "p_pin": 0.4978941161605526,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -14129,7 +14129,7 @@
    "n_books": 7,
    "p_pin": 0.48216833095577744,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -14184,12 +14184,12 @@
    "n_books": 8,
    "p_pin": 0.504546857468391,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -14245,12 +14245,12 @@
    "n_books": 7,
    "p_pin": 0.5177806875197877,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -14306,10 +14306,10 @@
    "n_books": 8,
    "p_pin": 0.4834452232105403,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -14367,7 +14367,7 @@
    "n_books": 8,
    "p_pin": 0.5177806875197877,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -14422,12 +14422,12 @@
    "n_books": 8,
    "p_pin": 0.5165547767894597,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -14483,12 +14483,12 @@
    "n_books": 7,
    "p_pin": 0.4852289512555392,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -14605,10 +14605,10 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -14666,12 +14666,12 @@
    "n_books": 7,
    "p_pin": 0.48343022002130365,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -14727,7 +14727,7 @@
    "n_books": 8,
    "p_pin": 0.5263157894736842,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -14782,12 +14782,12 @@
    "n_books": 9,
    "p_pin": 0.48945992664108945,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -14843,12 +14843,12 @@
    "n_books": 8,
    "p_pin": 0.5245655072936606,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -14904,12 +14904,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -14965,10 +14965,10 @@
    "n_books": 8,
    "p_pin": 0.5319771838686109,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -15026,10 +15026,10 @@
    "n_books": 9,
    "p_pin": 0.5137173080673062,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -15087,10 +15087,10 @@
    "n_books": 8,
    "p_pin": 0.4834452232105403,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -15148,12 +15148,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -15209,12 +15209,12 @@
    "n_books": 8,
    "p_pin": 0.5084288604180714,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -15392,7 +15392,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -15447,7 +15447,7 @@
    "n_books": 8,
    "p_pin": 0.4845197237986501,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -15563,12 +15563,12 @@
    "n_books": 8,
    "p_pin": 0.5156893676168463,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -15624,10 +15624,10 @@
    "n_books": 8,
    "p_pin": 0.5150974340305751,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -15685,10 +15685,10 @@
    "n_books": 8,
    "p_pin": 0.4801157681409952,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -15807,12 +15807,12 @@
    "n_books": 8,
    "p_pin": 0.4626879974502988,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -15868,12 +15868,12 @@
    "n_books": 8,
    "p_pin": 0.5198842318590048,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -15929,7 +15929,7 @@
    "n_books": 8,
    "p_pin": 0.4804093265716075,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -15984,12 +15984,12 @@
    "n_books": 8,
    "p_pin": 0.5383608351476586,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -16045,10 +16045,10 @@
    "n_books": 8,
    "p_pin": 0.5069723950388093,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -16106,7 +16106,7 @@
    "n_books": 9,
    "p_pin": 0.48933077137674946,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -16344,12 +16344,12 @@
    "n_books": 8,
    "p_pin": 0.4906592119559821,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -16405,7 +16405,7 @@
    "n_books": 8,
    "p_pin": 0.5384583437699346,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -16460,7 +16460,7 @@
    "n_books": 8,
    "p_pin": 0.5008957576127558,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -16515,7 +16515,7 @@
    "n_books": 9,
    "p_pin": 0.468905347777298,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -16570,12 +16570,12 @@
    "n_books": 8,
    "p_pin": 0.5757053191957119,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -16631,7 +16631,7 @@
    "n_books": 7,
    "p_pin": 0.4936802190857383,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -16686,12 +16686,12 @@
    "n_books": 8,
    "p_pin": 0.48893745191489174,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -16747,12 +16747,12 @@
    "n_books": 8,
    "p_pin": 0.5020510951544079,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -16808,7 +16808,7 @@
    "n_books": 8,
    "p_pin": 0.47564021253197536,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -16863,7 +16863,7 @@
    "n_books": 8,
    "p_pin": 0.5220625315179022,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -17040,7 +17040,7 @@
    "n_books": 8,
    "p_pin": 0.52722555921157,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -17095,12 +17095,12 @@
    "n_books": 8,
    "p_pin": 0.517269169230204,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -17122,7 +17122,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 17.7 vs line 20.5 | context: 8 other books say 52% at this number (Pinnacle 52%); last 3 avg 24.0, season 20.2; opp #26 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 22 mph",
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 17.7 vs line 20.5 | context: 8 other books say 52% at this number (Pinnacle 52%); last 3 avg 24.0, season 20.2; opp #26 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 20.5,
@@ -17156,7 +17156,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -17211,7 +17211,7 @@
    "n_books": 8,
    "p_pin": 0.4913957631661087,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -17266,7 +17266,7 @@
    "n_books": 7,
    "p_pin": 0.47581391436022547,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -17321,12 +17321,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -17382,12 +17382,12 @@
    "n_books": 7,
    "p_pin": 0.5178047581060049,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -17504,7 +17504,7 @@
    "n_books": 8,
    "p_pin": 0.4895171273820306,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -17559,7 +17559,7 @@
    "n_books": 9,
    "p_pin": 0.5580011752065361,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -17614,7 +17614,7 @@
    "n_books": 8,
    "p_pin": 0.4803805875325703,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -17669,12 +17669,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -17730,10 +17730,10 @@
    "n_books": 8,
    "p_pin": 0.538838139393112,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -17791,10 +17791,10 @@
    "n_books": 8,
    "p_pin": 0.48451303315872973,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -17852,12 +17852,12 @@
    "n_books": 7,
    "p_pin": 0.49017104645861903,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -17913,7 +17913,7 @@
    "n_books": 8,
    "p_pin": 0.5334534192949888,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -17968,7 +17968,7 @@
    "n_books": 8,
    "p_pin": 0.5309506036507255,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -18023,7 +18023,7 @@
    "n_books": 8,
    "p_pin": 0.5086663618052107,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -18078,7 +18078,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -18133,12 +18133,12 @@
    "n_books": 8,
    "p_pin": 0.5042122999157539,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -18194,12 +18194,12 @@
    "n_books": 7,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -18255,7 +18255,7 @@
    "n_books": 7,
    "p_pin": 0.4873460435296103,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -18310,10 +18310,10 @@
    "n_books": 8,
    "p_pin": 0.5120631181269703,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -18371,10 +18371,10 @@
    "n_books": 7,
    "p_pin": 0.534318687993521,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -18432,10 +18432,10 @@
    "n_books": 7,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.0,
+    "wind": 8.6,
     "rain": 0.0,
     "temp": 41.0,
     "windy": false,
@@ -18493,7 +18493,7 @@
    "n_books": 8,
    "p_pin": 0.5147270113896181,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -18548,7 +18548,7 @@
    "n_books": 8,
    "p_pin": 0.4843106323831537,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -18603,7 +18603,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -18658,12 +18658,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -18719,12 +18719,12 @@
    "n_books": 8,
    "p_pin": 0.5063197809142617,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -18746,7 +18746,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 36.4 vs line 41.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 38.7, season 41.6; opp #26 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 22 mph",
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 36.4 vs line 41.5 | context: 8 other books say 51% at this number (Pinnacle 51%); last 3 avg 38.7, season 41.6; opp #26 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 20 mph",
    "bet": {
     "book": "FanDuel",
     "line": 41.5,
@@ -18780,12 +18780,12 @@
    "n_books": 8,
    "p_pin": 0.5315337009858264,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -18841,12 +18841,12 @@
    "n_books": 7,
    "p_pin": 0.47288032829735643,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -18902,12 +18902,12 @@
    "n_books": 7,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -18929,7 +18929,7 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -109 (price says 49% under) \u00b7 our projection 20.9 vs line 18.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 50% at this number (Pinnacle 50%); last 3 avg 45.3, season 32.8; opp #24 of 32 vs TEs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -109 (price says 49% under) \u00b7 our projection 20.9 vs line 18.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 50% at this number (Pinnacle 50%); last 3 avg 45.3, season 32.8; opp #24 of 32 vs TEs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 18.5,
@@ -18963,12 +18963,12 @@
    "n_books": 8,
    "p_pin": 0.5180479770491223,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -19024,7 +19024,7 @@
    "n_books": 8,
    "p_pin": 0.5451742213999384,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -19079,7 +19079,7 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -19134,7 +19134,7 @@
    "n_books": 8,
    "p_pin": 0.4677478655173823,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -19189,7 +19189,7 @@
    "n_books": 7,
    "p_pin": 0.4644588045234248,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -19244,7 +19244,7 @@
    "n_books": 9,
    "p_pin": 0.46823097783863415,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -19299,12 +19299,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -19360,7 +19360,7 @@
    "n_books": 7,
    "p_pin": 0.4978941161605526,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -19415,12 +19415,12 @@
    "n_books": 8,
    "p_pin": 0.5311894632990162,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -19476,7 +19476,7 @@
    "n_books": 8,
    "p_pin": 0.5042871286173767,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -19592,7 +19592,7 @@
    "n_books": 8,
    "p_pin": 0.5126007777535513,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -19647,12 +19647,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -19674,7 +19674,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -111 (price says 50% under) \u00b7 our projection 29.0 vs line 28.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 29.3, season 42.3; opp #2 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -111 (price says 50% under) \u00b7 our projection 29.0 vs line 28.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 29.3, season 42.3; opp #2 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 28.5,
@@ -19708,12 +19708,12 @@
    "n_books": 8,
    "p_pin": 0.496539870895509,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:47Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
     "wind": 7.3,
     "rain": 0.0,
-    "temp": 48.0,
+    "temp": 43.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -19769,12 +19769,12 @@
    "n_books": 8,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -19796,7 +19796,7 @@
     "pos": "TE"
    },
    "tier": "C",
-   "why": "DK -113 (price says 50% under) \u00b7 our projection 27.3 vs line 26.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 38.0, season 38.2; opp #24 of 32 vs TEs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -113 (price says 50% under) \u00b7 our projection 27.3 vs line 26.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 50% at this number (Pinnacle 50%); last 3 avg 38.0, season 38.2; opp #24 of 32 vs TEs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 26.5,
@@ -19830,7 +19830,7 @@
    "n_books": 7,
    "p_pin": 0.5,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -19885,7 +19885,7 @@
    "n_books": 8,
    "p_pin": 0.4843106323831537,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -20001,12 +20001,12 @@
    "n_books": 8,
    "p_pin": 0.5788770448412505,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -20028,7 +20028,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 30.7 vs line 30.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 54% at this number (Pinnacle 58%); last 3 avg 41.7, season 43.0; opp #2 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 30.7 vs line 30.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 54% at this number (Pinnacle 58%); last 3 avg 41.7, season 43.0; opp #2 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 30.5,
@@ -20062,12 +20062,12 @@
    "n_books": 8,
    "p_pin": 0.5163295983839118,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -20089,7 +20089,7 @@
     "pos": "WR"
    },
    "tier": "C",
-   "why": "DK -115 (price says 51% under) \u00b7 our projection 30.8 vs line 24.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 52% at this number (Pinnacle 52%); last 3 avg 48.3, season 44.9; opp #2 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -115 (price says 51% under) \u00b7 our projection 30.8 vs line 24.5 \u00b7 NE a 10.5-pt underdog | context: 8 other books say 52% at this number (Pinnacle 52%); last 3 avg 48.3, season 44.9; opp #2 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 24.5,
@@ -20184,12 +20184,12 @@
    "n_books": 8,
    "p_pin": 0.5220625315179022,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -20306,12 +20306,12 @@
    "n_books": 7,
    "p_pin": 0.5752425155380165,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -20367,10 +20367,10 @@
    "n_books": 7,
    "p_pin": 0.5592485549132948,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -20428,12 +20428,12 @@
    "n_books": 7,
    "p_pin": 0.5580991017096494,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -20455,7 +20455,7 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -125 (price says 52% under) \u00b7 our projection 1.1 vs line 1.5 | context: 7 other books say 54% at this number (Pinnacle 56%); last 3 avg 1.3, season 1.2; opp #21 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 22 mph",
+   "why": "DK -125 (price says 52% under) \u00b7 our projection 1.1 vs line 1.5 | context: 7 other books say 54% at this number (Pinnacle 56%); last 3 avg 1.3, season 1.2; opp #21 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 1.5,
@@ -20489,7 +20489,7 @@
    "n_books": 7,
    "p_pin": 0.5199445750755795,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -20544,12 +20544,12 @@
    "n_books": 7,
    "p_pin": 0.5284396778366649,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -20605,12 +20605,12 @@
    "n_books": 7,
    "p_pin": 0.5617785378366823,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -20666,10 +20666,10 @@
    "n_books": 7,
    "p_pin": 0.5671898628565468,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -20727,12 +20727,12 @@
    "n_books": 7,
    "p_pin": 0.48005542492442066,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:49Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 6.2,
-    "rain": 0.02,
-    "temp": 37.0,
+    "wind": 8.0,
+    "rain": 0.0,
+    "temp": 42.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -20788,7 +20788,7 @@
    "n_books": 7,
    "p_pin": 0.5284396778366649,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -20843,12 +20843,12 @@
    "n_books": 7,
    "p_pin": 0.5445113525056423,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:18Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 9.8,
+    "wind": 7.2,
     "rain": 0.0,
-    "temp": 50.0,
+    "temp": 46.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -20904,12 +20904,12 @@
    "n_books": 6,
    "p_pin": null,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:48Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 7.7,
+    "wind": 8.5,
     "rain": 0.0,
-    "temp": 40.0,
+    "temp": 44.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -20965,10 +20965,10 @@
    "n_books": 7,
    "p_pin": 0.5293093080639476,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 11.2,
+    "wind": 9.9,
     "rain": 0.0,
     "temp": 54.0,
     "windy": false,
@@ -21026,7 +21026,7 @@
    "n_books": 7,
    "p_pin": 0.5635965299740279,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -21081,12 +21081,12 @@
    "n_books": 4,
    "p_pin": 0.5263157894736842,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:50Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 5.7,
+    "wind": 7.0,
     "rain": 0.0,
-    "temp": 62.0,
+    "temp": 64.0,
     "windy": false,
     "wet": false,
     "freezing": false
@@ -21264,7 +21264,7 @@
    "n_books": 8,
    "p_pin": 0.5412124539251825,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "retractable",
     "outdoor": false
    },
@@ -21319,7 +21319,7 @@
    "n_books": 7,
    "p_pin": 0.5168918918918919,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -21435,7 +21435,7 @@
    "n_books": 7,
    "p_pin": 0.5498210585797701,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:19Z",
     "roof": "dome",
     "outdoor": false
    },
@@ -21490,12 +21490,12 @@
    "n_books": 7,
    "p_pin": 0.5754599184217098,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -21517,7 +21517,7 @@
     "pos": "TE"
    },
    "tier": "A",
-   "why": "DK -147 (price says 56% under) \u00b7 our projection 1.4 vs line 1.5 | context: 7 other books say 57% at this number (Pinnacle 58%); last 3 avg 2.3, season 2.0; opp #10 of 32 vs TEs (1 = stingiest); team total 24.0; forecast wind 22 mph",
+   "why": "DK -147 (price says 56% under) \u00b7 our projection 1.4 vs line 1.5 | context: 7 other books say 57% at this number (Pinnacle 58%); last 3 avg 2.3, season 2.0; opp #10 of 32 vs TEs (1 = stingiest); team total 24.0; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 1.5,
@@ -21551,12 +21551,12 @@
    "n_books": 7,
    "p_pin": 0.5794621026894865,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -21578,7 +21578,7 @@
     "pos": "WR"
    },
    "tier": "A",
-   "why": "DK -149 (price says 56% under) \u00b7 our projection 3.3 vs line 3.5 | context: 7 other books say 56% at this number (Pinnacle 58%); last 3 avg 3.0, season 4.5; opp #21 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 22 mph",
+   "why": "DK -149 (price says 56% under) \u00b7 our projection 3.3 vs line 3.5 | context: 7 other books say 56% at this number (Pinnacle 58%); last 3 avg 3.0, season 4.5; opp #21 of 32 vs WRs (1 = stingiest); team total 24.0; forecast wind 20 mph",
    "bet": {
     "book": "DraftKings",
     "line": 3.5,
@@ -21612,12 +21612,12 @@
    "n_books": 7,
    "p_pin": 0.5713702544563886,
    "wx": {
-    "fetched_at": "2026-12-19T16:39:51Z",
+    "fetched_at": "2026-12-20T15:00:20Z",
     "roof": "outdoors",
     "outdoor": true,
-    "wind": 21.8,
+    "wind": 20.0,
     "rain": 0.0,
-    "temp": 57.0,
+    "temp": 56.0,
     "windy": true,
     "wet": false,
     "freezing": false
@@ -21639,7 +21639,7 @@
     "pos": "WR"
    },
    "tier": "B",
-   "why": "DK -143 (price says 56% under) \u00b7 our projection 2.6 vs line 2.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 56% at this number (Pinnacle 57%); last 3 avg 3.3, season 3.2; opp #1 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+   "why": "DK -143 (price says 56% under) \u00b7 our projection 2.6 vs line 2.5 \u00b7 NE a 10.5-pt underdog | context: 7 other books say 56% at this number (Pinnacle 57%); last 3 avg 3.3, season 3.2; opp #1 of 32 vs WRs (1 = stingiest); team total 13.5; forecast wind 20 mph",
    "bet": {
     "book": "FanDuel",
     "line": 2.5,
@@ -21677,12 +21677,12 @@
      "n_books": 7,
      "p_pin": 0.5199445750755795,
      "wx": {
-      "fetched_at": "2026-12-19T16:39:50Z",
+      "fetched_at": "2026-12-20T15:00:20Z",
       "roof": "outdoors",
       "outdoor": true,
-      "wind": 5.7,
+      "wind": 7.0,
       "rain": 0.0,
-      "temp": 62.0,
+      "temp": 64.0,
       "windy": false,
       "wet": false,
       "freezing": false
@@ -21747,12 +21747,12 @@
      "n_books": 8,
      "p_pin": 0.511632272325685,
      "wx": {
-      "fetched_at": "2026-12-19T16:39:50Z",
+      "fetched_at": "2026-12-20T15:00:20Z",
       "roof": "outdoors",
       "outdoor": true,
-      "wind": 5.7,
+      "wind": 7.0,
       "rain": 0.0,
-      "temp": 62.0,
+      "temp": 64.0,
       "windy": false,
       "wet": false,
       "freezing": false
@@ -21808,12 +21808,12 @@
      "n_books": 8,
      "p_pin": 0.45557776279873435,
      "wx": {
-      "fetched_at": "2026-12-19T16:39:49Z",
+      "fetched_at": "2026-12-20T15:00:19Z",
       "roof": "outdoors",
       "outdoor": true,
-      "wind": 6.2,
-      "rain": 0.02,
-      "temp": 37.0,
+      "wind": 8.0,
+      "rain": 0.0,
+      "temp": 42.0,
       "windy": false,
       "wet": false,
       "freezing": false
@@ -21878,12 +21878,12 @@
      "n_books": 8,
      "p_pin": 0.511632272325685,
      "wx": {
-      "fetched_at": "2026-12-19T16:39:50Z",
+      "fetched_at": "2026-12-20T15:00:20Z",
       "roof": "outdoors",
       "outdoor": true,
-      "wind": 5.7,
+      "wind": 7.0,
       "rain": 0.0,
-      "temp": 62.0,
+      "temp": 64.0,
       "windy": false,
       "wet": false,
       "freezing": false
@@ -21939,12 +21939,12 @@
      "n_books": 8,
      "p_pin": 0.45557776279873435,
      "wx": {
-      "fetched_at": "2026-12-19T16:39:49Z",
+      "fetched_at": "2026-12-20T15:00:19Z",
       "roof": "outdoors",
       "outdoor": true,
-      "wind": 6.2,
-      "rain": 0.02,
-      "temp": 37.0,
+      "wind": 8.0,
+      "rain": 0.0,
+      "temp": 42.0,
       "windy": false,
       "wet": false,
       "freezing": false
@@ -22000,12 +22000,12 @@
      "n_books": 9,
      "p_pin": 0.4626587912250524,
      "wx": {
-      "fetched_at": "2026-12-19T16:39:51Z",
+      "fetched_at": "2026-12-20T15:00:20Z",
       "roof": "outdoors",
       "outdoor": true,
-      "wind": 21.8,
+      "wind": 20.0,
       "rain": 0.0,
-      "temp": 57.0,
+      "temp": 56.0,
       "windy": true,
       "wet": false,
       "freezing": false
@@ -22027,7 +22027,7 @@
       "pos": "QB"
      },
      "tier": "A",
-     "why": "DK -108 (price says 49% under) \u00b7 our projection 9.2 vs line 13.5 \u00b7 NE a 10.5-pt underdog | context: 9 other books say 48% at this number (Pinnacle 46%); last 3 avg 15.3, season 11.2; opp #24 of 32 vs QBs (1 = stingiest); team total 13.5; forecast wind 22 mph",
+     "why": "DK -108 (price says 49% under) \u00b7 our projection 9.2 vs line 13.5 \u00b7 NE a 10.5-pt underdog | context: 9 other books say 48% at this number (Pinnacle 46%); last 3 avg 15.3, season 11.2; opp #24 of 32 vs QBs (1 = stingiest); team total 13.5; forecast wind 20 mph",
      "bet": {
       "book": "FanDuel",
       "line": 15.5,
@@ -22061,7 +22061,7 @@
      "n_books": 8,
      "p_pin": 0.46399596793602815,
      "wx": {
-      "fetched_at": "2026-12-19T16:39:51Z",
+      "fetched_at": "2026-12-20T15:00:20Z",
       "roof": "dome",
       "outdoor": false
      },
@@ -22177,12 +22177,12 @@
      "n_books": 9,
      "p_pin": 0.5186911073488009,
      "wx": {
-      "fetched_at": "2026-12-19T16:39:48Z",
+      "fetched_at": "2026-12-20T15:00:18Z",
       "roof": "outdoors",
       "outdoor": true,
-      "wind": 9.8,
+      "wind": 7.2,
       "rain": 0.0,
-      "temp": 50.0,
+      "temp": 46.0,
       "windy": false,
       "wet": false,
       "freezing": false
