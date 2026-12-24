@@ -7065,3 +7065,582 @@ season,week,event,player,market,line,our proj,conf,z,edge,p(hit)%,p edge,book %,
 2026,14,Week 14 Monday,Brenton Strange,receptions,3.5,4.0,—,-0.01,-0.0,50,-4.3,55,-1,UNDER,fanduel -136,2026-12-17T13:34:42,0.0,win,1.02,3.5,-136.0,fanduel,0.0,5.0,3.5
 2026,14,Week 14 Monday,Jakobi Meyers,receptions,4.5,5.2,—,0.01,0.0,50,-5.8,56,1,OVER,draftkings -143,2026-12-17T13:34:42,9.0,win,1.06,4.5,-143.0,draftkings,0.0,5.0,4.5
 2026,14,Week 14 Monday,Darnell Washington,receptions,1.5,1.9,—,-0.01,-0.0,50,-7.1,58,-2,UNDER,draftkings -158,2026-12-17T13:34:42,1.0,win,0.81,1.5,-158.0,draftkings,0.0,5.0,1.5
+2026,15,Week 15 Thursday,Ladd McConkey,receptions,5.5,4.5,strong,-0.61,-1.5,64,7.1,57,-27,UNDER,draftkings -146,2026-12-24T08:26:23,3.0,win,1.14,5.5,-146.0,draftkings,0.0,5.0,4.0
+2026,15,Week 15 Thursday,Keaton Mitchell,receptions,1.0,2.1,solid,0.34,0.5,58,9.6,48,49,OVER,fanduel +158,2026-12-24T08:26:23,1.0,push,1.05,0.5,-178.0,draftkings,1.0,5.0,1.5
+2026,15,Week 15 Thursday,Derius Davis,receptions,1.5,1.2,solid,-0.41,-0.6,60,8.7,51,-42,UNDER,draftkings -118,2026-12-24T08:26:23,4.0,loss,1.48,1.5,-118.0,draftkings,0.0,5.0,0.9
+2026,15,Week 15 Thursday,Oronde Gadsden II,receptions,1.5,1.3,solid,-0.36,-0.6,58,-3.2,62,-37,UNDER,draftkings -187,2026-12-24T08:26:23,1.0,win,0.63,1.5,-187.0,draftkings,0.0,5.0,0.9
+2026,15,Week 15 Thursday,Brock Purdy,pass TD,2.5,2.7,lean,0.16,0.2,54,16.8,37,8,OVER,draftkings +160,2026-12-24T08:26:23,3.0,win,0.98,2.5,160.0,draftkings,0.0,5.0,2.7
+2026,15,Week 15 Thursday,Omarion Hampton,receptions,1.5,1.5,lean,-0.27,-0.4,56,11.5,45,-28,UNDER,fanduel +112,2026-12-24T08:26:23,4.0,loss,1.15,1.5,112.0,fanduel,0.0,5.0,1.1
+2026,15,Week 15 Thursday,Mike Evans,receptions,3.5,3.3,lean,-0.27,-0.6,56,8.9,48,-16,UNDER,draftkings -102,2026-12-24T08:26:23,5.0,loss,1.22,3.5,-102.0,draftkings,0.0,5.0,2.9
+2026,15,Week 15 Thursday,Deebo Samuel,rec yds,39.0,39.4,lean,-0.28,-8.3,57,6.9,50,-21,UNDER,draftkings -110,2026-12-24T08:26:23,51.0,loss,1.19,39.5,-110.0,draftkings,1.0,5.0,30.7
+2026,15,Week 15 Thursday,Keaton Mitchell,rec yds,3.5,12.1,lean,0.27,4.7,56,6.9,50,135,OVER,fanduel -102,2026-12-24T08:26:23,3.0,loss,1.05,2.5,-119.0,draftkings,2.0,5.0,8.2
+2026,15,Week 15 Thursday,Ladd McConkey,rec yds,65.5,61.8,lean,-0.29,-11.2,57,6.8,50,-17,UNDER,draftkings -113,2026-12-24T08:26:23,33.0,win,1.14,65.5,-113.0,draftkings,0.0,5.0,54.3
+2026,15,Week 15 Thursday,Charlie Kolar,rec yds,7.0,17.4,lean,0.26,4.9,56,6.4,50,69,OVER,draftkings -110,2026-12-24T08:26:23,52.0,win,0.78,6.5,-110.0,draftkings,1.0,5.0,11.9
+2026,15,Week 15 Thursday,George Kittle,rec yds,55.0,52.0,lean,-0.27,-9.2,56,6.2,50,-17,UNDER,draftkings -113,2026-12-24T08:26:23,38.0,win,1.01,55.5,-113.0,fanduel,1.0,5.0,45.8
+2026,15,Week 15 Thursday,Mike Evans,rec yds,53.5,51.2,lean,-0.25,-8.5,56,6.0,50,-16,UNDER,draftkings -111,2026-12-24T08:26:23,106.0,loss,1.22,53.5,-111.0,draftkings,0.0,5.0,45.0
+2026,15,Week 15 Thursday,Justin Herbert,pass yds,223.5,215.1,lean,0.21,16.5,55,5.2,50,7,OVER,draftkings -111,2026-12-24T08:26:23,291.0,win,0.99,220.5,-113.0,fanduel,6.0,5.0,240.0
+2026,15,Week 15 Thursday,Quentin Johnston,rec yds,44.0,42.4,lean,-0.22,-6.7,55,4.9,50,-15,UNDER,fanduel -113,2026-12-24T08:26:23,62.0,loss,1.12,44.5,-114.0,draftkings,1.0,5.0,37.3
+2026,15,Week 15 Thursday,Kaelon Black,rush yds,34.0,30.0,lean,-0.46,-12.3,54,4.3,50,-36,UNDER,draftkings -111,2026-12-24T08:26:23,31.0,win,0.81,35.5,-111.0,draftkings,3.0,5.0,21.7
+2026,15,Week 15 Thursday,Derius Davis,rec yds,14.0,15.1,lean,-0.18,-3.7,54,4.0,50,-27,UNDER,fanduel -113,2026-12-24T08:26:23,44.0,loss,1.48,14.5,-115.0,draftkings,1.0,5.0,10.3
+2026,15,Week 15 Thursday,Deebo Samuel,receptions,3.5,3.5,lean,-0.21,-0.4,55,2.3,53,-12,UNDER,draftkings -124,2026-12-24T08:26:23,4.0,loss,1.19,3.5,-124.0,draftkings,0.0,5.0,3.1
+2026,15,Week 15 Thursday,George Kittle,receptions,4.5,4.4,lean,-0.28,-0.6,57,-1.5,58,-14,UNDER,fanduel -160,2026-12-24T08:26:23,4.0,win,1.01,4.5,-160.0,fanduel,0.0,5.0,3.9
+2026,15,Week 15 Thursday,Charlie Kolar,receptions,1.5,1.7,lean,-0.17,-0.3,54,-4.5,58,-17,UNDER,fanduel -160,2026-12-24T08:26:23,5.0,loss,0.78,1.5,-160.0,fanduel,0.0,5.0,1.2
+2026,15,Week 15 Thursday,Justin Herbert,pass TD,1.5,1.1,lean,-0.21,-0.2,55,-5.4,60,-16,UNDER,draftkings -157,2026-12-24T08:26:23,2.0,loss,0.99,1.5,-157.0,draftkings,0.0,5.0,1.3
+2026,15,Week 15 Thursday,Quentin Johnston,receptions,2.5,2.8,—,-0.03,-0.1,51,10.1,41,-2,UNDER,draftkings +134,2026-12-24T08:26:23,6.0,loss,1.12,2.5,134.0,draftkings,0.0,5.0,2.4
+2026,15,Week 15 Thursday,Christian McCaffrey,receptions,3.5,3.8,—,-0.08,-0.2,52,7.1,45,-5,UNDER,fanduel +112,2026-12-24T08:26:23,7.0,loss,1.04,3.5,112.0,fanduel,0.0,5.0,3.3
+2026,15,Week 15 Thursday,David Njoku,receptions,2.5,2.8,—,-0.01,-0.0,50,5.5,45,-1,UNDER,fanduel +112,2026-12-24T08:26:23,4.0,loss,1.03,2.5,112.0,fanduel,0.0,5.0,2.5
+2026,15,Week 15 Thursday,Keenan Allen,receptions,3.5,4.1,—,0.07,0.1,52,5.2,46,4,OVER,fanduel +106,2026-12-24T08:26:23,2.0,loss,0.87,3.5,106.0,fanduel,0.0,5.0,3.6
+2026,15,Week 15 Thursday,Oronde Gadsden II,rec yds,7.5,14.3,—,0.12,2.2,53,3.0,50,30,OVER,draftkings -110,2026-12-24T08:26:23,7.0,loss,0.63,7.5,-110.0,draftkings,0.0,5.0,9.7
+2026,15,Week 15 Thursday,Keenan Allen,rec yds,36.5,45.5,—,0.12,3.5,53,2.8,50,10,OVER,draftkings -113,2026-12-24T08:26:23,13.0,loss,0.87,35.5,-113.0,fanduel,2.0,5.0,40.0
+2026,15,Week 15 Thursday,Christian McCaffrey,rec yds,34.0,39.7,—,-0.11,-3.1,53,2.5,50,-9,UNDER,fanduel -113,2026-12-24T08:26:23,113.0,loss,1.04,34.5,-114.0,draftkings,1.0,5.0,30.9
+2026,15,Week 15 Thursday,Omarion Hampton,rec yds,9.5,10.7,—,-0.12,-2.2,53,2.3,50,-24,UNDER,fanduel -113,2026-12-24T08:26:23,22.0,loss,1.15,9.5,-113.0,fanduel,0.0,5.0,7.3
+2026,15,Week 15 Thursday,Keaton Mitchell,rush yds,4.5,10.2,—,0.15,2.9,50,1.2,49,63,OVER,fanduel -106,2026-12-24T08:26:23,6.0,win,1.05,4.5,-106.0,fanduel,0.0,5.0,7.4
+2026,15,Week 15 Thursday,Brock Purdy,pass yds,260.5,272.1,—,0.04,2.7,51,0.8,50,1,OVER,draftkings -113,2026-12-24T08:26:23,327.0,win,0.98,259.5,-113.0,fanduel,2.0,5.0,263.2
+2026,15,Week 15 Thursday,David Njoku,rec yds,21.5,28.1,—,0.02,0.4,50,0.6,50,2,OVER,draftkings -110,2026-12-24T08:26:23,48.0,win,1.03,21.5,-110.0,draftkings,0.0,5.0,21.9
+2026,15,Week 15 Thursday,Christian McCaffrey,rush yds,62.5,62.2,—,-0.18,-6.2,50,0.0,50,-10,UNDER,draftkings -112,2026-12-24T08:26:23,39.0,win,1.04,63.5,-112.0,draftkings,2.0,5.0,56.3
+2026,15,Week 15 Thursday,Omarion Hampton,rush yds,55.0,58.3,—,-0.07,-2.2,50,0.0,50,-4,UNDER,draftkings -112,2026-12-24T08:26:23,44.0,win,1.15,55.5,-112.0,draftkings,1.0,5.0,52.8
+2026,15,Week 15 Thursday,Justin Herbert,rush yds,25.5,32.9,—,-0.07,-1.6,50,-0.3,50,-6,UNDER,fanduel -113,2026-12-24T08:26:23,8.0,win,0.99,26.5,-115.0,draftkings,2.0,5.0,23.9
+2026,15,Week 15 Thursday,Brock Purdy,rush yds,18.0,18.8,—,-0.2,-4.5,50,-0.3,50,-25,UNDER,fanduel -113,2026-12-24T08:26:23,15.0,win,0.98,18.5,-115.0,draftkings,1.0,5.0,13.5
+2026,15,Week 15 Saturday,Zach Charbonnet,receptions,2.0,1.5,strong,-0.57,-0.9,63,13.3,50,-48,UNDER,fanduel +140,2026-12-24T08:26:24,1.0,win,1.16,2.5,-177.0,draftkings,1.0,5.0,1.1
+2026,15,Week 15 Saturday,Sam Darnold,pass TD,1.5,2.1,strong,0.55,0.6,63,12.5,50,43,OVER,draftkings -113,2026-12-24T08:26:24,2.0,win,0.87,1.5,-113.0,draftkings,0.0,5.0,2.1
+2026,15,Week 15 Saturday,Joe Milton,pass TD,0.5,0.9,strong,0.5,0.5,62,5.4,56,104,OVER,fanduel -138,2026-12-24T08:26:24,1.0,win,1.03,0.5,-138.0,fanduel,0.0,5.0,1.0
+2026,15,Week 15 Saturday,DeVonta Smith,receptions,5.5,4.8,strong,-0.53,-1.3,62,4.7,58,-24,UNDER,draftkings -151,2026-12-24T08:26:24,4.0,win,1.0,5.5,-151.0,draftkings,0.0,5.0,4.2
+2026,15,Week 15 Saturday,Tory Horton,rec yds,0.5,11.1,solid,0.43,7.0,60,13.7,46,1402,OVER,draftkings +112,2026-12-24T08:26:24,9.0,win,0.48,0.5,112.0,draftkings,0.0,5.0,7.5
+2026,15,Week 15 Saturday,Jaxon Smith-Njigba,receptions,7.0,6.6,solid,-0.44,-1.2,60,9.8,50,-18,UNDER,fanduel +106,2026-12-24T08:26:24,5.0,win,0.93,7.5,-142.0,draftkings,1.0,5.0,5.8
+2026,15,Week 15 Saturday,Joe Milton,pass yds,165.5,177.6,solid,0.41,32.7,60,9.6,50,20,OVER,draftkings -112,2026-12-24T08:26:24,235.0,win,1.03,163.5,-113.0,fanduel,4.0,5.0,198.2
+2026,15,Week 15 Saturday,Makai Lemon,rec yds,27.5,42.5,solid,0.39,9.9,59,8.9,50,36,OVER,draftkings -113,2026-12-24T08:26:24,64.0,win,0.88,26.5,-113.0,fanduel,2.0,5.0,37.4
+2026,15,Week 15 Saturday,Saquon Barkley,receptions,1.0,1.0,lean,-0.2,-0.3,55,7.6,47,-29,UNDER,fanduel +194,2026-12-24T08:26:24,2.0,loss,0.93,1.5,-199.0,draftkings,1.0,5.0,0.7
+2026,15,Week 15 Saturday,Zach Charbonnet,rush yds,72.0,56.6,lean,-0.56,-20.8,57,6.5,50,-29,UNDER,fanduel -113,2026-12-24T08:26:24,60.0,win,1.16,73.5,-114.0,draftkings,3.0,5.0,51.2
+2026,15,Week 15 Saturday,Jaxon Smith-Njigba,rec yds,105.0,105.1,lean,-0.25,-12.6,56,5.7,50,-12,UNDER,draftkings -113,2026-12-24T08:26:24,65.0,win,0.93,107.5,-113.0,draftkings,5.0,5.0,92.4
+2026,15,Week 15 Saturday,Emanuel Wilson,rush yds,37.0,56.7,lean,0.52,14.3,56,5.4,50,39,OVER,fanduel -113,2026-12-24T08:26:24,49.0,win,0.69,36.5,-114.0,draftkings,1.0,5.0,51.3
+2026,15,Week 15 Saturday,Zach Ertz,rec yds,10.0,20.7,lean,0.21,4.1,55,5.0,50,41,OVER,draftkings -112,2026-12-24T08:26:24,12.0,win,0.6,9.5,-113.0,fanduel,1.0,5.0,14.1
+2026,15,Week 15 Saturday,Zach Charbonnet,rec yds,11.0,11.1,lean,-0.17,-3.5,54,4.5,50,-31,UNDER,draftkings -109,2026-12-24T08:26:24,7.0,win,1.16,11.5,-109.0,draftkings,1.0,5.0,7.5
+2026,15,Week 15 Saturday,AJ Barner,rec yds,19.0,29.3,lean,0.17,3.9,54,4.0,50,20,OVER,draftkings -113,2026-12-24T08:26:24,48.0,win,1.14,18.5,-113.0,draftkings,1.0,5.0,22.9
+2026,15,Week 15 Saturday,Eli Stowers,receptions,1.5,1.7,lean,-0.17,-0.3,54,3.2,51,-17,UNDER,fanduel -114,2026-12-24T08:26:24,4.0,loss,0.82,1.5,-114.0,fanduel,0.0,5.0,1.2
+2026,15,Week 15 Saturday,Elijah Moore,receptions,1.5,1.5,lean,-0.26,-0.4,56,-0.6,57,-27,UNDER,draftkings -151,2026-12-24T08:26:24,2.0,loss,1.11,1.5,-151.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Saturday,Emanuel Wilson,receptions,0.5,1.0,lean,0.18,0.2,54,-4.6,59,47,OVER,draftkings -164,2026-12-24T08:26:24,3.0,win,0.69,0.5,-164.0,draftkings,0.0,5.0,0.7
+2026,15,Week 15 Saturday,Cooper Kupp,receptions,1.5,2.0,—,-0.04,-0.1,51,5.2,46,-4,UNDER,draftkings +107,2026-12-24T08:26:24,6.0,loss,0.83,1.5,107.0,draftkings,0.0,5.0,1.4
+2026,15,Week 15 Saturday,Tory Horton,receptions,0.5,0.9,—,0.09,0.1,52,3.9,48,23,OVER,draftkings -104,2026-12-24T08:26:24,1.0,win,0.48,0.5,-104.0,draftkings,0.0,5.0,0.6
+2026,15,Week 15 Saturday,Emanuel Wilson,rec yds,3.0,7.9,—,0.14,2.4,53,2.9,50,79,OVER,draftkings -109,2026-12-24T08:26:24,37.0,win,0.69,2.5,-120.0,fanduel,1.0,5.0,5.4
+2026,15,Week 15 Saturday,Sam Darnold,pass yds,213.0,222.2,—,0.09,7.0,52,2.2,50,3,OVER,draftkings -111,2026-12-24T08:26:24,221.0,win,0.87,210.5,-113.0,fanduel,5.0,5.0,220.0
+2026,15,Week 15 Saturday,Cooper Kupp,rec yds,16.5,23.6,—,0.09,1.9,52,2.0,50,11,OVER,draftkings -113,2026-12-24T08:26:24,46.0,win,0.83,16.5,-113.0,draftkings,0.0,5.0,18.4
+2026,15,Week 15 Saturday,Tank Bigsby,rush yds,9.0,18.0,—,0.2,4.0,50,1.4,49,44,OVER,fanduel -102,2026-12-24T08:26:24,13.0,win,0.68,8.5,-110.0,draftkings,1.0,5.0,13.0
+2026,15,Week 15 Saturday,DeVonta Smith,rec yds,61.5,67.4,—,-0.06,-2.3,51,1.3,50,-4,UNDER,fanduel -113,2026-12-24T08:26:24,99.0,loss,1.0,63.5,-114.0,draftkings,4.0,5.0,59.2
+2026,15,Week 15 Saturday,Eli Stowers,rec yds,13.0,20.1,—,0.03,0.7,51,1.3,49,5,OVER,draftkings -107,2026-12-24T08:26:24,38.0,win,0.82,12.5,-107.0,draftkings,1.0,5.0,13.7
+2026,15,Week 15 Saturday,Joe Milton,rush yds,19.0,15.3,—,-0.35,-7.9,52,1.3,50,-42,UNDER,fanduel -113,2026-12-24T08:26:24,34.0,loss,1.03,19.5,-115.0,draftkings,1.0,5.0,11.1
+2026,15,Week 15 Saturday,Saquon Barkley,rec yds,5.0,7.8,—,0.02,0.3,50,0.9,50,6,OVER,draftkings -106,2026-12-24T08:26:24,19.0,win,0.93,4.5,-115.0,fanduel,1.0,5.0,5.3
+2026,15,Week 15 Saturday,Elijah Moore,rec yds,12.0,18.4,—,0.03,0.5,51,0.3,50,4,OVER,fanduel -113,2026-12-24T08:26:24,22.0,win,1.11,11.5,-115.0,draftkings,1.0,5.0,12.5
+2026,15,Week 15 Saturday,Sam Darnold,rush yds,5.5,11.2,—,0.14,2.6,50,0.0,50,47,OVER,draftkings -112,2026-12-24T08:26:24,-1.0,loss,0.87,5.5,-112.0,draftkings,0.0,5.0,8.1
+2026,15,Week 15 Saturday,Rashid Shaheed,rec yds,19.0,24.6,—,0.01,0.2,50,-0.1,50,1,OVER,fanduel -113,2026-12-24T08:26:24,0.0,loss,1.02,17.5,-113.0,fanduel,3.0,5.0,19.2
+2026,15,Week 15 Saturday,Saquon Barkley,rush yds,45.5,47.2,—,-0.09,-2.8,50,-0.3,50,-6,UNDER,fanduel -113,2026-12-24T08:26:24,37.0,win,0.93,46.5,-115.0,draftkings,2.0,5.0,42.7
+2026,15,Week 15 Saturday,AJ Barner,receptions,2.5,2.7,—,-0.08,-0.1,52,-2.9,55,-6,UNDER,draftkings -132,2026-12-24T08:26:24,3.0,loss,1.14,2.5,-132.0,draftkings,0.0,5.0,2.4
+2026,15,Week 15 Saturday,Zach Ertz,receptions,1.5,2.0,—,-0.06,-0.1,51,-3.4,55,-6,UNDER,draftkings -127,2026-12-24T08:26:24,2.0,loss,0.6,1.5,-127.0,draftkings,0.0,5.0,1.4
+2026,15,Week 15 Saturday,Makai Lemon,receptions,3.5,4.0,—,-0.01,-0.0,50,-4.4,55,-1,UNDER,draftkings -129,2026-12-24T08:26:24,4.0,loss,0.88,3.5,-129.0,draftkings,0.0,5.0,3.5
+2026,15,Week 15 Saturday,Rashid Shaheed,receptions,1.5,2.1,—,0.0,0.0,50,-6.8,57,0,OVER,fanduel -148,2026-12-24T08:26:24,0.0,loss,1.02,1.5,-148.0,fanduel,0.0,5.0,1.5
+2026,15,Week 15 Saturday,Caleb Williams,pass TD,1.5,2.2,strong,0.59,0.7,63,6.5,57,46,OVER,fanduel -140,2026-12-24T08:26:24,1.0,loss,1.01,1.5,-140.0,fanduel,0.0,5.0,2.2
+2026,15,Week 15 Saturday,Luther Burden III,receptions,4.5,4.3,solid,-0.31,-0.7,57,11.9,45,-15,UNDER,draftkings +114,2026-12-24T08:26:24,6.0,loss,1.14,4.5,114.0,draftkings,0.0,5.0,3.8
+2026,15,Week 15 Saturday,Josh Allen,pass TD,1.5,2.0,solid,0.42,0.5,60,7.8,52,33,OVER,fanduel -120,2026-12-24T08:26:24,4.0,win,1.09,1.5,-120.0,fanduel,0.0,5.0,2.0
+2026,15,Week 15 Saturday,DJ Moore,rec yds,61.0,56.8,solid,-0.3,-11.1,57,7.4,50,-18,UNDER,draftkings -110,2026-12-24T08:26:24,113.0,loss,1.13,61.5,-110.0,draftkings,1.0,5.0,49.9
+2026,15,Week 15 Saturday,Sam Roush,receptions,2.5,2.2,solid,-0.31,-0.6,57,2.2,55,-22,UNDER,fanduel -140,2026-12-24T08:26:24,3.0,loss,1.27,2.5,-140.0,fanduel,0.0,5.0,1.9
+2026,15,Week 15 Saturday,Kalif Raymond,receptions,3.5,3.1,solid,-0.38,-0.8,59,-1.0,60,-22,UNDER,draftkings -172,2026-12-24T08:26:24,3.0,win,1.1,3.5,-172.0,draftkings,0.0,5.0,2.7
+2026,15,Week 15 Saturday,Tyrell Shavers,rec yds,4.5,13.3,lean,0.26,4.6,56,7.3,49,102,OVER,fanduel -102,2026-12-24T08:26:24,0.0,loss,0.58,3.5,-112.0,draftkings,2.0,5.0,9.1
+2026,15,Week 15 Saturday,D'Andre Swift,rec yds,16.5,15.7,lean,-0.27,-5.8,56,6.8,50,-35,UNDER,draftkings -108,2026-12-24T08:26:24,40.0,loss,0.9,16.5,-108.0,draftkings,0.0,5.0,10.7
+2026,15,Week 15 Saturday,Josh Allen,pass yds,253.0,238.7,lean,-0.22,-16.7,55,5.3,50,-7,UNDER,draftkings -111,2026-12-24T08:26:24,296.0,loss,1.09,253.5,-111.0,draftkings,1.0,5.0,236.3
+2026,15,Week 15 Saturday,Zavion Thomas,rec yds,9.0,19.0,lean,0.2,3.9,55,5.2,50,44,OVER,draftkings -109,2026-12-24T08:26:24,6.0,loss,0.81,8.5,-113.0,fanduel,1.0,5.0,12.9
+2026,15,Week 15 Saturday,Luther Burden III,rec yds,59.5,59.2,lean,-0.21,-7.5,55,4.7,50,-13,UNDER,fanduel -113,2026-12-24T08:26:24,92.0,loss,1.14,60.5,-114.0,draftkings,2.0,5.0,52.0
+2026,15,Week 15 Saturday,Josh Allen,rush yds,40.0,36.5,lean,-0.48,-13.5,55,4.7,50,-34,UNDER,draftkings -112,2026-12-24T08:26:24,47.0,loss,1.09,40.5,-112.0,draftkings,1.0,5.0,26.5
+2026,15,Week 15 Saturday,Tyrell Shavers,receptions,0.5,1.0,lean,0.17,0.2,54,3.5,51,44,OVER,fanduel -114,2026-12-24T08:26:24,0.0,loss,0.58,0.5,-114.0,fanduel,0.0,5.0,0.7
+2026,15,Week 15 Saturday,D'Andre Swift,receptions,2.5,2.5,lean,-0.16,-0.3,54,2.5,51,-12,UNDER,fanduel -118,2026-12-24T08:26:24,4.0,loss,0.9,2.5,-118.0,fanduel,0.0,5.0,2.2
+2026,15,Week 15 Saturday,Rome Odunze,receptions,4.5,4.7,lean,-0.17,-0.4,54,2.2,52,-9,UNDER,draftkings -118,2026-12-24T08:26:24,5.0,loss,1.06,4.5,-118.0,draftkings,0.0,5.0,4.1
+2026,15,Week 15 Saturday,DJ Moore,receptions,4.5,4.5,lean,-0.24,-0.5,56,1.5,54,-12,UNDER,fanduel -136,2026-12-24T08:26:24,6.0,loss,1.13,4.5,-136.0,fanduel,0.0,5.0,4.0
+2026,15,Week 15 Saturday,James Cook,receptions,1.5,1.8,lean,-0.15,-0.2,54,0.4,53,-16,UNDER,draftkings -127,2026-12-24T08:26:24,0.0,win,0.88,1.5,-127.0,draftkings,0.0,5.0,1.3
+2026,15,Week 15 Saturday,Kyle Monangai,receptions,1.5,1.5,lean,-0.26,-0.4,56,-4.4,61,-27,UNDER,fanduel -180,2026-12-24T08:26:24,1.0,win,0.83,1.5,-180.0,fanduel,0.0,5.0,1.1
+2026,15,Week 15 Saturday,Zavion Thomas,receptions,1.5,1.5,lean,-0.28,-0.4,57,-9.1,66,-30,UNDER,draftkings -219,2026-12-24T08:26:24,1.0,win,0.81,1.5,-219.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Saturday,Ty Johnson,rush yds,1.5,5.6,—,0.14,2.5,50,4.7,45,167,OVER,draftkings +109,2026-12-24T08:26:24,0.0,loss,1.02,1.5,109.0,draftkings,0.0,5.0,4.0
+2026,15,Week 15 Saturday,James Cook,rush yds,90.5,80.3,—,-0.43,-17.8,54,3.3,50,-20,UNDER,fanduel -113,2026-12-24T08:26:24,115.0,loss,0.88,90.5,-113.0,fanduel,0.0,5.0,72.7
+2026,15,Week 15 Saturday,Dalton Kincaid,rec yds,39.5,40.6,—,-0.13,-3.8,53,3.1,50,-10,UNDER,draftkings -112,2026-12-24T08:26:24,6.0,win,1.02,39.5,-112.0,draftkings,0.0,5.0,35.7
+2026,15,Week 15 Saturday,Ty Johnson,rec yds,14.5,16.8,—,-0.15,-3.1,53,3.1,50,-21,UNDER,fanduel -113,2026-12-24T08:26:24,24.0,loss,1.02,14.5,-113.0,fanduel,0.0,5.0,11.4
+2026,15,Week 15 Saturday,Keon Coleman,rec yds,18.5,26.9,—,0.11,2.5,53,2.6,50,13,OVER,draftkings -112,2026-12-24T08:26:24,23.0,win,0.91,18.5,-112.0,draftkings,0.0,5.0,21.0
+2026,15,Week 15 Saturday,Sam Roush,rec yds,22.0,25.6,—,-0.09,-2.1,52,2.5,50,-9,UNDER,draftkings -108,2026-12-24T08:26:24,22.0,push,1.27,22.5,-113.0,fanduel,1.0,5.0,19.9
+2026,15,Week 15 Saturday,Kyle Monangai,rec yds,7.0,12.1,—,0.07,1.3,52,2.5,49,18,OVER,fanduel -102,2026-12-24T08:26:24,17.0,win,0.83,6.5,-115.0,draftkings,1.0,5.0,8.3
+2026,15,Week 15 Saturday,Dawson Knox,rec yds,10.5,18.5,—,0.11,2.1,53,2.4,50,20,OVER,draftkings -113,2026-12-24T08:26:24,0.0,loss,0.82,10.5,-113.0,draftkings,0.0,5.0,12.6
+2026,15,Week 15 Saturday,Kyle Monangai,rush yds,38.5,38.8,—,-0.37,-10.3,52,2.0,50,-27,UNDER,draftkings -113,2026-12-24T08:26:24,42.0,loss,0.83,38.5,-113.0,draftkings,0.0,5.0,28.2
+2026,15,Week 15 Saturday,Rome Odunze,rec yds,63.0,68.9,—,-0.06,-2.4,52,1.8,50,-4,UNDER,draftkings -110,2026-12-24T08:26:24,102.0,loss,1.06,63.5,-110.0,draftkings,1.0,5.0,60.6
+2026,15,Week 15 Saturday,James Cook,rec yds,9.0,12.8,—,-0.02,-0.3,50,1.2,49,-3,UNDER,draftkings -104,2026-12-24T08:26:24,0.0,win,0.88,9.5,-113.0,fanduel,1.0,5.0,8.7
+2026,15,Week 15 Saturday,Caleb Williams,rush yds,17.5,14.6,—,-0.31,-7.0,51,0.8,50,-40,UNDER,draftkings -112,2026-12-24T08:26:24,48.0,loss,1.01,17.5,-112.0,draftkings,0.0,5.0,10.5
+2026,15,Week 15 Saturday,Ray Davis,rush yds,2.5,7.5,—,0.16,2.9,50,0.7,49,118,OVER,fanduel -106,2026-12-24T08:26:24,-3.0,loss,1.0,2.5,-106.0,fanduel,0.0,5.0,5.4
+2026,15,Week 15 Saturday,Kalif Raymond,rec yds,27.5,35.0,—,-0.01,-0.3,50,0.6,50,-1,UNDER,draftkings -109,2026-12-24T08:26:24,46.0,loss,1.1,27.5,-109.0,draftkings,0.0,5.0,27.2
+2026,15,Week 15 Saturday,Keon Coleman,receptions,1.5,1.9,—,-0.09,-0.1,52,0.4,52,-9,UNDER,fanduel -120,2026-12-24T08:26:24,3.0,loss,0.91,1.5,-120.0,fanduel,0.0,5.0,1.4
+2026,15,Week 15 Saturday,Caleb Williams,pass yds,253.0,260.5,—,-0.01,-1.0,50,0.2,50,0,UNDER,draftkings -113,2026-12-24T08:26:24,391.0,loss,1.01,255.5,-113.0,draftkings,5.0,5.0,252.0
+2026,15,Week 15 Saturday,Khalil Shakir,rec yds,56.0,63.4,—,-0.01,-0.3,50,0.2,50,-1,UNDER,draftkings -112,2026-12-24T08:26:24,130.0,loss,0.97,56.5,-112.0,draftkings,1.0,5.0,55.7
+2026,15,Week 15 Saturday,Dalton Kincaid,receptions,3.5,3.7,—,-0.12,-0.2,53,-0.0,53,-7,UNDER,draftkings -128,2026-12-24T08:26:24,1.0,win,1.02,3.5,-128.0,draftkings,0.0,5.0,3.3
+2026,15,Week 15 Saturday,D'Andre Swift,rush yds,46.5,46.4,—,-0.15,-4.5,50,0.0,50,-10,UNDER,draftkings -112,2026-12-24T08:26:24,25.0,win,0.9,46.5,-112.0,draftkings,0.0,5.0,42.0
+2026,15,Week 15 Saturday,Khalil Shakir,receptions,4.5,5.0,—,-0.06,-0.1,51,-0.8,52,-3,UNDER,fanduel -122,2026-12-24T08:26:24,5.0,loss,0.97,4.5,-122.0,fanduel,0.0,5.0,4.4
+2026,15,Week 15 Saturday,Dawson Knox,receptions,1.5,1.8,—,-0.13,-0.2,53,-4.8,58,-13,UNDER,fanduel -160,2026-12-24T08:26:24,0.0,win,0.82,1.5,-160.0,fanduel,0.0,5.0,1.3
+2026,15,Week 15 Saturday,Ty Johnson,receptions,1.5,2.1,—,0.02,0.0,51,-7.5,58,2,OVER,fanduel -158,2026-12-24T08:26:24,2.0,win,1.02,1.5,-158.0,fanduel,0.0,5.0,1.5
+2026,15,Week 15 Sunday,Zachariah Branch,receptions,2.5,1.8,strong,-0.68,-1.2,65,13.2,52,-49,UNDER,fanduel -122,2026-12-24T08:26:24,3.0,loss,1.14,2.5,-122.0,fanduel,0.0,5.0,1.3
+2026,15,Week 15 Sunday,Austin Ekeler,receptions,2.5,2.0,strong,-0.6,-1.1,64,3.7,60,-43,UNDER,draftkings -170,2026-12-24T08:26:24,0.0,win,0.94,2.5,-170.0,draftkings,0.0,5.0,1.4
+2026,15,Week 15 Sunday,Drake London,receptions,6.0,5.7,solid,-0.38,-1.0,59,10.4,48,-16,UNDER,fanduel +118,2026-12-24T08:26:24,0.0,win,1.05,6.5,-133.0,draftkings,1.0,5.0,5.0
+2026,15,Week 15 Sunday,Zachariah Branch,rec yds,22.0,19.4,solid,-0.37,-8.8,59,9.1,50,-40,UNDER,draftkings -108,2026-12-24T08:26:24,81.0,loss,1.14,22.5,-113.0,fanduel,1.0,5.0,13.2
+2026,15,Week 15 Sunday,Andy Dalton,pass yds,209.0,241.7,solid,0.39,30.3,59,8.9,50,14,OVER,fanduel -113,2026-12-24T08:26:24,309.0,win,1.26,207.5,-113.0,fanduel,3.0,5.0,239.3
+2026,15,Week 15 Sunday,Bijan Robinson,rec yds,27.5,25.1,solid,-0.31,-7.9,57,6.9,50,-29,UNDER,fanduel -113,2026-12-24T08:26:24,37.0,loss,1.01,28.5,-113.0,fanduel,2.0,5.0,19.6
+2026,15,Week 15 Sunday,Jahan Dotson,receptions,1.5,2.3,solid,0.32,0.5,57,2.3,55,33,OVER,fanduel -138,2026-12-24T08:26:24,4.0,win,1.01,1.5,-138.0,fanduel,0.0,5.0,2.0
+2026,15,Week 15 Sunday,Jacory Croskey-Merritt,receptions,0.5,1.6,solid,0.47,0.6,61,-3.8,65,124,OVER,fanduel -205,2026-12-24T08:26:24,0.0,loss,1.02,0.5,-205.0,fanduel,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Treylon Burks,receptions,1.5,1.8,lean,-0.16,-0.2,54,8.6,45,-17,UNDER,draftkings +116,2026-12-24T08:26:24,3.0,loss,1.11,1.5,116.0,draftkings,0.0,5.0,1.2
+2026,15,Week 15 Sunday,Stefon Diggs,receptions,4.5,4.5,lean,-0.27,-0.6,56,6.7,50,-13,UNDER,fanduel -108,2026-12-24T08:26:24,5.0,loss,1.15,4.5,-108.0,fanduel,0.0,5.0,3.9
+2026,15,Week 15 Sunday,Jacory Croskey-Merritt,rec yds,2.5,10.3,lean,0.26,4.5,56,6.2,50,181,OVER,draftkings -113,2026-12-24T08:26:24,0.0,loss,1.02,2.5,-113.0,draftkings,0.0,5.0,7.0
+2026,15,Week 15 Sunday,Drake London,rec yds,79.5,80.0,lean,-0.21,-9.2,55,5.3,50,-12,UNDER,draftkings -110,2026-12-24T08:26:24,0.0,win,1.05,80.5,-110.0,draftkings,2.0,5.0,70.3
+2026,15,Week 15 Sunday,Bijan Robinson,receptions,3.5,3.3,lean,-0.28,-0.6,57,4.5,52,-16,UNDER,draftkings -124,2026-12-24T08:26:24,3.0,win,1.01,3.5,-124.0,draftkings,0.0,5.0,2.9
+2026,15,Week 15 Sunday,Jayden Daniels,rush yds,30.0,46.2,lean,0.46,11.8,54,4.2,50,39,OVER,draftkings -113,2026-12-24T08:26:24,21.0,loss,1.15,28.5,-113.0,draftkings,3.0,5.0,41.8
+2026,15,Week 15 Sunday,Jayden Daniels,pass TD,1.5,1.2,lean,-0.16,-0.2,54,0.2,54,-13,UNDER,fanduel -132,2026-12-24T08:26:24,2.0,loss,1.15,1.5,-132.0,fanduel,0.0,5.0,1.3
+2026,15,Week 15 Sunday,Andy Dalton,pass TD,1.5,1.2,lean,-0.15,-0.2,54,-13.7,67,-12,UNDER,fanduel -250,2026-12-24T08:26:24,3.0,loss,1.26,1.5,-250.0,fanduel,0.0,5.0,1.3
+2026,15,Week 15 Sunday,Chig Okonkwo,rec yds,35.0,43.7,—,0.12,3.4,53,3.2,50,10,OVER,draftkings -109,2026-12-24T08:26:24,9.0,loss,0.91,33.5,-113.0,fanduel,3.0,5.0,38.4
+2026,15,Week 15 Sunday,Antonio Williams,rec yds,31.0,35.8,—,-0.12,-3.1,53,3.1,50,-10,UNDER,draftkings -109,2026-12-24T08:26:24,46.0,loss,1.14,31.5,-109.0,draftkings,1.0,5.0,27.9
+2026,15,Week 15 Sunday,Kyle Pitts,rec yds,34.5,39.7,—,-0.13,-3.6,53,3.0,50,-10,UNDER,draftkings -113,2026-12-24T08:26:24,57.0,loss,0.91,34.5,-113.0,draftkings,0.0,5.0,30.9
+2026,15,Week 15 Sunday,Treylon Burks,rec yds,25.5,28.5,—,-0.13,-3.3,53,2.8,50,-13,UNDER,fanduel -113,2026-12-24T08:26:24,44.0,loss,1.11,25.5,-113.0,fanduel,0.0,5.0,22.2
+2026,15,Week 15 Sunday,Jacory Croskey-Merritt,rush yds,63.5,55.1,—,-0.39,-13.7,53,2.7,50,-22,UNDER,draftkings -112,2026-12-24T08:26:24,34.0,win,1.02,63.5,-112.0,draftkings,0.0,5.0,49.8
+2026,15,Week 15 Sunday,Austin Ekeler,rec yds,11.0,13.6,—,-0.09,-1.8,52,2.3,50,-16,UNDER,draftkings -110,2026-12-24T08:26:24,0.0,win,0.94,11.5,-110.0,draftkings,1.0,5.0,9.2
+2026,15,Week 15 Sunday,Stefon Diggs,rec yds,48.0,51.6,—,-0.08,-2.6,52,1.7,50,-6,UNDER,fanduel -113,2026-12-24T08:26:24,74.0,loss,1.15,48.5,-115.0,draftkings,1.0,5.0,45.4
+2026,15,Week 15 Sunday,Jahan Dotson,rec yds,25.5,34.8,—,0.06,1.6,52,1.6,50,6,OVER,draftkings -111,2026-12-24T08:26:24,80.0,win,1.01,24.5,-113.0,fanduel,2.0,5.0,27.1
+2026,15,Week 15 Sunday,Kyle Pitts,receptions,3.5,3.9,—,-0.03,-0.1,51,1.4,49,-2,UNDER,draftkings -105,2026-12-24T08:26:24,6.0,loss,0.91,3.5,-105.0,draftkings,0.0,5.0,3.4
+2026,15,Week 15 Sunday,Brian Robinson Jr.,rush yds,17.0,19.4,—,-0.13,-3.0,50,0.5,50,-18,UNDER,draftkings -108,2026-12-24T08:26:24,36.0,loss,0.81,17.5,-108.0,draftkings,1.0,5.0,14.0
+2026,15,Week 15 Sunday,Austin Ekeler,rush yds,17.5,24.2,—,0.0,0.0,50,0.3,50,0,OVER,draftkings -109,2026-12-24T08:26:24,25.0,win,0.94,17.5,-109.0,draftkings,0.0,5.0,17.5
+2026,15,Week 15 Sunday,Rachaad White,rush yds,9.5,19.1,—,0.21,4.3,50,0.3,50,45,OVER,draftkings -109,2026-12-24T08:26:24,0.0,loss,0.82,9.5,-109.0,draftkings,0.0,5.0,13.8
+2026,15,Week 15 Sunday,Jayden Daniels,pass yds,215.5,192.5,—,-0.01,-0.7,50,0.1,50,0,UNDER,draftkings -113,2026-12-24T08:26:24,192.0,win,1.15,215.5,-113.0,draftkings,0.0,5.0,214.8
+2026,15,Week 15 Sunday,Bijan Robinson,rush yds,77.0,77.2,—,-0.19,-7.2,50,-0.2,50,-9,UNDER,fanduel -113,2026-12-24T08:26:24,68.0,win,1.01,78.5,-114.0,draftkings,3.0,5.0,69.8
+2026,15,Week 15 Sunday,Andy Dalton,rush yds,1.5,2.2,—,0.01,0.1,50,-0.5,51,8,OVER,draftkings -103,2026-12-24T08:26:24,-1.0,loss,1.26,0.5,-128.0,fanduel,2.0,5.0,1.6
+2026,15,Week 15 Sunday,Chig Okonkwo,receptions,3.5,4.2,—,0.1,0.2,52,-3.7,56,6,OVER,draftkings -148,2026-12-24T08:26:24,1.0,loss,0.91,3.5,-148.0,draftkings,0.0,5.0,3.7
+2026,15,Week 15 Sunday,Antonio Williams,receptions,2.5,3.0,—,0.09,0.2,52,-6.4,58,6,OVER,fanduel -158,2026-12-24T08:26:24,4.0,win,1.14,2.5,-158.0,fanduel,0.0,5.0,2.7
+2026,15,Week 15 Sunday,Zay Flowers,receptions,5.5,5.3,solid,-0.35,-0.9,58,14.3,44,-16,UNDER,fanduel +116,2026-12-24T08:26:24,6.0,loss,1.14,5.5,116.0,fanduel,0.0,5.0,4.6
+2026,15,Week 15 Sunday,Michael Pittman Jr.,rec yds,10.5,24.2,solid,0.42,8.4,60,9.7,50,80,OVER,draftkings -113,2026-12-24T08:26:24,-1.0,loss,0.88,10.5,-113.0,draftkings,0.0,5.0,18.9
+2026,15,Week 15 Sunday,Germie Bernard,rec yds,20.0,37.2,solid,0.39,9.0,59,8.8,50,45,OVER,fanduel -113,2026-12-24T08:26:24,46.0,win,0.91,19.5,-115.0,draftkings,1.0,5.0,29.0
+2026,15,Week 15 Sunday,Zay Flowers,rec yds,81.0,76.3,solid,-0.32,-14.0,58,7.6,50,-17,UNDER,draftkings -112,2026-12-24T08:26:24,44.0,win,1.14,81.5,-112.0,draftkings,1.0,5.0,67.0
+2026,15,Week 15 Sunday,DK Metcalf,receptions,3.5,3.3,lean,-0.28,-0.6,57,6.8,50,-16,UNDER,draftkings -111,2026-12-24T08:26:24,6.0,loss,1.08,3.5,-111.0,draftkings,0.0,5.0,2.9
+2026,15,Week 15 Sunday,Justice Hill,rec yds,19.0,18.8,lean,-0.27,-6.2,56,6.2,50,-33,UNDER,fanduel -113,2026-12-24T08:26:24,39.0,loss,0.81,20.5,-115.0,draftkings,3.0,5.0,12.8
+2026,15,Week 15 Sunday,Mason Rudolph,pass yds,203.0,221.3,lean,0.21,16.1,55,5.0,50,8,OVER,draftkings -111,2026-12-24T08:26:24,209.0,win,1.32,201.5,-113.0,fanduel,3.0,5.0,219.1
+2026,15,Week 15 Sunday,Darnell Washington,rec yds,15.0,24.6,lean,0.19,4.1,55,5.0,50,28,OVER,draftkings -108,2026-12-24T08:26:24,10.0,loss,0.82,14.5,-113.0,fanduel,1.0,5.0,19.1
+2026,15,Week 15 Sunday,Jacoby Brissett,pass yds,232.0,254.3,lean,0.18,14.1,54,4.4,50,6,OVER,draftkings -111,2026-12-24T08:26:24,181.0,loss,0.93,230.5,-111.0,draftkings,3.0,5.0,246.1
+2026,15,Week 15 Sunday,Ja'Kobi Lane,rec yds,19.0,29.2,lean,0.17,3.8,54,4.3,50,20,OVER,draftkings -109,2026-12-24T08:26:24,63.0,win,0.81,18.5,-109.0,draftkings,1.0,5.0,22.8
+2026,15,Week 15 Sunday,Pat Freiermuth,rec yds,28.5,31.2,lean,-0.16,-4.2,54,3.8,50,-15,UNDER,draftkings -113,2026-12-24T08:26:24,42.0,loss,1.04,28.5,-113.0,draftkings,0.0,5.0,24.3
+2026,15,Week 15 Sunday,Josh Cuevas,receptions,1.5,1.5,lean,-0.26,-0.4,56,1.2,55,-27,UNDER,draftkings -134,2026-12-24T08:26:24,0.0,win,0.74,1.5,-134.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Matthew Hibner,receptions,1.5,1.6,lean,-0.22,-0.3,55,0.9,54,-22,UNDER,draftkings -133,2026-12-24T08:26:24,1.0,win,0.8,1.5,-133.0,draftkings,0.0,5.0,1.2
+2026,15,Week 15 Sunday,Mason Rudolph,pass TD,1.5,1.0,lean,-0.3,-0.3,57,-3.3,60,-23,UNDER,fanduel -176,2026-12-24T08:26:24,0.0,win,1.32,1.5,-176.0,fanduel,0.0,5.0,1.2
+2026,15,Week 15 Sunday,Jacoby Brissett,pass TD,1.5,1.2,lean,-0.16,-0.2,54,-13.4,67,-13,UNDER,draftkings -250,2026-12-24T08:26:24,0.0,win,0.93,1.5,-250.0,draftkings,0.0,5.0,1.3
+2026,15,Week 15 Sunday,Michael Pittman Jr.,receptions,1.5,2.1,—,0.01,0.0,50,10.5,40,1,OVER,draftkings +137,2026-12-24T08:26:24,1.0,loss,0.88,1.5,137.0,draftkings,0.0,5.0,1.5
+2026,15,Week 15 Sunday,Justice Hill,receptions,2.5,2.8,—,-0.02,-0.0,50,6.7,44,-1,UNDER,draftkings +130,2026-12-24T08:26:24,6.0,loss,0.81,2.5,130.0,draftkings,0.0,5.0,2.5
+2026,15,Week 15 Sunday,Derrick Henry,receptions,1.5,1.9,—,-0.08,-0.1,52,5.2,47,-9,UNDER,draftkings +103,2026-12-24T08:26:24,3.0,loss,1.06,1.5,103.0,draftkings,0.0,5.0,1.4
+2026,15,Week 15 Sunday,Rashod Bateman,receptions,1.5,1.9,—,-0.09,-0.1,52,4.9,47,-10,UNDER,draftkings -101,2026-12-24T08:26:24,0.0,win,1.16,1.5,-101.0,draftkings,0.0,5.0,1.4
+2026,15,Week 15 Sunday,Mark Andrews,receptions,2.5,2.9,—,0.04,0.1,51,4.7,46,3,OVER,draftkings +107,2026-12-24T08:26:24,3.0,win,1.05,2.5,107.0,draftkings,0.0,5.0,2.6
+2026,15,Week 15 Sunday,DK Metcalf,rec yds,49.5,51.2,—,-0.14,-4.5,53,3.1,50,-9,UNDER,draftkings -113,2026-12-24T08:26:24,67.0,loss,1.08,49.5,-113.0,draftkings,0.0,5.0,45.0
+2026,15,Week 15 Sunday,Jaylen Warren,rec yds,16.5,20.3,—,-0.13,-2.7,53,2.6,50,-17,UNDER,fanduel -113,2026-12-24T08:26:24,10.0,win,1.16,16.5,-113.0,fanduel,0.0,5.0,13.8
+2026,15,Week 15 Sunday,Pat Freiermuth,receptions,3.0,3.2,—,-0.09,-0.2,52,2.6,50,-6,UNDER,fanduel +124,2026-12-24T08:26:24,5.0,loss,1.04,3.5,-157.0,draftkings,1.0,5.0,2.8
+2026,15,Week 15 Sunday,Matthew Hibner,rec yds,10.5,18.4,—,0.1,2.0,52,2.4,50,19,OVER,draftkings -112,2026-12-24T08:26:24,8.0,loss,0.8,10.5,-112.0,draftkings,0.0,5.0,12.5
+2026,15,Week 15 Sunday,Derrick Henry,rec yds,8.5,10.2,—,-0.08,-1.5,52,2.1,50,-18,UNDER,draftkings -110,2026-12-24T08:26:24,4.0,win,1.06,8.5,-110.0,draftkings,0.0,5.0,7.0
+2026,15,Week 15 Sunday,Mark Andrews,rec yds,19.5,27.5,—,0.08,1.9,52,1.7,50,10,OVER,fanduel -113,2026-12-24T08:26:24,23.0,win,1.05,19.5,-113.0,fanduel,0.0,5.0,21.4
+2026,15,Week 15 Sunday,Mason Rudolph,rush yds,6.0,4.3,—,-0.15,-2.9,50,1.7,48,-48,UNDER,draftkings -103,2026-12-24T08:26:24,19.0,loss,1.32,6.5,-106.0,fanduel,1.0,5.0,3.1
+2026,15,Week 15 Sunday,Rico Dowdle,rec yds,9.0,10.6,—,-0.09,-1.8,52,1.5,51,-20,UNDER,fanduel -113,2026-12-24T08:26:24,20.0,loss,1.15,9.5,-120.0,draftkings,1.0,5.0,7.2
+2026,15,Week 15 Sunday,Rashod Bateman,rec yds,21.5,29.3,—,0.06,1.3,51,1.4,50,6,OVER,draftkings -112,2026-12-24T08:26:24,0.0,loss,1.16,20.5,-112.0,draftkings,2.0,5.0,22.8
+2026,15,Week 15 Sunday,Rico Dowdle,receptions,1.5,2.1,—,0.02,0.0,50,0.9,49,2,OVER,fanduel -108,2026-12-24T08:26:24,3.0,win,1.15,1.5,-108.0,fanduel,0.0,5.0,1.5
+2026,15,Week 15 Sunday,Rico Dowdle,rush yds,28.0,27.9,—,-0.31,-7.8,51,0.9,50,-28,UNDER,draftkings -110,2026-12-24T08:26:24,38.0,loss,1.15,28.5,-110.0,draftkings,1.0,5.0,20.2
+2026,15,Week 15 Sunday,Josh Cuevas,rec yds,11.0,16.2,—,-0.0,-0.0,50,0.4,50,0,UNDER,draftkings -108,2026-12-24T08:26:24,0.0,win,0.74,11.5,-113.0,fanduel,1.0,5.0,11.0
+2026,15,Week 15 Sunday,Derrick Henry,rush yds,58.5,55.8,—,-0.24,-8.0,50,0.3,50,-14,UNDER,draftkings -109,2026-12-24T08:26:24,40.0,win,1.06,59.5,-109.0,draftkings,2.0,5.0,50.5
+2026,15,Week 15 Sunday,Jaylen Warren,rush yds,59.5,64.8,—,-0.03,-0.8,50,0.2,50,-1,UNDER,draftkings -110,2026-12-24T08:26:24,19.0,win,1.16,60.5,-110.0,draftkings,2.0,5.0,58.7
+2026,15,Week 15 Sunday,Jaylen Warren,receptions,3.0,3.2,—,-0.11,-0.2,53,-0.0,53,-7,UNDER,draftkings +113,2026-12-24T08:26:24,2.0,win,1.16,3.5,-188.0,fanduel,1.0,5.0,2.8
+2026,15,Week 15 Sunday,Justice Hill,rush yds,19.5,33.0,—,0.19,4.4,50,-0.4,50,23,OVER,fanduel -113,2026-12-24T08:26:24,31.0,win,0.81,19.5,-113.0,fanduel,0.0,5.0,23.9
+2026,15,Week 15 Sunday,Ja'Kobi Lane,receptions,1.5,2.1,—,-0.0,-0.0,50,-0.7,51,0,UNDER,fanduel -114,2026-12-24T08:26:24,4.0,loss,0.81,1.5,-114.0,fanduel,0.0,5.0,1.5
+2026,15,Week 15 Sunday,Jacoby Brissett,rush yds,4.0,4.9,—,-0.02,-0.5,50,-1.1,51,-11,UNDER,fanduel -113,2026-12-24T08:26:24,1.0,win,0.93,4.5,-123.0,draftkings,1.0,5.0,3.5
+2026,15,Week 15 Sunday,Darnell Washington,receptions,1.5,2.0,—,-0.06,-0.1,51,-1.6,53,-6,UNDER,draftkings -130,2026-12-24T08:26:24,1.0,win,0.82,1.5,-130.0,draftkings,0.0,5.0,1.4
+2026,15,Week 15 Sunday,Germie Bernard,receptions,2.5,2.8,—,-0.0,-0.0,50,-6.5,57,0,UNDER,fanduel -148,2026-12-24T08:26:24,6.0,loss,0.91,2.5,-148.0,fanduel,0.0,5.0,2.5
+2026,15,Week 15 Sunday,Bryce Young,pass TD,1.5,2.3,strong,0.7,0.8,66,7.0,59,55,OVER,fanduel -160,2026-12-24T08:26:24,4.0,win,0.92,1.5,-160.0,fanduel,0.0,5.0,2.3
+2026,15,Week 15 Sunday,Joe Burrow,pass yds,308.5,286.4,solid,-0.42,-31.4,60,9.9,50,-10,UNDER,draftkings -111,2026-12-24T08:26:24,257.0,win,1.03,312.5,-111.0,draftkings,8.0,5.0,277.1
+2026,15,Week 15 Sunday,Tee Higgins,rec yds,73.0,65.8,solid,-0.37,-15.1,59,8.8,50,-21,UNDER,draftkings -111,2026-12-24T08:26:24,96.0,loss,1.15,74.5,-111.0,draftkings,3.0,5.0,57.9
+2026,15,Week 15 Sunday,Andrei Iosivas,rec yds,10.5,21.4,solid,0.31,6.2,57,7.6,50,59,OVER,draftkings -110,2026-12-24T08:26:24,12.0,win,0.57,10.5,-110.0,draftkings,0.0,5.0,16.7
+2026,15,Week 15 Sunday,Chase Brown,rec yds,29.0,27.0,solid,-0.31,-8.0,57,6.9,50,-27,UNDER,fanduel -113,2026-12-24T08:26:24,3.0,win,1.15,29.5,-115.0,draftkings,1.0,5.0,21.0
+2026,15,Week 15 Sunday,Mike Gesicki,receptions,1.5,2.5,solid,0.45,0.7,61,5.8,55,47,OVER,draftkings -135,2026-12-24T08:26:24,0.0,loss,1.04,1.5,-135.0,draftkings,0.0,5.0,2.2
+2026,15,Week 15 Sunday,Drew Sample,receptions,0.5,1.5,solid,0.45,0.6,60,-2.1,62,119,OVER,draftkings -195,2026-12-24T08:26:24,1.0,win,0.78,0.5,-195.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Dohnte Meyers,receptions,0.5,1.3,solid,0.3,0.4,57,-3.8,61,80,OVER,draftkings -181,2026-12-24T08:26:24,1.0,win,0.79,0.5,-181.0,draftkings,0.0,5.0,0.9
+2026,15,Week 15 Sunday,John Metchie III,receptions,0.5,1.5,solid,0.45,0.6,60,-6.2,67,120,OVER,draftkings -237,2026-12-24T08:26:24,3.0,win,0.75,0.5,-237.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Samaje Perine,receptions,0.5,1.3,solid,0.31,0.4,57,-9.0,66,83,OVER,draftkings -235,2026-12-24T08:26:24,2.0,win,0.93,0.5,-235.0,draftkings,0.0,5.0,0.9
+2026,15,Week 15 Sunday,Tee Higgins,receptions,4.5,4.7,lean,-0.19,-0.4,54,10.5,44,-9,UNDER,draftkings +115,2026-12-24T08:26:24,6.0,loss,1.15,4.5,115.0,draftkings,0.0,5.0,4.1
+2026,15,Week 15 Sunday,Chase Brown,receptions,4.0,4.0,lean,-0.21,-0.4,55,7.3,48,-11,UNDER,fanduel +140,2026-12-24T08:26:24,2.0,win,1.15,4.5,-149.0,draftkings,1.0,5.0,3.6
+2026,15,Week 15 Sunday,Joe Burrow,pass TD,2.5,2.2,lean,-0.24,-0.3,56,6.6,49,-12,UNDER,draftkings -101,2026-12-24T08:26:24,2.0,win,1.03,2.5,-101.0,draftkings,0.0,5.0,2.2
+2026,15,Week 15 Sunday,Ja'Marr Chase,receptions,7.0,7.4,lean,-0.17,-0.5,54,6.5,47,-7,UNDER,fanduel +134,2026-12-24T08:26:24,9.0,loss,1.16,7.5,-141.0,draftkings,1.0,5.0,6.5
+2026,15,Week 15 Sunday,John Metchie III,rec yds,5.5,16.0,lean,0.3,5.4,57,6.4,51,98,OVER,fanduel -113,2026-12-24T08:26:24,83.0,win,0.75,5.5,-113.0,fanduel,0.0,5.0,10.9
+2026,15,Week 15 Sunday,Colbie Young,rec yds,4.5,13.0,lean,0.24,4.3,56,6.1,50,96,OVER,draftkings -109,2026-12-24T08:26:24,11.0,win,0.68,4.5,-109.0,draftkings,0.0,5.0,8.8
+2026,15,Week 15 Sunday,Ja'Marr Chase,rec yds,96.0,96.5,lean,-0.23,-11.1,55,5.3,50,-12,UNDER,fanduel -113,2026-12-24T08:26:24,121.0,loss,1.16,96.5,-114.0,draftkings,1.0,5.0,84.9
+2026,15,Week 15 Sunday,Jalen Coker,rec yds,60.5,59.7,lean,-0.22,-8.0,55,5.1,50,-13,UNDER,draftkings -113,2026-12-24T08:26:24,18.0,win,1.15,60.5,-113.0,draftkings,0.0,5.0,52.5
+2026,15,Week 15 Sunday,Drew Sample,rec yds,6.5,13.7,lean,0.15,2.8,54,5.1,49,44,OVER,draftkings -105,2026-12-24T08:26:24,4.0,loss,0.78,6.5,-105.0,draftkings,0.0,5.0,9.3
+2026,15,Week 15 Sunday,Dohnte Meyers,rec yds,6.5,15.2,lean,0.21,3.8,55,5.0,50,59,OVER,draftkings -111,2026-12-24T08:26:24,11.0,win,0.79,6.5,-111.0,draftkings,0.0,5.0,10.3
+2026,15,Week 15 Sunday,Tommy Tremble,rec yds,41.0,40.6,lean,-0.18,-5.3,54,4.5,50,-13,UNDER,draftkings -110,2026-12-24T08:26:24,50.0,loss,1.15,41.5,-110.0,draftkings,1.0,5.0,35.7
+2026,15,Week 15 Sunday,Ja'Tavion Sanders,rec yds,3.5,10.2,lean,0.19,3.4,55,4.3,50,97,OVER,fanduel -113,2026-12-24T08:26:24,0.0,loss,0.37,3.5,-113.0,fanduel,0.0,5.0,6.9
+2026,15,Week 15 Sunday,Tetairoa McMillan,receptions,5.0,5.3,lean,-0.16,-0.4,54,4.3,49,-7,UNDER,fanduel +128,2026-12-24T08:26:24,5.0,push,1.04,5.5,-159.0,draftkings,1.0,5.0,4.6
+2026,15,Week 15 Sunday,Ja'Tavion Sanders,receptions,0.5,1.1,lean,0.24,0.3,56,0.2,55,63,OVER,fanduel -130,2026-12-24T08:26:24,0.0,loss,0.37,0.5,-130.0,fanduel,0.0,5.0,0.8
+2026,15,Week 15 Sunday,Colbie Young,receptions,0.5,1.2,lean,0.25,0.3,56,-0.5,56,67,OVER,draftkings -142,2026-12-24T08:26:24,1.0,win,0.68,0.5,-142.0,draftkings,0.0,5.0,0.8
+2026,15,Week 15 Sunday,Jonathon Brooks,receptions,1.5,1.5,lean,-0.28,-0.4,57,-3.4,60,-30,UNDER,draftkings -176,2026-12-24T08:26:24,0.0,win,0.84,1.5,-176.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Andrei Iosivas,receptions,1.5,1.7,lean,-0.2,-0.3,55,-9.2,64,-21,UNDER,draftkings -199,2026-12-24T08:26:24,1.0,win,0.57,1.5,-199.0,draftkings,0.0,5.0,1.2
+2026,15,Week 15 Sunday,Tommy Tremble,receptions,3.5,3.7,—,-0.14,-0.3,53,8.9,45,-8,UNDER,fanduel +116,2026-12-24T08:26:24,6.0,loss,1.15,3.5,116.0,fanduel,0.0,5.0,3.2
+2026,15,Week 15 Sunday,Chuba Hubbard,receptions,2.5,2.8,—,-0.03,-0.1,51,8.5,42,-2,UNDER,fanduel +128,2026-12-24T08:26:24,3.0,loss,0.82,2.5,128.0,fanduel,0.0,5.0,2.4
+2026,15,Week 15 Sunday,Mitchell Evans,receptions,1.5,2.1,—,0.0,0.0,50,8.3,42,0,UNDER,draftkings +133,2026-12-24T08:26:24,3.0,loss,1.0,1.5,133.0,draftkings,0.0,5.0,1.5
+2026,15,Week 15 Sunday,Jalen Coker,receptions,4.0,4.2,—,-0.14,-0.3,53,6.5,47,-7,UNDER,fanduel +140,2026-12-24T08:26:24,3.0,win,1.15,4.5,-139.0,draftkings,1.0,5.0,3.7
+2026,15,Week 15 Sunday,Tetairoa McMillan,rec yds,66.0,69.0,—,-0.14,-5.3,53,3.2,50,-8,UNDER,draftkings -113,2026-12-24T08:26:24,171.0,loss,1.04,66.5,-113.0,draftkings,1.0,5.0,60.7
+2026,15,Week 15 Sunday,Jack Endries,rec yds,11.5,19.6,—,0.09,1.8,52,2.7,49,16,OVER,draftkings -107,2026-12-24T08:26:24,0.0,loss,0.8,11.5,-107.0,draftkings,0.0,5.0,13.3
+2026,15,Week 15 Sunday,Jack Endries,receptions,1.5,2.1,—,0.01,0.0,50,2.7,48,1,OVER,draftkings +100,2026-12-24T08:26:24,0.0,loss,0.8,1.5,100.0,draftkings,0.0,5.0,1.5
+2026,15,Week 15 Sunday,Samaje Perine,rec yds,5.0,10.8,—,0.13,2.3,53,2.6,50,46,OVER,fanduel -113,2026-12-24T08:26:24,11.0,win,0.93,4.5,-113.0,fanduel,1.0,5.0,7.3
+2026,15,Week 15 Sunday,Chase Brown,rush yds,54.5,46.8,—,-0.38,-12.1,52,2.6,50,-22,UNDER,draftkings -109,2026-12-24T08:26:24,88.0,loss,1.15,55.5,-109.0,draftkings,2.0,5.0,42.4
+2026,15,Week 15 Sunday,Chuba Hubbard,rec yds,20.5,23.3,—,-0.1,-2.4,52,2.3,50,-12,UNDER,draftkings -113,2026-12-24T08:26:24,10.0,win,0.82,20.5,-113.0,draftkings,0.0,5.0,18.1
+2026,15,Week 15 Sunday,Jonathon Brooks,rec yds,7.0,12.6,—,0.09,1.6,52,2.3,50,23,OVER,draftkings -109,2026-12-24T08:26:24,0.0,loss,0.84,6.5,-113.0,fanduel,1.0,5.0,8.6
+2026,15,Week 15 Sunday,Mitchell Evans,rec yds,16.0,21.5,—,0.04,0.8,51,1.0,50,5,OVER,draftkings -111,2026-12-24T08:26:24,19.0,win,1.0,15.5,-113.0,fanduel,1.0,5.0,16.8
+2026,15,Week 15 Sunday,Bryce Young,pass yds,259.5,271.3,—,0.04,2.9,51,0.8,50,1,OVER,draftkings -113,2026-12-24T08:26:24,340.0,win,0.92,258.5,-113.0,fanduel,2.0,5.0,262.4
+2026,15,Week 15 Sunday,Mike Gesicki,rec yds,21.0,27.9,—,0.03,0.7,51,0.8,50,3,OVER,draftkings -111,2026-12-24T08:26:24,0.0,loss,1.04,20.5,-113.0,fanduel,1.0,5.0,21.7
+2026,15,Week 15 Sunday,Bryce Young,rush yds,4.5,1.3,—,-0.19,-3.6,50,0.5,50,-80,UNDER,draftkings -108,2026-12-24T08:26:24,9.0,loss,0.92,4.5,-108.0,draftkings,0.0,5.0,0.9
+2026,15,Week 15 Sunday,Jonathon Brooks,rush yds,13.0,15.0,—,-0.1,-2.2,50,0.4,50,-17,UNDER,draftkings -108,2026-12-24T08:26:24,45.0,loss,0.84,13.5,-113.0,fanduel,1.0,5.0,10.8
+2026,15,Week 15 Sunday,Joe Burrow,rush yds,10.0,12.0,—,-0.07,-1.4,50,0.3,50,-14,UNDER,fanduel -106,2026-12-24T08:26:24,-1.0,win,1.03,10.5,-116.0,draftkings,1.0,5.0,8.6
+2026,15,Week 15 Sunday,Chuba Hubbard,rush yds,81.0,87.1,—,-0.06,-2.2,50,0.0,50,-3,UNDER,draftkings -112,2026-12-24T08:26:24,100.0,loss,0.82,81.5,-112.0,draftkings,1.0,5.0,78.8
+2026,15,Week 15 Sunday,Samaje Perine,rush yds,15.5,21.1,—,-0.01,-0.2,50,-0.2,50,-1,UNDER,draftkings -113,2026-12-24T08:26:24,5.0,win,0.93,15.5,-113.0,draftkings,0.0,5.0,15.3
+2026,15,Week 15 Sunday,Jerry Jeudy,receptions,1.5,2.6,strong,0.52,0.8,62,4.4,57,54,OVER,draftkings -158,2026-12-24T08:26:24,1.0,loss,0.83,1.5,-158.0,draftkings,0.0,5.0,2.3
+2026,15,Week 15 Sunday,Dylan Sampson,receptions,3.5,3.1,solid,-0.39,-0.8,59,10.8,48,-22,UNDER,draftkings -104,2026-12-24T08:26:24,2.0,win,1.08,3.5,-104.0,draftkings,0.0,5.0,2.7
+2026,15,Week 15 Sunday,Theo Johnson,rec yds,4.0,15.2,solid,0.36,6.4,58,9.5,49,159,OVER,fanduel -106,2026-12-24T08:26:24,0.0,loss,0.47,3.5,-110.0,draftkings,1.0,5.0,10.4
+2026,15,Week 15 Sunday,Malachi Fields,rec yds,29.5,45.4,solid,0.4,10.4,59,9.1,50,35,OVER,fanduel -113,2026-12-24T08:26:24,5.0,loss,0.94,29.5,-113.0,fanduel,0.0,5.0,39.9
+2026,15,Week 15 Sunday,Dylan Sampson,rec yds,26.5,22.4,solid,-0.36,-9.0,58,8.6,50,-34,UNDER,draftkings -110,2026-12-24T08:26:24,14.0,win,1.08,26.5,-110.0,draftkings,0.0,5.0,17.5
+2026,15,Week 15 Sunday,Raheim Sanders,rush yds,48.5,40.5,solid,-0.63,-19.1,58,7.9,50,-39,UNDER,fanduel -113,2026-12-24T08:26:24,28.0,win,1.15,50.5,-114.0,draftkings,4.0,5.0,29.4
+2026,15,Week 15 Sunday,Denzel Boston,rec yds,32.0,30.7,solid,-0.3,-8.1,57,7.4,50,-25,UNDER,draftkings -109,2026-12-24T08:26:24,16.0,win,1.16,32.5,-109.0,draftkings,1.0,5.0,23.9
+2026,15,Week 15 Sunday,Xavier Gipson,rec yds,3.5,13.1,solid,0.31,5.4,57,7.4,50,155,OVER,draftkings -111,2026-12-24T08:26:24,0.0,loss,1.37,3.5,-111.0,draftkings,0.0,5.0,8.9
+2026,15,Week 15 Sunday,Malik Nabers,receptions,5.5,5.3,solid,-0.34,-0.9,58,2.7,55,-15,UNDER,draftkings -131,2026-12-24T08:26:24,6.0,loss,1.06,5.5,-131.0,draftkings,0.0,5.0,4.6
+2026,15,Week 15 Sunday,Theo Johnson,receptions,0.5,1.3,solid,0.31,0.4,57,1.9,55,81,OVER,draftkings -139,2026-12-24T08:26:24,0.0,loss,0.47,0.5,-139.0,draftkings,0.0,5.0,0.9
+2026,15,Week 15 Sunday,Tyrone Tracy Jr.,receptions,1.5,1.3,solid,-0.36,-0.6,58,-2.5,61,-38,UNDER,fanduel -180,2026-12-24T08:26:24,1.0,win,1.03,1.5,-180.0,fanduel,0.0,5.0,0.9
+2026,15,Week 15 Sunday,J.J. McCarthy,pass TD,1.5,1.0,solid,-0.32,-0.4,58,-8.4,66,-25,UNDER,fanduel -225,2026-12-24T08:26:24,1.0,win,1.14,1.5,-225.0,fanduel,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Shedeur Sanders,pass TD,1.5,1.0,solid,-0.32,-0.4,58,-9.5,67,-25,UNDER,fanduel -245,2026-12-24T08:26:24,0.0,win,1.2,1.5,-245.0,fanduel,0.0,5.0,1.1
+2026,15,Week 15 Sunday,J.J. McCarthy,pass yds,212.5,233.2,lean,0.24,18.4,56,5.7,50,9,OVER,draftkings -111,2026-12-24T08:26:24,133.0,loss,1.14,210.5,-111.0,draftkings,4.0,5.0,230.9
+2026,15,Week 15 Sunday,Jerry Jeudy,rec yds,18.5,30.1,lean,0.22,5.0,55,5.3,50,27,OVER,draftkings -112,2026-12-24T08:26:24,14.0,loss,0.83,18.5,-112.0,draftkings,0.0,5.0,23.5
+2026,15,Week 15 Sunday,Cam Skattebo,rec yds,6.0,15.5,lean,0.25,4.5,56,5.0,51,75,OVER,fanduel -113,2026-12-24T08:26:24,5.0,loss,0.94,5.5,-121.0,draftkings,1.0,5.0,10.5
+2026,15,Week 15 Sunday,Denzel Boston,receptions,2.5,2.4,lean,-0.22,-0.4,55,4.8,50,-16,UNDER,fanduel -114,2026-12-24T08:26:24,1.0,win,1.16,2.5,-114.0,fanduel,0.0,5.0,2.1
+2026,15,Week 15 Sunday,Isaiah Likely,rec yds,49.0,62.9,lean,0.19,6.3,55,4.4,50,13,OVER,fanduel -113,2026-12-24T08:26:24,20.0,loss,0.95,48.5,-113.0,fanduel,1.0,5.0,55.3
+2026,15,Week 15 Sunday,KC Concepcion,receptions,4.5,4.4,lean,-0.29,-0.7,57,3.7,53,-15,UNDER,draftkings -122,2026-12-24T08:26:24,2.0,win,0.94,4.5,-122.0,draftkings,0.0,5.0,3.8
+2026,15,Week 15 Sunday,Malik Nabers,rec yds,64.0,66.1,lean,-0.16,-5.9,54,3.6,50,-9,UNDER,draftkings -113,2026-12-24T08:26:24,94.0,loss,1.06,64.5,-113.0,draftkings,1.0,5.0,58.1
+2026,15,Week 15 Sunday,Xavier Gipson,receptions,0.5,1.1,lean,0.23,0.3,55,-0.3,56,60,OVER,draftkings -140,2026-12-24T08:26:24,0.0,loss,1.37,0.5,-140.0,draftkings,0.0,5.0,0.8
+2026,15,Week 15 Sunday,Harold Fannin Jr.,receptions,4.5,5.0,—,-0.07,-0.1,52,4.7,47,-3,UNDER,draftkings +113,2026-12-24T08:26:24,7.0,loss,0.85,4.5,113.0,draftkings,0.0,5.0,4.4
+2026,15,Week 15 Sunday,Shedeur Sanders,pass yds,220.0,188.6,—,-0.12,-9.5,53,3.0,50,-4,UNDER,draftkings -111,2026-12-24T08:26:24,208.0,win,1.2,220.5,-113.0,fanduel,1.0,5.0,210.5
+2026,15,Week 15 Sunday,Tyrone Tracy Jr.,rush yds,19.0,14.6,—,-0.37,-8.5,52,2.7,49,-45,UNDER,draftkings -107,2026-12-24T08:26:24,52.0,loss,1.03,19.5,-113.0,fanduel,1.0,5.0,10.5
+2026,15,Week 15 Sunday,KC Concepcion,rec yds,49.0,59.7,—,0.11,3.4,53,2.3,50,7,OVER,fanduel -113,2026-12-24T08:26:24,36.0,loss,0.94,48.5,-114.0,draftkings,1.0,5.0,52.4
+2026,15,Week 15 Sunday,Tyrone Tracy Jr.,rec yds,8.0,9.4,—,-0.09,-1.6,52,1.7,50,-20,UNDER,fanduel -113,2026-12-24T08:26:24,9.0,loss,1.03,8.5,-113.0,fanduel,1.0,5.0,6.4
+2026,15,Week 15 Sunday,Harold Fannin Jr.,rec yds,49.5,56.0,—,-0.01,-0.3,50,0.2,50,-1,UNDER,draftkings -112,2026-12-24T08:26:24,114.0,loss,0.85,50.5,-112.0,draftkings,2.0,5.0,49.2
+2026,15,Week 15 Sunday,Shedeur Sanders,rush yds,29.0,32.4,—,-0.22,-5.5,50,-0.1,50,-19,UNDER,draftkings -113,2026-12-24T08:26:24,22.0,win,1.2,29.5,-113.0,draftkings,1.0,5.0,23.5
+2026,15,Week 15 Sunday,Cam Skattebo,rush yds,52.0,54.4,—,-0.09,-2.8,50,-0.2,50,-5,UNDER,fanduel -113,2026-12-24T08:26:24,117.0,loss,0.94,52.5,-114.0,draftkings,1.0,5.0,49.2
+2026,15,Week 15 Sunday,Dylan Sampson,rush yds,24.0,33.1,—,0.0,0.0,50,-0.2,50,0,OVER,fanduel -113,2026-12-24T08:26:24,48.0,win,1.08,23.5,-114.0,draftkings,1.0,5.0,24.0
+2026,15,Week 15 Sunday,J.J. McCarthy,rush yds,12.0,18.5,—,0.07,1.4,50,-0.6,51,11,OVER,fanduel -113,2026-12-24T08:26:24,-8.0,loss,1.14,11.5,-118.0,draftkings,1.0,5.0,13.4
+2026,15,Week 15 Sunday,Isaiah Likely,receptions,4.5,4.9,—,-0.1,-0.2,52,-0.7,53,-5,UNDER,draftkings -120,2026-12-24T08:26:24,2.0,win,0.95,4.5,-120.0,draftkings,0.0,5.0,4.3
+2026,15,Week 15 Sunday,Malachi Fields,receptions,2.5,2.8,—,-0.03,-0.1,51,-5.5,56,-2,UNDER,draftkings -145,2026-12-24T08:26:24,1.0,win,0.94,2.5,-145.0,draftkings,0.0,5.0,2.4
+2026,15,Week 15 Sunday,Cam Skattebo,receptions,1.5,2.0,—,-0.03,-0.0,51,-14.2,65,-3,UNDER,draftkings -221,2026-12-24T08:26:24,1.0,win,0.94,1.5,-221.0,draftkings,0.0,5.0,1.5
+2026,15,Week 15 Sunday,Matthew Golden,receptions,5.5,4.5,strong,-0.61,-1.5,64,14.8,49,-28,UNDER,draftkings -107,2026-12-24T08:26:24,4.0,win,1.14,5.5,-107.0,draftkings,0.0,5.0,4.0
+2026,15,Week 15 Sunday,Kaytron Allen,rush yds,44.0,25.1,strong,-0.88,-25.8,64,13.7,50,-59,UNDER,draftkings -110,2026-12-24T08:26:24,7.0,win,1.4,44.5,-110.0,draftkings,1.0,5.0,18.2
+2026,15,Week 15 Sunday,Malik Willis,pass yds,183.0,206.1,strong,0.6,47.0,63,13.5,50,26,OVER,draftkings -112,2026-12-24T08:26:24,110.0,loss,0.91,179.5,-113.0,fanduel,7.0,5.0,230.0
+2026,15,Week 15 Sunday,Jalen Tolbert,rec yds,6.5,21.4,strong,0.55,10.2,63,11.9,51,156,OVER,fanduel -113,2026-12-24T08:26:24,0.0,loss,0.84,6.5,-113.0,fanduel,0.0,5.0,16.7
+2026,15,Week 15 Sunday,Chris Bell,receptions,2.5,2.1,strong,-0.57,-1.0,63,4.6,58,-41,UNDER,draftkings -149,2026-12-24T08:26:24,3.0,loss,1.03,2.5,-149.0,draftkings,0.0,5.0,1.5
+2026,15,Week 15 Sunday,Malik Willis,pass TD,0.5,1.0,strong,0.54,0.6,62,4.2,58,113,OVER,fanduel -160,2026-12-24T08:26:24,1.0,win,0.91,0.5,-160.0,fanduel,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Josh Jacobs,receptions,3.5,2.7,strong,-0.56,-1.1,63,3.9,59,-32,UNDER,draftkings -157,2026-12-24T08:26:24,1.0,win,1.19,3.5,-157.0,draftkings,0.0,5.0,2.4
+2026,15,Week 15 Sunday,Christian Watson,rec yds,81.5,74.1,solid,-0.38,-16.4,59,8.8,50,-20,UNDER,draftkings -112,2026-12-24T08:26:24,56.0,win,1.15,82.5,-112.0,draftkings,2.0,5.0,65.1
+2026,15,Week 15 Sunday,Matthew Golden,rec yds,83.5,76.0,solid,-0.38,-16.7,59,8.7,50,-20,UNDER,fanduel -113,2026-12-24T08:26:24,38.0,win,1.14,83.5,-113.0,fanduel,0.0,5.0,66.8
+2026,15,Week 15 Sunday,Josh Jacobs,rec yds,18.5,16.9,solid,-0.31,-7.0,57,8.0,49,-38,UNDER,draftkings -106,2026-12-24T08:26:24,23.0,loss,1.19,18.5,-106.0,draftkings,0.0,5.0,11.5
+2026,15,Week 15 Sunday,Jalen Tolbert,receptions,0.5,1.5,solid,0.43,0.6,60,-1.7,62,113,OVER,fanduel -188,2026-12-24T08:26:24,0.0,loss,0.84,0.5,-188.0,fanduel,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Jonnu Smith,receptions,1.5,1.6,lean,-0.25,-0.4,56,10.1,46,-26,UNDER,draftkings +106,2026-12-24T08:26:24,2.0,loss,1.24,1.5,106.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Christian Watson,receptions,5.0,5.0,lean,-0.27,-0.6,56,5.8,51,-13,UNDER,fanduel +116,2026-12-24T08:26:24,6.0,loss,1.15,5.5,-160.0,draftkings,1.0,5.0,4.4
+2026,15,Week 15 Sunday,Greg Dulcich,rec yds,21.0,33.6,lean,0.22,5.2,55,5.5,50,25,OVER,draftkings -110,2026-12-24T08:26:24,22.0,win,0.9,20.5,-113.0,fanduel,1.0,5.0,26.2
+2026,15,Week 15 Sunday,Jaylen Wright,rush yds,22.5,14.0,lean,-0.52,-12.4,56,5.2,51,-55,UNDER,fanduel -113,2026-12-24T08:26:24,36.0,loss,1.15,22.5,-113.0,fanduel,0.0,5.0,10.1
+2026,15,Week 15 Sunday,Greg Dulcich,receptions,2.5,3.3,lean,0.24,0.4,56,4.4,51,17,OVER,draftkings -116,2026-12-24T08:26:24,3.0,win,0.9,2.5,-116.0,draftkings,0.0,5.0,2.9
+2026,15,Week 15 Sunday,Jonnu Smith,rec yds,15.0,17.3,lean,-0.15,-3.2,54,4.0,50,-21,UNDER,draftkings -108,2026-12-24T08:26:24,13.0,win,1.24,15.5,-113.0,fanduel,1.0,5.0,11.8
+2026,15,Week 15 Sunday,Jordan Love,pass yds,282.0,278.8,lean,-0.16,-12.3,54,3.8,50,-4,UNDER,draftkings -113,2026-12-24T08:26:24,215.0,win,0.92,283.5,-113.0,draftkings,3.0,5.0,269.7
+2026,15,Week 15 Sunday,Chris Brooks,rush yds,3.5,16.3,lean,0.44,8.2,54,3.7,50,235,OVER,draftkings -113,2026-12-24T08:26:24,25.0,win,1.07,3.5,-113.0,draftkings,0.0,5.0,11.7
+2026,15,Week 15 Sunday,Kevin Coleman Jr.,rec yds,16.5,25.5,lean,0.16,3.4,54,3.3,50,20,OVER,fanduel -113,2026-12-24T08:26:24,43.0,win,1.02,15.5,-113.0,fanduel,2.0,5.0,19.9
+2026,15,Week 15 Sunday,Savion Williams,receptions,2.5,2.5,lean,-0.18,-0.3,54,-0.7,55,-13,UNDER,draftkings -130,2026-12-24T08:26:24,5.0,loss,1.24,2.5,-130.0,draftkings,0.0,5.0,2.2
+2026,15,Week 15 Sunday,Jaylen Wright,receptions,1.5,1.5,lean,-0.26,-0.4,56,-4.2,60,-27,UNDER,draftkings -156,2026-12-24T08:26:24,0.0,win,1.15,1.5,-156.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Caleb Douglas,receptions,3.5,3.8,—,-0.1,-0.2,52,8.2,44,-6,UNDER,draftkings +114,2026-12-24T08:26:24,1.0,win,0.95,3.5,114.0,draftkings,0.0,5.0,3.3
+2026,15,Week 15 Sunday,Kevin Coleman Jr.,receptions,1.5,1.8,—,-0.14,-0.2,53,7.6,46,-14,UNDER,draftkings +121,2026-12-24T08:26:24,2.0,loss,1.02,1.5,121.0,draftkings,0.0,5.0,1.3
+2026,15,Week 15 Sunday,Josh Jacobs,rush yds,70.0,60.9,—,-0.41,-14.9,53,3.2,50,-21,UNDER,draftkings -111,2026-12-24T08:26:24,82.0,loss,1.19,70.5,-113.0,fanduel,1.0,5.0,55.1
+2026,15,Week 15 Sunday,Jaylen Wright,rec yds,5.0,10.6,—,0.12,2.2,53,2.6,50,44,OVER,fanduel -111,2026-12-24T08:26:24,0.0,loss,1.15,4.5,-111.0,fanduel,1.0,5.0,7.2
+2026,15,Week 15 Sunday,Savion Williams,rec yds,24.5,30.3,—,-0.04,-0.9,51,1.2,50,-4,UNDER,draftkings -109,2026-12-24T08:26:24,62.0,loss,1.24,25.5,-109.0,draftkings,2.0,5.0,23.6
+2026,15,Week 15 Sunday,Chris Bell,rec yds,24.0,29.6,—,-0.04,-0.9,51,0.9,50,-4,UNDER,draftkings -112,2026-12-24T08:26:24,19.0,win,1.03,25.5,-112.0,draftkings,3.0,5.0,23.1
+2026,15,Week 15 Sunday,Jordan Love,rush yds,1.5,2.9,—,0.03,0.6,50,0.7,49,38,OVER,fanduel -106,2026-12-24T08:26:24,47.0,win,0.92,1.5,-106.0,fanduel,0.0,5.0,2.1
+2026,15,Week 15 Sunday,Caleb Douglas,rec yds,47.5,55.0,—,0.03,0.9,51,0.5,50,2,OVER,draftkings -113,2026-12-24T08:26:24,26.0,loss,0.95,47.5,-113.0,draftkings,0.0,5.0,48.4
+2026,15,Week 15 Sunday,Malik Willis,rush yds,27.0,28.2,—,-0.26,-6.6,50,0.2,50,-24,UNDER,draftkings -110,2026-12-24T08:26:24,38.0,loss,0.91,27.5,-110.0,draftkings,1.0,5.0,20.4
+2026,15,Week 15 Sunday,Jordan Love,pass TD,2.5,2.4,—,-0.08,-0.1,52,-5.1,57,-4,UNDER,draftkings -147,2026-12-24T08:26:24,2.0,win,0.92,2.5,-147.0,draftkings,0.0,5.0,2.4
+2026,15,Week 15 Sunday,Quinn Ewers,pass yds,180.5,200.6,strong,0.55,43.4,63,12.5,50,24,OVER,draftkings -112,2026-12-24T08:26:24,80.0,loss,1.22,179.5,-113.0,fanduel,2.0,5.0,223.9
+2026,15,Week 15 Sunday,Travis Hunter,receptions,0.5,2.1,strong,0.75,1.0,66,2.9,64,200,OVER,draftkings -209,2026-12-24T08:26:24,0.0,loss,0.52,0.5,-209.0,draftkings,0.0,5.0,1.5
+2026,15,Week 15 Sunday,Quinn Ewers,pass TD,0.5,1.0,strong,0.55,0.6,63,-3.7,66,116,OVER,fanduel -235,2026-12-24T08:26:24,0.0,loss,1.22,0.5,-235.0,fanduel,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Jakobi Meyers,rec yds,31.0,50.4,solid,0.5,13.3,61,11.8,50,43,OVER,draftkings -109,2026-12-24T08:26:24,0.0,loss,0.8,29.5,-113.0,fanduel,3.0,5.0,44.3
+2026,15,Week 15 Sunday,Josh Cameron,rec yds,13.0,28.1,solid,0.43,8.9,60,10.5,50,68,OVER,draftkings -108,2026-12-24T08:26:24,25.0,win,0.81,12.5,-113.0,fanduel,1.0,5.0,21.9
+2026,15,Week 15 Sunday,Nico Collins,rec yds,67.0,57.5,solid,-0.43,-16.4,60,9.9,50,-25,UNDER,draftkings -112,2026-12-24T08:26:24,37.0,win,1.14,67.5,-112.0,draftkings,1.0,5.0,50.6
+2026,15,Week 15 Sunday,C.J. Stroud,pass TD,1.5,1.9,solid,0.37,0.4,59,9.0,50,29,OVER,fanduel -108,2026-12-24T08:26:24,1.0,loss,0.89,1.5,-108.0,fanduel,0.0,5.0,1.9
+2026,15,Week 15 Sunday,Travis Hunter,rec yds,4.5,17.0,solid,0.4,7.1,59,8.9,50,157,OVER,fanduel -111,2026-12-24T08:26:24,0.0,loss,0.52,4.5,-111.0,fanduel,0.0,5.0,11.6
+2026,15,Week 15 Sunday,Nico Collins,receptions,4.5,4.4,lean,-0.28,-0.6,57,12.8,44,-14,UNDER,fanduel +116,2026-12-24T08:26:24,5.0,loss,1.14,4.5,116.0,fanduel,0.0,5.0,3.9
+2026,15,Week 15 Sunday,Josh Cameron,receptions,1.5,2.2,lean,0.29,0.5,57,9.6,47,31,OVER,fanduel +104,2026-12-24T08:26:24,2.0,win,0.81,1.5,104.0,fanduel,0.0,5.0,2.0
+2026,15,Week 15 Sunday,Marvin Harrison Jr.,receptions,2.5,2.5,lean,-0.16,-0.3,54,8.5,45,-11,UNDER,draftkings +111,2026-12-24T08:26:24,4.0,loss,1.08,2.5,111.0,draftkings,0.0,5.0,2.2
+2026,15,Week 15 Sunday,Dalton Schultz,receptions,2.5,2.5,lean,-0.18,-0.3,54,8.5,46,-13,UNDER,fanduel +112,2026-12-24T08:26:24,5.0,loss,1.11,2.5,112.0,fanduel,0.0,5.0,2.2
+2026,15,Week 15 Sunday,Brian Thomas Jr,rec yds,7.5,18.7,lean,0.28,5.2,57,7.5,49,70,OVER,fanduel -102,2026-12-24T08:26:24,0.0,loss,0.88,7.5,-102.0,fanduel,0.0,5.0,12.7
+2026,15,Week 15 Sunday,Marvin Harrison Jr.,rec yds,31.0,31.7,lean,-0.24,-6.3,56,5.9,50,-20,UNDER,draftkings -109,2026-12-24T08:26:24,58.0,loss,1.08,31.5,-109.0,draftkings,1.0,5.0,24.7
+2026,15,Week 15 Sunday,Xavier Hutchinson,rec yds,36.0,38.3,lean,-0.22,-6.2,55,5.0,50,-17,UNDER,fanduel -113,2026-12-24T08:26:24,24.0,win,0.94,36.5,-114.0,draftkings,1.0,5.0,29.8
+2026,15,Week 15 Sunday,Bhayshul Tuten,receptions,1.5,1.7,lean,-0.19,-0.3,55,4.9,50,-20,UNDER,draftkings -110,2026-12-24T08:26:24,1.0,win,0.92,1.5,-110.0,draftkings,0.0,5.0,1.2
+2026,15,Week 15 Sunday,Tank Dell,rec yds,34.0,36.7,lean,-0.2,-5.4,55,4.6,50,-16,UNDER,draftkings -113,2026-12-24T08:26:24,68.0,loss,0.83,34.5,-113.0,draftkings,1.0,5.0,28.6
+2026,15,Week 15 Sunday,Woody Marks,receptions,2.5,2.5,lean,-0.18,-0.3,54,0.7,54,-13,UNDER,draftkings -128,2026-12-24T08:26:24,3.0,loss,1.16,2.5,-128.0,draftkings,0.0,5.0,2.2
+2026,15,Week 15 Sunday,Parker Washington,receptions,3.5,3.8,—,-0.07,-0.1,52,9.0,43,-4,UNDER,draftkings +128,2026-12-24T08:26:24,5.0,loss,1.01,3.5,128.0,draftkings,0.0,5.0,3.4
+2026,15,Week 15 Sunday,Jakobi Meyers,receptions,3.5,4.0,—,0.01,0.0,50,6.6,44,1,OVER,fanduel +122,2026-12-24T08:26:24,0.0,loss,0.8,3.5,122.0,fanduel,0.0,5.0,3.5
+2026,15,Week 15 Sunday,Brenton Strange,receptions,2.5,2.6,—,-0.12,-0.2,53,5.1,48,-9,UNDER,draftkings -104,2026-12-24T08:26:24,2.0,win,1.14,2.5,-104.0,draftkings,0.0,5.0,2.3
+2026,15,Week 15 Sunday,Xavier Hutchinson,receptions,3.0,3.1,—,-0.15,-0.3,54,4.0,50,-9,UNDER,fanduel +128,2026-12-24T08:26:24,4.0,loss,0.94,3.5,-161.0,draftkings,1.0,5.0,2.7
+2026,15,Week 15 Sunday,Dalton Schultz,rec yds,23.0,25.9,—,-0.12,-2.8,53,3.0,50,-12,UNDER,draftkings -110,2026-12-24T08:26:24,36.0,loss,1.11,23.5,-113.0,fanduel,1.0,5.0,20.2
+2026,15,Week 15 Sunday,Parker Washington,rec yds,51.5,61.2,—,0.07,2.3,52,1.9,50,4,OVER,draftkings -110,2026-12-24T08:26:24,33.0,loss,1.01,49.5,-113.0,fanduel,4.0,5.0,53.8
+2026,15,Week 15 Sunday,Woody Marks,rec yds,14.5,18.8,—,-0.08,-1.7,52,1.5,51,-12,UNDER,fanduel -113,2026-12-24T08:26:24,9.0,win,1.16,15.5,-117.0,draftkings,2.0,5.0,12.8
+2026,15,Week 15 Sunday,Brenton Strange,rec yds,22.5,28.0,—,-0.03,-0.7,51,0.8,50,-3,UNDER,draftkings -111,2026-12-24T08:26:24,20.0,win,1.14,22.5,-111.0,draftkings,0.0,5.0,21.8
+2026,15,Week 15 Sunday,C.J. Stroud,rush yds,11.5,14.2,—,-0.06,-1.2,50,0.5,49,-11,UNDER,draftkings -107,2026-12-24T08:26:24,15.0,loss,0.89,11.5,-107.0,draftkings,0.0,5.0,10.3
+2026,15,Week 15 Sunday,Bhayshul Tuten,rec yds,10.5,14.7,—,-0.03,-0.5,51,0.4,50,-5,UNDER,fanduel -113,2026-12-24T08:26:24,-1.0,win,0.92,10.5,-113.0,fanduel,0.0,5.0,10.0
+2026,15,Week 15 Sunday,Brian Thomas Jr,receptions,1.0,1.4,—,-0.01,-0.0,50,0.4,50,-1,UNDER,fanduel +164,2026-12-24T08:26:24,0.0,win,0.88,1.5,-214.0,draftkings,1.0,5.0,1.0
+2026,15,Week 15 Sunday,C.J. Stroud,pass yds,252.5,259.9,—,-0.01,-1.1,50,0.2,50,0,UNDER,draftkings -113,2026-12-24T08:26:24,235.0,win,0.89,252.5,-113.0,draftkings,0.0,5.0,251.4
+2026,15,Week 15 Sunday,Bhayshul Tuten,rush yds,58.0,58.1,—,-0.16,-5.4,50,-0.2,50,-9,UNDER,fanduel -113,2026-12-24T08:26:24,70.0,loss,0.92,58.5,-114.0,draftkings,1.0,5.0,52.6
+2026,15,Week 15 Sunday,Jawhar Jordan,rush yds,29.5,34.8,—,-0.17,-4.3,50,-0.2,50,-15,UNDER,fanduel -113,2026-12-24T08:26:24,7.0,win,0.9,29.5,-113.0,fanduel,0.0,5.0,25.2
+2026,15,Week 15 Sunday,Woody Marks,rush yds,38.0,47.4,—,0.18,4.9,50,-0.3,50,13,OVER,fanduel -113,2026-12-24T08:26:24,7.0,loss,1.16,37.5,-113.0,fanduel,1.0,5.0,42.9
+2026,15,Week 15 Sunday,Quinn Ewers,rush yds,6.5,5.0,—,-0.15,-2.9,50,-0.3,50,-45,UNDER,fanduel -113,2026-12-24T08:26:24,7.0,loss,1.22,6.5,-113.0,fanduel,0.0,5.0,3.6
+2026,15,Week 15 Sunday,J.K. Dobbins,rush yds,21.5,23.7,—,-0.18,-4.3,50,-0.4,50,-20,UNDER,fanduel -113,2026-12-24T08:26:24,53.0,loss,0.81,21.5,-113.0,fanduel,0.0,5.0,17.2
+2026,15,Week 15 Sunday,Tank Dell,receptions,2.5,2.9,—,0.01,0.0,50,-4.2,54,1,OVER,fanduel -136,2026-12-24T08:26:24,5.0,win,0.83,2.5,-136.0,fanduel,0.0,5.0,2.5
+2026,15,Week 15 Sunday,Anthony Gould,receptions,2.5,2.1,strong,-0.58,-1.0,63,11.3,52,-41,UNDER,fanduel -122,2026-12-24T08:26:24,2.0,win,1.15,2.5,-122.0,fanduel,0.0,5.0,1.5
+2026,15,Week 15 Sunday,Carnell Tate,receptions,6.0,4.8,strong,-0.68,-1.8,65,8.9,56,-30,UNDER,draftkings -107,2026-12-24T08:26:24,3.0,win,1.11,6.5,-215.0,fanduel,1.0,5.0,4.2
+2026,15,Week 15 Sunday,Xavier Restrepo,receptions,3.5,2.8,strong,-0.53,-1.1,62,6.6,55,-30,UNDER,draftkings -140,2026-12-24T08:26:24,8.0,loss,1.15,3.5,-140.0,draftkings,0.0,5.0,2.4
+2026,15,Week 15 Sunday,Tony Pollard,rec yds,19.5,13.2,solid,-0.46,-10.5,61,10.3,50,-54,UNDER,fanduel -113,2026-12-24T08:26:24,15.0,win,1.06,19.5,-113.0,fanduel,0.0,5.0,9.0
+2026,15,Week 15 Sunday,Gunnar Helm,receptions,3.0,2.6,solid,-0.37,-0.7,59,8.4,50,-24,UNDER,draftkings +134,2026-12-24T08:26:24,4.0,loss,1.14,3.5,-180.0,fanduel,1.0,5.0,2.3
+2026,15,Week 15 Sunday,Anthony Richardson,rush yds,48.5,40.4,solid,-0.63,-19.2,58,8.2,50,-40,UNDER,draftkings -111,2026-12-24T08:26:24,46.0,win,1.18,48.5,-111.0,draftkings,0.0,5.0,29.3
+2026,15,Week 15 Sunday,Tony Pollard,receptions,3.0,2.5,solid,-0.42,-0.8,60,7.9,52,-27,UNDER,draftkings +121,2026-12-24T08:26:24,2.0,win,1.06,3.5,-188.0,fanduel,1.0,5.0,2.2
+2026,15,Week 15 Sunday,Laquon Treadwell,rec yds,30.5,28.3,solid,-0.32,-8.4,58,7.2,50,-28,UNDER,fanduel -113,2026-12-24T08:26:24,12.0,win,1.16,30.5,-113.0,fanduel,0.0,5.0,22.1
+2026,15,Week 15 Sunday,Laquon Treadwell,receptions,2.5,2.2,solid,-0.31,-0.6,57,4.4,53,-22,UNDER,draftkings -122,2026-12-24T08:26:24,1.0,win,1.16,2.5,-122.0,draftkings,0.0,5.0,1.9
+2026,15,Week 15 Sunday,Deion Burks,receptions,1.5,1.3,solid,-0.36,-0.6,58,0.6,58,-38,UNDER,fanduel -160,2026-12-24T08:26:24,1.0,win,0.91,1.5,-160.0,fanduel,0.0,5.0,0.9
+2026,15,Week 15 Sunday,Tyler Warren,receptions,4.5,4.2,solid,-0.35,-0.8,58,0.1,58,-18,UNDER,draftkings -160,2026-12-24T08:26:24,8.0,loss,0.99,4.5,-160.0,draftkings,0.0,5.0,3.7
+2026,15,Week 15 Sunday,Calvin Ridley,receptions,1.5,1.2,solid,-0.43,-0.7,60,-4.4,64,-45,UNDER,fanduel -215,2026-12-24T08:26:24,1.0,win,0.79,1.5,-215.0,fanduel,0.0,5.0,0.8
+2026,15,Week 15 Sunday,Ashton Dulin,receptions,1.5,1.2,solid,-0.39,-0.6,59,-6.4,66,-41,UNDER,draftkings -214,2026-12-24T08:26:24,1.0,win,1.08,1.5,-214.0,draftkings,0.0,5.0,0.9
+2026,15,Week 15 Sunday,Carnell Tate,rec yds,78.5,78.4,lean,-0.23,-9.6,55,5.2,50,-12,UNDER,fanduel -113,2026-12-24T08:26:24,21.0,win,1.11,79.5,-114.0,draftkings,2.0,5.0,68.9
+2026,15,Week 15 Sunday,Xavier Restrepo,rec yds,27.5,28.7,lean,-0.2,-5.1,55,5.0,50,-19,UNDER,draftkings -110,2026-12-24T08:26:24,66.0,loss,1.15,28.5,-110.0,draftkings,2.0,5.0,22.4
+2026,15,Week 15 Sunday,Cam Ward,pass TD,1.5,1.6,lean,-0.24,-0.3,56,4.8,51,-19,UNDER,draftkings -115,2026-12-24T08:26:24,2.0,loss,0.86,1.5,-115.0,draftkings,0.0,5.0,1.2
+2026,15,Week 15 Sunday,Gunnar Helm,rec yds,24.5,25.7,lean,-0.18,-4.4,54,4.3,50,-18,UNDER,draftkings -112,2026-12-24T08:26:24,56.0,loss,1.14,24.5,-112.0,draftkings,0.0,5.0,20.1
+2026,15,Week 15 Sunday,Anthony Gould,rec yds,28.5,30.8,lean,-0.18,-4.5,54,4.1,50,-16,UNDER,draftkings -113,2026-12-24T08:26:24,26.0,win,1.15,28.5,-113.0,draftkings,0.0,5.0,24.0
+2026,15,Week 15 Sunday,Deion Burks,rec yds,14.0,16.0,lean,-0.15,-3.1,54,3.3,50,-22,UNDER,fanduel -113,2026-12-24T08:26:24,5.0,win,0.91,14.5,-115.0,draftkings,1.0,5.0,10.9
+2026,15,Week 15 Sunday,Daniel Bellinger,receptions,1.5,1.6,lean,-0.23,-0.3,55,-4.0,59,-23,UNDER,draftkings -157,2026-12-24T08:26:24,1.0,win,0.82,1.5,-157.0,draftkings,0.0,5.0,1.2
+2026,15,Week 15 Sunday,Anthony Richardson,pass TD,1.5,1.1,lean,-0.27,-0.3,56,-9.0,65,-21,UNDER,draftkings -206,2026-12-24T08:26:24,0.0,win,1.18,1.5,-206.0,draftkings,0.0,5.0,1.2
+2026,15,Week 15 Sunday,Calvin Ridley,rec yds,9.0,15.4,—,0.08,1.5,52,3.3,49,17,OVER,fanduel -102,2026-12-24T08:26:24,12.0,win,0.79,8.5,-102.0,fanduel,1.0,5.0,10.5
+2026,15,Week 15 Sunday,Elic Ayomanor,rec yds,28.0,32.0,—,-0.12,-3.0,53,2.6,50,-11,UNDER,fanduel -113,2026-12-24T08:26:24,70.0,loss,1.16,28.5,-114.0,draftkings,1.0,5.0,25.0
+2026,15,Week 15 Sunday,Jonathan Taylor,rush yds,71.5,64.3,—,-0.36,-13.3,52,2.2,50,-19,UNDER,draftkings -110,2026-12-24T08:26:24,16.0,win,1.0,72.5,-113.0,fanduel,2.0,5.0,58.2
+2026,15,Week 15 Sunday,Nicholas Singleton,rush yds,3.5,7.9,—,0.12,2.2,50,1.6,48,62,OVER,draftkings -104,2026-12-24T08:26:24,0.0,loss,0.79,3.5,-104.0,draftkings,0.0,5.0,5.7
+2026,15,Week 15 Sunday,Ashton Dulin,rec yds,14.0,19.4,—,-0.04,-0.8,51,1.0,50,-6,UNDER,draftkings -112,2026-12-24T08:26:24,7.0,win,1.08,14.5,-112.0,draftkings,1.0,5.0,13.2
+2026,15,Week 15 Sunday,Tyler Warren,rec yds,38.0,42.4,—,-0.02,-0.7,51,0.7,50,-2,UNDER,draftkings -111,2026-12-24T08:26:24,65.0,loss,0.99,38.5,-113.0,fanduel,1.0,5.0,37.3
+2026,15,Week 15 Sunday,Cam Ward,pass yds,238.5,239.5,—,-0.02,-1.4,50,0.5,50,-1,UNDER,draftkings -111,2026-12-24T08:26:24,249.0,loss,0.86,238.5,-111.0,draftkings,0.0,5.0,237.1
+2026,15,Week 15 Sunday,Jonathan Taylor,rec yds,19.5,25.0,—,-0.0,-0.0,50,0.4,50,0,UNDER,draftkings -109,2026-12-24T08:26:24,30.0,loss,1.0,19.5,-109.0,draftkings,0.0,5.0,19.5
+2026,15,Week 15 Sunday,Daniel Bellinger,rec yds,9.5,14.9,—,0.03,0.7,51,0.2,51,7,OVER,fanduel -113,2026-12-24T08:26:24,9.0,loss,0.82,9.5,-113.0,fanduel,0.0,5.0,10.2
+2026,15,Week 15 Sunday,Cam Ward,rush yds,16.5,22.5,—,-0.01,-0.2,50,0.2,50,-1,UNDER,draftkings -110,2026-12-24T08:26:24,8.0,win,0.86,16.5,-110.0,draftkings,0.0,5.0,16.3
+2026,15,Week 15 Sunday,Anthony Richardson,pass yds,199.5,178.8,—,0.0,0.0,50,0.1,50,0,OVER,draftkings -111,2026-12-24T08:26:24,145.0,loss,1.18,196.5,-113.0,fanduel,6.0,5.0,199.5
+2026,15,Week 15 Sunday,Tony Pollard,rush yds,77.0,74.1,—,-0.26,-9.9,50,-0.1,50,-13,UNDER,draftkings -113,2026-12-24T08:26:24,143.0,loss,1.06,77.5,-113.0,draftkings,1.0,5.0,67.1
+2026,15,Week 15 Sunday,Seth McGowan,rush yds,22.5,24.4,—,-0.2,-4.8,50,-0.3,50,-21,UNDER,fanduel -113,2026-12-24T08:26:24,55.0,loss,0.77,22.5,-113.0,fanduel,0.0,5.0,17.7
+2026,15,Week 15 Sunday,Jonathan Taylor,receptions,3.0,3.2,—,-0.08,-0.2,52,-1.8,54,-5,UNDER,draftkings +113,2026-12-24T08:26:24,5.0,loss,1.0,3.5,-210.0,fanduel,1.0,5.0,2.8
+2026,15,Week 15 Sunday,Elic Ayomanor,receptions,2.5,2.7,—,-0.07,-0.1,52,-1.9,53,-5,UNDER,draftkings -129,2026-12-24T08:26:24,6.0,loss,1.16,2.5,-129.0,draftkings,0.0,5.0,2.4
+2026,15,Week 15 Sunday,Chris Olave,receptions,5.5,4.8,strong,-0.53,-1.3,62,7.0,55,-24,UNDER,draftkings -140,2026-12-24T08:26:24,3.0,win,1.11,5.5,-140.0,draftkings,0.0,5.0,4.2
+2026,15,Week 15 Sunday,Ted Hurst III,receptions,3.5,2.5,strong,-0.65,-1.3,64,4.7,60,-37,UNDER,draftkings -172,2026-12-24T08:26:24,3.0,win,1.13,3.5,-172.0,draftkings,0.0,5.0,2.2
+2026,15,Week 15 Sunday,Ted Hurst III,rec yds,42.0,35.8,solid,-0.47,-14.1,61,11.0,50,-34,UNDER,draftkings -110,2026-12-24T08:26:24,29.0,win,1.13,42.5,-110.0,draftkings,1.0,5.0,27.9
+2026,15,Week 15 Sunday,Baker Mayfield,pass TD,1.5,1.4,solid,-0.33,-0.4,58,8.3,49,-26,UNDER,fanduel -110,2026-12-24T08:26:24,0.0,win,1.06,1.5,-110.0,fanduel,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Spencer Rattler,pass yds,205.0,159.7,solid,-0.34,-26.8,58,8.2,50,-13,UNDER,draftkings -111,2026-12-24T08:26:24,241.0,loss,1.11,205.5,-113.0,fanduel,1.0,5.0,178.2
+2026,15,Week 15 Sunday,Jordyn Tyson,receptions,3.5,3.2,solid,-0.33,-0.7,58,5.7,52,-19,UNDER,fanduel -122,2026-12-24T08:26:24,4.0,loss,1.04,3.5,-122.0,fanduel,0.0,5.0,2.8
+2026,15,Week 15 Sunday,Chris Godwin,receptions,2.5,3.8,solid,0.47,0.8,61,2.3,58,33,OVER,draftkings -159,2026-12-24T08:26:24,0.0,loss,0.85,2.5,-159.0,draftkings,0.0,5.0,3.3
+2026,15,Week 15 Sunday,Emeka Egbuka,receptions,4.5,4.2,solid,-0.37,-0.8,59,1.7,57,-19,UNDER,draftkings -151,2026-12-24T08:26:24,2.0,win,1.16,4.5,-151.0,draftkings,0.0,5.0,3.7
+2026,15,Week 15 Sunday,Noah Fant,receptions,1.5,1.4,solid,-0.33,-0.5,58,-4.1,62,-34,UNDER,fanduel -192,2026-12-24T08:26:24,2.0,loss,0.81,1.5,-192.0,fanduel,0.0,5.0,1.0
+2026,15,Week 15 Sunday,Spencer Rattler,pass TD,1.5,0.9,solid,-0.44,-0.5,60,-7.0,67,-34,UNDER,draftkings -237,2026-12-24T08:26:24,1.0,win,1.11,1.5,-237.0,draftkings,0.0,5.0,1.0
+2026,15,Week 15 Sunday,Audric Estime,rec yds,1.0,6.8,lean,0.22,3.6,55,10.3,45,360,OVER,draftkings +113,2026-12-24T08:26:24,16.0,win,0.82,0.5,113.0,draftkings,1.0,5.0,4.6
+2026,15,Week 15 Sunday,Juwan Johnson,receptions,2.5,2.4,lean,-0.2,-0.4,55,8.8,46,-15,UNDER,draftkings +104,2026-12-24T08:26:24,6.0,loss,1.14,2.5,104.0,draftkings,0.0,5.0,2.1
+2026,15,Week 15 Sunday,Chris Olave,rec yds,71.0,67.7,lean,-0.29,-11.5,57,6.7,50,-16,UNDER,draftkings -113,2026-12-24T08:26:24,104.0,loss,1.11,71.5,-113.0,draftkings,1.0,5.0,59.5
+2026,15,Week 15 Sunday,Chris Godwin,rec yds,24.0,38.5,lean,0.25,6.0,56,5.6,50,25,OVER,fanduel -113,2026-12-24T08:26:24,0.0,loss,0.85,23.5,-113.0,fanduel,1.0,5.0,30.0
+2026,15,Week 15 Sunday,Juwan Johnson,rec yds,26.5,26.7,lean,-0.23,-5.7,55,5.2,50,-21,UNDER,fanduel -113,2026-12-24T08:26:24,55.0,loss,1.14,26.5,-113.0,fanduel,0.0,5.0,20.8
+2026,15,Week 15 Sunday,Josh Williams,rush yds,22.0,14.3,lean,-0.49,-11.6,55,5.2,50,-53,UNDER,draftkings -111,2026-12-24T08:26:24,7.0,win,1.48,22.5,-111.0,draftkings,1.0,5.0,10.4
+2026,15,Week 15 Sunday,Jalen McMillan,rec yds,14.5,23.0,lean,0.16,3.4,54,4.2,50,23,OVER,draftkings -109,2026-12-24T08:26:24,25.0,win,0.85,14.5,-109.0,draftkings,0.0,5.0,17.9
+2026,15,Week 15 Sunday,Jordyn Tyson,rec yds,35.0,38.8,lean,-0.17,-4.8,54,4.1,50,-14,UNDER,draftkings -112,2026-12-24T08:26:24,38.0,loss,1.04,35.5,-113.0,fanduel,1.0,5.0,30.2
+2026,15,Week 15 Sunday,Noah Fant,rec yds,6.0,14.7,lean,0.22,4.0,55,4.1,51,66,OVER,draftkings -115,2026-12-24T08:26:24,7.0,win,0.81,5.5,-120.0,fanduel,1.0,5.0,10.0
+2026,15,Week 15 Sunday,Josh Williams,rec yds,15.5,16.9,lean,-0.19,-4.0,54,4.0,50,-26,UNDER,fanduel -113,2026-12-24T08:26:24,35.0,loss,1.48,15.5,-113.0,fanduel,0.0,5.0,11.5
+2026,15,Week 15 Sunday,Emeka Egbuka,rec yds,44.5,45.1,lean,-0.16,-4.9,54,3.5,50,-11,UNDER,fanduel -113,2026-12-24T08:26:24,21.0,win,1.16,45.5,-114.0,draftkings,2.0,5.0,39.6
+2026,15,Week 15 Sunday,Cade Otton,receptions,3.5,3.4,lean,-0.24,-0.5,56,0.4,55,-14,UNDER,draftkings -139,2026-12-24T08:26:24,2.0,win,1.13,3.5,-139.0,draftkings,0.0,5.0,3.0
+2026,15,Week 15 Sunday,Devaughn Vele,receptions,3.5,3.4,lean,-0.27,-0.5,56,-0.0,56,-16,UNDER,draftkings -142,2026-12-24T08:26:24,0.0,win,1.01,3.5,-142.0,draftkings,0.0,5.0,3.0
+2026,15,Week 15 Sunday,Sean Tucker,receptions,1.5,1.5,lean,-0.26,-0.4,56,-5.1,61,-27,UNDER,draftkings -180,2026-12-24T08:26:24,0.0,win,1.65,1.5,-180.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Travis Etienne Jr.,receptions,1.5,2.0,—,-0.04,-0.1,51,10.8,40,-4,UNDER,draftkings +139,2026-12-24T08:26:24,3.0,loss,0.95,1.5,139.0,draftkings,0.0,5.0,1.4
+2026,15,Week 15 Sunday,Josh Williams,receptions,1.5,2.0,—,-0.06,-0.1,51,10.7,41,-6,UNDER,fanduel +136,2026-12-24T08:26:24,4.0,loss,1.48,1.5,136.0,fanduel,0.0,5.0,1.4
+2026,15,Week 15 Sunday,Audric Estime,receptions,0.5,0.9,—,0.11,0.1,53,4.5,48,29,OVER,draftkings -104,2026-12-24T08:26:24,2.0,win,0.82,0.5,-104.0,draftkings,0.0,5.0,0.6
+2026,15,Week 15 Sunday,Cade Otton,rec yds,31.0,35.6,—,-0.12,-3.2,53,2.9,50,-10,UNDER,draftkings -112,2026-12-24T08:26:24,32.0,loss,1.13,31.5,-112.0,draftkings,1.0,5.0,27.8
+2026,15,Week 15 Sunday,Spencer Rattler,rush yds,19.0,15.0,—,-0.36,-8.2,52,1.9,50,-43,UNDER,draftkings -112,2026-12-24T08:26:24,14.0,win,1.11,19.5,-112.0,draftkings,1.0,5.0,10.8
+2026,15,Week 15 Sunday,Sean Tucker,rec yds,7.5,11.2,—,0.01,0.1,50,1.4,49,1,OVER,fanduel -106,2026-12-24T08:26:24,0.0,loss,1.65,7.5,-106.0,fanduel,0.0,5.0,7.6
+2026,15,Week 15 Sunday,Baker Mayfield,pass yds,232.0,209.0,—,0.02,1.3,50,0.5,50,1,OVER,draftkings -111,2026-12-24T08:26:24,167.0,loss,1.06,231.5,-113.0,fanduel,1.0,5.0,233.3
+2026,15,Week 15 Sunday,Devaughn Vele,rec yds,29.0,36.8,—,-0.01,-0.3,50,0.3,50,-1,UNDER,draftkings -112,2026-12-24T08:26:24,0.0,win,1.01,29.5,-112.0,draftkings,1.0,5.0,28.7
+2026,15,Week 15 Sunday,Travis Etienne Jr.,rush yds,46.0,46.0,—,-0.15,-4.4,50,0.2,50,-9,UNDER,draftkings -110,2026-12-24T08:26:24,46.0,push,0.95,46.5,-113.0,fanduel,1.0,5.0,41.6
+2026,15,Week 15 Sunday,Sean Tucker,rush yds,68.0,73.1,—,-0.05,-1.9,50,0.1,50,-3,UNDER,draftkings -111,2026-12-24T08:26:24,93.0,loss,1.65,68.5,-113.0,fanduel,1.0,5.0,66.1
+2026,15,Week 15 Sunday,Baker Mayfield,rush yds,15.0,14.3,—,-0.22,-4.7,50,0.1,50,-31,UNDER,draftkings -111,2026-12-24T08:26:24,32.0,loss,1.06,15.5,-111.0,draftkings,1.0,5.0,10.3
+2026,15,Week 15 Sunday,Travis Etienne Jr.,rec yds,10.0,14.9,—,0.01,0.1,50,-0.2,50,1,OVER,fanduel -113,2026-12-24T08:26:24,8.0,loss,0.95,9.5,-113.0,fanduel,1.0,5.0,10.1
+2026,15,Week 15 Sunday,Audric Estime,rush yds,22.5,28.4,—,-0.08,-1.9,50,-0.2,50,-8,UNDER,fanduel -113,2026-12-24T08:26:24,57.0,loss,0.82,22.5,-113.0,fanduel,0.0,5.0,20.6
+2026,15,Week 15 Sunday,Jalen McMillan,receptions,1.5,1.8,—,-0.12,-0.2,53,-0.9,54,-13,UNDER,draftkings -134,2026-12-24T08:26:24,2.0,loss,0.85,1.5,-134.0,draftkings,0.0,5.0,1.3
+2026,15,Week 15 Sunday,Simi Fehoko,receptions,2.5,1.6,strong,-0.74,-1.3,66,5.6,61,-53,UNDER,draftkings -176,2026-12-24T08:26:24,2.0,win,1.11,2.5,-176.0,draftkings,0.0,5.0,1.2
+2026,15,Week 15 Sunday,Omar Cooper Jr.,rec yds,34.5,51.7,solid,0.39,11.0,59,8.9,50,32,OVER,fanduel -113,2026-12-24T08:26:24,14.0,loss,0.85,34.5,-113.0,fanduel,0.0,5.0,45.5
+2026,15,Week 15 Sunday,Trey McBride,receptions,6.5,6.1,solid,-0.42,-1.1,60,8.2,52,-18,UNDER,draftkings -120,2026-12-24T08:26:24,6.0,win,1.03,6.5,-120.0,draftkings,0.0,5.0,5.4
+2026,15,Week 15 Sunday,Breece Hall,rec yds,20.5,19.6,solid,-0.31,-7.2,57,7.7,50,-35,UNDER,draftkings -108,2026-12-24T08:26:24,9.0,win,1.05,20.5,-108.0,draftkings,0.0,5.0,13.3
+2026,15,Week 15 Sunday,Geno Smith,pass TD,1.5,1.5,solid,-0.32,-0.4,57,7.2,50,-25,UNDER,fanduel -114,2026-12-24T08:26:24,2.0,loss,1.14,1.5,-114.0,fanduel,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Omar Cooper Jr.,receptions,2.5,3.8,solid,0.48,0.9,61,5.1,56,34,OVER,draftkings -138,2026-12-24T08:26:24,1.0,loss,0.85,2.5,-138.0,draftkings,0.0,5.0,3.4
+2026,15,Week 15 Sunday,Elijah Higgins,receptions,1.5,1.2,solid,-0.42,-0.7,60,-2.0,62,-43,UNDER,draftkings -183,2026-12-24T08:26:24,1.0,win,0.75,1.5,-183.0,draftkings,0.0,5.0,0.8
+2026,15,Week 15 Sunday,Garrett Wilson,receptions,4.5,4.5,lean,-0.23,-0.5,55,7.8,48,-11,UNDER,draftkings +100,2026-12-24T08:26:24,4.0,win,1.14,4.5,100.0,draftkings,0.0,5.0,4.0
+2026,15,Week 15 Sunday,Simi Fehoko,rec yds,19.5,20.7,lean,-0.24,-5.4,56,5.7,50,-28,UNDER,draftkings -111,2026-12-24T08:26:24,22.0,loss,1.11,20.5,-111.0,draftkings,2.0,5.0,14.1
+2026,15,Week 15 Sunday,Tyler Allgeier,receptions,1.5,1.5,lean,-0.27,-0.4,56,5.6,51,-28,UNDER,draftkings -113,2026-12-24T08:26:24,1.0,win,0.96,1.5,-113.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Reggie Virgil,receptions,1.5,1.8,lean,-0.15,-0.2,54,3.2,50,-16,UNDER,fanduel -112,2026-12-24T08:26:24,5.0,loss,0.81,1.5,-112.0,fanduel,0.0,5.0,1.3
+2026,15,Week 15 Sunday,Kenyon Sadiq,receptions,1.5,2.2,lean,0.29,0.4,57,3.0,54,30,OVER,fanduel -130,2026-12-24T08:26:24,4.0,win,0.92,1.5,-130.0,fanduel,0.0,5.0,1.9
+2026,15,Week 15 Sunday,Breece Hall,receptions,2.5,2.6,—,-0.11,-0.2,53,4.0,48,-8,UNDER,fanduel -104,2026-12-24T08:26:24,1.0,win,1.05,2.5,-104.0,fanduel,0.0,5.0,2.3
+2026,15,Week 15 Sunday,Adonai Mitchell,rec yds,39.0,40.4,—,-0.12,-3.5,53,3.1,50,-9,UNDER,draftkings -110,2026-12-24T08:26:24,49.0,loss,1.0,39.5,-113.0,fanduel,1.0,5.0,35.5
+2026,15,Week 15 Sunday,Mason Taylor,rec yds,22.0,31.6,—,0.11,2.6,53,2.9,50,12,OVER,draftkings -110,2026-12-24T08:26:24,47.0,win,0.88,21.5,-113.0,fanduel,1.0,5.0,24.6
+2026,15,Week 15 Sunday,Trey McBride,rec yds,60.5,64.8,—,-0.1,-3.6,52,2.5,50,-6,UNDER,draftkings -111,2026-12-24T08:26:24,71.0,loss,1.03,60.5,-111.0,draftkings,0.0,5.0,56.9
+2026,15,Week 15 Sunday,Reggie Virgil,rec yds,21.5,30.2,—,0.09,2.0,52,2.4,50,10,OVER,draftkings -109,2026-12-24T08:26:24,79.0,win,0.81,21.5,-109.0,draftkings,0.0,5.0,23.5
+2026,15,Week 15 Sunday,Braelon Allen,rec yds,9.0,15.3,—,0.07,1.4,52,2.3,49,15,OVER,draftkings -106,2026-12-24T08:26:24,10.0,win,1.01,8.5,-113.0,fanduel,1.0,5.0,10.4
+2026,15,Week 15 Sunday,Geno Smith,pass yds,229.5,224.8,—,-0.09,-6.9,52,2.2,50,-3,UNDER,draftkings -111,2026-12-24T08:26:24,261.0,loss,1.14,229.5,-111.0,draftkings,0.0,5.0,222.6
+2026,15,Week 15 Sunday,Garrett Wilson,rec yds,57.5,62.1,—,-0.08,-2.9,52,2.1,50,-5,UNDER,draftkings -111,2026-12-24T08:26:24,77.0,loss,1.14,57.5,-111.0,draftkings,0.0,5.0,54.6
+2026,15,Week 15 Sunday,Geno Smith,rush yds,4.5,6.7,—,0.02,0.4,50,1.7,48,8,OVER,fanduel +100,2026-12-24T08:26:24,-1.0,loss,1.14,4.5,100.0,fanduel,0.0,5.0,4.9
+2026,15,Week 15 Sunday,Kenyon Sadiq,rec yds,15.5,21.7,—,0.07,1.4,52,1.3,50,9,OVER,fanduel -113,2026-12-24T08:26:24,48.0,win,0.92,15.5,-113.0,fanduel,0.0,5.0,16.9
+2026,15,Week 15 Sunday,Tyler Allgeier,rec yds,9.0,10.8,—,-0.08,-1.6,52,1.3,51,-18,UNDER,draftkings -114,2026-12-24T08:26:24,6.0,win,0.96,9.5,-114.0,draftkings,1.0,5.0,7.4
+2026,15,Week 15 Sunday,Zonovan Knight,rush yds,29.5,29.0,—,-0.33,-8.5,51,1.2,50,-29,UNDER,draftkings -112,2026-12-24T08:26:24,0.0,win,,29.5,-112.0,draftkings,0.0,5.0,21.0
+2026,15,Week 15 Sunday,Adonai Mitchell,receptions,2.5,2.5,—,-0.14,-0.3,53,0.6,53,-10,UNDER,fanduel -125,2026-12-24T08:26:24,2.0,win,1.0,2.5,-125.0,fanduel,0.0,5.0,2.2
+2026,15,Week 15 Sunday,Harrison Wallace III,rec yds,45.5,52.2,—,0.01,0.4,50,0.5,50,1,OVER,draftkings -110,2026-12-24T08:26:24,84.0,win,0.96,43.5,-113.0,fanduel,4.0,5.0,45.9
+2026,15,Week 15 Sunday,Elijah Higgins,rec yds,8.0,11.3,—,-0.02,-0.3,50,0.2,50,-4,UNDER,fanduel -113,2026-12-24T08:26:24,23.0,loss,0.75,8.5,-114.0,draftkings,1.0,5.0,7.7
+2026,15,Week 15 Sunday,Breece Hall,rush yds,47.5,51.3,—,-0.04,-1.1,50,0.1,50,-2,UNDER,draftkings -111,2026-12-24T08:26:24,40.0,win,1.05,48.5,-113.0,fanduel,2.0,5.0,46.4
+2026,15,Week 15 Sunday,Bam Knight,rush yds,28.5,36.7,—,-0.07,-1.8,50,0.0,50,-6,UNDER,fanduel -113,2026-12-24T08:26:24,18.0,win,1.02,28.5,-113.0,fanduel,0.0,5.0,26.7
+2026,15,Week 15 Sunday,Braelon Allen,rush yds,57.5,68.3,—,0.13,4.3,50,-0.1,50,7,OVER,draftkings -113,2026-12-24T08:26:24,86.0,win,1.01,56.5,-113.0,fanduel,2.0,5.0,61.8
+2026,15,Week 15 Sunday,Tyler Allgeier,rush yds,53.5,61.0,—,0.05,1.7,50,-0.1,50,3,OVER,draftkings -113,2026-12-24T08:26:24,48.0,loss,0.96,53.5,-113.0,draftkings,0.0,5.0,55.2
+2026,15,Week 15 Sunday,Harrison Wallace III,receptions,4.0,4.5,—,-0.03,-0.1,51,-0.6,51,-2,UNDER,draftkings +119,2026-12-24T08:26:24,5.0,loss,0.96,4.5,-174.0,fanduel,1.0,5.0,3.9
+2026,15,Week 15 Sunday,Mason Taylor,receptions,2.5,3.0,—,0.09,0.2,52,-1.1,53,7,OVER,draftkings -131,2026-12-24T08:26:24,3.0,win,0.88,2.5,-131.0,draftkings,0.0,5.0,2.7
+2026,15,Week 15 Sunday,Braelon Allen,receptions,1.5,1.9,—,-0.08,-0.1,52,-1.5,53,-8,UNDER,draftkings -128,2026-12-24T08:26:24,3.0,loss,1.01,1.5,-128.0,draftkings,0.0,5.0,1.4
+2026,15,Week 15 Sunday,Brevyn Spann-Ford,receptions,2.5,1.5,strong,-0.79,-1.4,67,10.4,57,-57,UNDER,draftkings -151,2026-12-24T08:26:24,1.0,win,0.68,2.5,-151.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Sunday,CeeDee Lamb,receptions,7.5,6.5,strong,-0.62,-1.8,64,9.0,55,-24,UNDER,fanduel -140,2026-12-24T08:26:24,2.0,win,1.1,7.5,-140.0,fanduel,0.0,5.0,5.7
+2026,15,Week 15 Sunday,Javonte Williams,receptions,2.5,2.1,strong,-0.56,-1.0,63,7.6,55,-40,UNDER,fanduel -140,2026-12-24T08:26:24,2.0,win,0.92,2.5,-140.0,fanduel,0.0,5.0,1.5
+2026,15,Week 15 Sunday,George Pickens,receptions,5.0,4.6,solid,-0.4,-0.9,59,8.4,51,-19,UNDER,draftkings +122,2026-12-24T08:26:24,5.0,push,1.14,5.5,-174.0,fanduel,1.0,5.0,4.1
+2026,15,Week 15 Sunday,Kyren Williams,rec yds,17.5,14.2,solid,-0.35,-7.8,58,7.9,50,-45,UNDER,fanduel -113,2026-12-24T08:26:24,15.0,win,1.14,18.5,-116.0,draftkings,2.0,5.0,9.7
+2026,15,Week 15 Sunday,Dak Prescott,pass TD,1.5,2.0,solid,0.45,0.5,60,4.5,56,35,OVER,draftkings -145,2026-12-24T08:26:24,0.0,loss,0.84,1.5,-145.0,draftkings,0.0,5.0,2.0
+2026,15,Week 15 Sunday,CJ Daniels,receptions,1.5,1.3,solid,-0.39,-0.6,59,-6.7,66,-40,UNDER,draftkings -229,2026-12-24T08:26:24,1.0,win,0.54,1.5,-229.0,draftkings,0.0,5.0,0.9
+2026,15,Week 15 Sunday,Matthew Stafford,pass TD,1.5,1.6,lean,-0.2,-0.2,55,11.0,44,-15,UNDER,fanduel +118,2026-12-24T08:26:24,2.0,loss,1.15,1.5,118.0,fanduel,0.0,5.0,1.3
+2026,15,Week 15 Sunday,Brevyn Spann-Ford,rec yds,16.5,15.9,lean,-0.26,-5.7,56,6.6,50,-34,UNDER,draftkings -110,2026-12-24T08:26:24,25.0,loss,0.68,16.5,-110.0,draftkings,0.0,5.0,10.8
+2026,15,Week 15 Sunday,Tyler Higbee,rec yds,37.0,38.2,lean,-0.25,-7.2,56,5.9,50,-20,UNDER,draftkings -113,2026-12-24T08:26:24,4.0,win,1.15,37.5,-113.0,draftkings,1.0,5.0,29.8
+2026,15,Week 15 Sunday,CeeDee Lamb,rec yds,91.5,91.2,lean,-0.24,-11.3,56,5.6,50,-12,UNDER,draftkings -113,2026-12-24T08:26:24,21.0,win,1.1,91.5,-113.0,draftkings,0.0,5.0,80.2
+2026,15,Week 15 Sunday,Tyler Higbee,receptions,3.5,3.3,lean,-0.29,-0.6,57,5.2,52,-17,UNDER,draftkings -120,2026-12-24T08:26:24,1.0,win,1.15,3.5,-120.0,draftkings,0.0,5.0,2.9
+2026,15,Week 15 Sunday,Konata Mumpfield,rec yds,51.0,49.8,lean,-0.22,-7.3,55,5.1,50,-14,UNDER,draftkings -113,2026-12-24T08:26:24,45.0,win,1.22,51.5,-113.0,fanduel,1.0,5.0,43.7
+2026,15,Week 15 Sunday,Colby Parkinson,rec yds,27.0,28.5,lean,-0.19,-4.8,55,4.4,50,-18,UNDER,draftkings -113,2026-12-24T08:26:24,71.0,loss,1.16,27.5,-113.0,draftkings,1.0,5.0,22.2
+2026,15,Week 15 Sunday,Blake Corum,rush yds,95.5,83.6,lean,-0.46,-19.8,54,4.1,50,-21,UNDER,fanduel -113,2026-12-24T08:26:24,149.0,loss,1.15,96.5,-114.0,draftkings,2.0,5.0,75.7
+2026,15,Week 15 Sunday,Colby Parkinson,receptions,3.5,3.4,lean,-0.24,-0.5,56,0.9,55,-14,UNDER,fanduel -132,2026-12-24T08:26:24,8.0,loss,1.16,3.5,-132.0,fanduel,0.0,5.0,3.0
+2026,15,Week 15 Sunday,Blake Corum,receptions,1.5,2.0,—,-0.06,-0.1,52,7.2,44,-7,UNDER,draftkings +122,2026-12-24T08:26:24,2.0,loss,1.15,1.5,122.0,draftkings,0.0,5.0,1.4
+2026,15,Week 15 Sunday,Matthew Stafford,rush yds,0.5,1.4,—,0.03,0.5,50,6.0,44,95,OVER,fanduel +118,2026-12-24T08:26:24,-2.0,loss,1.15,0.5,118.0,fanduel,0.0,5.0,1.0
+2026,15,Week 15 Sunday,Konata Mumpfield,receptions,3.5,3.8,—,-0.09,-0.2,52,3.0,49,-5,UNDER,fanduel -108,2026-12-24T08:26:24,6.0,loss,1.22,3.5,-108.0,fanduel,0.0,5.0,3.3
+2026,15,Week 15 Sunday,Blake Corum,rec yds,12.5,15.8,—,-0.09,-1.8,52,2.3,50,-14,UNDER,draftkings -110,2026-12-24T08:26:24,5.0,win,1.15,13.5,-110.0,draftkings,2.0,5.0,10.7
+2026,15,Week 15 Sunday,Kyren Williams,receptions,2.5,2.6,—,-0.11,-0.2,53,2.3,50,-8,UNDER,fanduel -112,2026-12-24T08:26:24,3.0,loss,1.14,2.5,-112.0,fanduel,0.0,5.0,2.3
+2026,15,Week 15 Sunday,George Pickens,rec yds,60.0,64.6,—,-0.09,-3.2,52,2.2,50,-5,UNDER,draftkings -111,2026-12-24T08:26:24,90.0,loss,1.14,60.5,-113.0,fanduel,1.0,5.0,56.8
+2026,15,Week 15 Sunday,Ryan Flournoy,rec yds,30.5,37.8,—,-0.04,-1.1,51,1.1,50,-4,UNDER,draftkings -111,2026-12-24T08:26:24,32.0,loss,0.98,30.5,-111.0,draftkings,0.0,5.0,29.4
+2026,15,Week 15 Sunday,Tutu Atwell,rec yds,18.5,23.7,—,-0.0,-0.1,50,0.5,50,0,UNDER,draftkings -108,2026-12-24T08:26:24,0.0,win,1.04,18.5,-108.0,draftkings,0.0,5.0,18.4
+2026,15,Week 15 Sunday,Dak Prescott,pass yds,260.5,268.3,—,-0.01,-0.9,50,0.3,50,0,UNDER,draftkings -112,2026-12-24T08:26:24,181.0,win,0.84,261.5,-112.0,draftkings,2.0,5.0,259.6
+2026,15,Week 15 Sunday,Matthew Stafford,pass yds,230.0,233.4,—,0.01,1.0,50,0.3,50,0,OVER,draftkings -112,2026-12-24T08:26:24,180.0,loss,1.15,228.5,-113.0,fanduel,3.0,5.0,231.0
+2026,15,Week 15 Sunday,Javonte Williams,rec yds,10.5,14.7,—,-0.03,-0.5,51,0.2,50,-5,UNDER,fanduel -113,2026-12-24T08:26:24,13.0,loss,0.92,10.5,-113.0,fanduel,0.0,5.0,10.0
+2026,15,Week 15 Sunday,Javonte Williams,rush yds,58.0,57.7,—,-0.18,-5.8,50,0.0,50,-10,UNDER,draftkings -112,2026-12-24T08:26:24,65.0,loss,0.92,60.5,-112.0,draftkings,5.0,5.0,52.2
+2026,15,Week 15 Sunday,CJ Daniels,rec yds,12.0,17.7,—,0.0,0.0,50,-0.2,50,0,OVER,fanduel -113,2026-12-24T08:26:24,12.0,push,0.54,11.5,-114.0,draftkings,1.0,5.0,12.0
+2026,15,Week 15 Sunday,Kyren Williams,rush yds,37.0,43.1,—,-0.21,-5.7,50,-0.2,50,-15,UNDER,fanduel -113,2026-12-24T08:26:24,34.0,win,1.14,37.5,-114.0,draftkings,1.0,5.0,31.3
+2026,15,Week 15 Sunday,Dak Prescott,rush yds,10.5,11.8,—,-0.1,-2.0,50,-0.2,50,-19,UNDER,fanduel -113,2026-12-24T08:26:24,48.0,loss,0.84,10.5,-113.0,fanduel,0.0,5.0,8.5
+2026,15,Week 15 Sunday,Jashaun Corbin,rush yds,10.5,11.8,—,-0.09,-1.9,50,-0.6,51,-19,UNDER,fanduel -113,2026-12-24T08:26:24,0.0,win,0.9,10.5,-113.0,fanduel,0.0,5.0,8.6
+2026,15,Week 15 Sunday,Tutu Atwell,receptions,1.5,1.8,—,-0.14,-0.2,53,-0.7,54,-15,UNDER,draftkings -134,2026-12-24T08:26:24,0.0,win,1.04,1.5,-134.0,draftkings,0.0,5.0,1.3
+2026,15,Week 15 Sunday,Ryan Flournoy,receptions,2.5,3.0,—,0.09,0.2,52,-5.8,58,7,OVER,draftkings -158,2026-12-24T08:26:24,5.0,win,0.98,2.5,-158.0,draftkings,0.0,5.0,2.7
+2026,15,Week 15 Sunday,Evan Engram,receptions,2.5,1.8,strong,-0.66,-1.2,65,3.8,61,-47,UNDER,draftkings -177,2026-12-24T08:26:24,2.0,win,1.08,2.5,-177.0,draftkings,0.0,5.0,1.3
+2026,15,Week 15 Sunday,Jonah Coleman,receptions,1.5,2.4,solid,0.39,0.6,59,15.0,44,40,OVER,fanduel +116,2026-12-24T08:26:24,4.0,win,1.0,1.5,116.0,fanduel,0.0,5.0,2.1
+2026,15,Week 15 Sunday,Ashton Jeanty,rec yds,28.5,45.1,solid,0.43,11.1,60,10.0,50,39,OVER,draftkings -112,2026-12-24T08:26:24,86.0,win,1.02,28.5,-112.0,draftkings,0.0,5.0,39.6
+2026,15,Week 15 Sunday,Brock Bowers,receptions,5.5,5.0,solid,-0.45,-1.1,60,7.6,53,-20,UNDER,draftkings -127,2026-12-24T08:26:24,9.0,loss,1.09,5.5,-127.0,draftkings,0.0,5.0,4.4
+2026,15,Week 15 Sunday,Jonah Coleman,rush yds,71.5,55.0,solid,-0.59,-21.7,57,7.5,50,-30,UNDER,draftkings -110,2026-12-24T08:26:24,48.0,win,1.0,71.5,-110.0,draftkings,0.0,5.0,49.8
+2026,15,Week 15 Sunday,Fernando Mendoza,pass TD,1.5,0.9,solid,-0.38,-0.4,59,-3.3,62,-30,UNDER,draftkings -194,2026-12-24T08:26:24,2.0,loss,1.06,1.5,-194.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Bo Nix,pass TD,1.5,1.5,lean,-0.27,-0.3,56,10.7,46,-21,UNDER,draftkings +112,2026-12-24T08:26:24,3.0,loss,1.13,1.5,112.0,draftkings,0.0,5.0,1.2
+2026,15,Week 15 Sunday,RJ Harvey,receptions,3.5,3.4,lean,-0.27,-0.5,56,9.6,47,-15,UNDER,draftkings +105,2026-12-24T08:26:24,6.0,loss,0.83,3.5,105.0,draftkings,0.0,5.0,3.0
+2026,15,Week 15 Sunday,Tre Tucker,rec yds,30.0,42.6,lean,0.29,7.5,57,6.6,50,25,OVER,draftkings -113,2026-12-24T08:26:24,10.0,loss,0.93,28.5,-113.0,fanduel,3.0,5.0,37.5
+2026,15,Week 15 Sunday,Brock Bowers,rec yds,63.0,60.1,lean,-0.27,-10.1,56,6.5,50,-16,UNDER,draftkings -111,2026-12-24T08:26:24,110.0,loss,1.09,63.5,-113.0,fanduel,1.0,5.0,52.9
+2026,15,Week 15 Sunday,Fernando Mendoza,pass yds,195.0,216.2,lean,0.24,19.1,56,5.8,50,10,OVER,draftkings -112,2026-12-24T08:26:24,224.0,win,1.06,194.5,-113.0,fanduel,1.0,5.0,214.1
+2026,15,Week 15 Sunday,Ashton Jeanty,rush yds,45.0,40.4,lean,-0.53,-15.7,56,5.7,50,-35,UNDER,fanduel -113,2026-12-24T08:26:24,39.0,win,1.02,46.5,-114.0,draftkings,3.0,5.0,29.3
+2026,15,Week 15 Sunday,Pat Bryant,receptions,3.5,3.5,lean,-0.22,-0.4,55,4.8,50,-13,UNDER,draftkings -108,2026-12-24T08:26:24,7.0,loss,1.12,3.5,-108.0,draftkings,0.0,5.0,3.1
+2026,15,Week 15 Sunday,Michael Mayer,receptions,2.5,3.2,lean,0.2,0.4,55,1.6,53,14,OVER,fanduel -128,2026-12-24T08:26:24,2.0,loss,0.79,2.5,-128.0,fanduel,0.0,5.0,2.9
+2026,15,Week 15 Sunday,Courtland Sutton,receptions,2.5,2.4,lean,-0.24,-0.4,56,-1.2,57,-17,UNDER,draftkings -147,2026-12-24T08:26:24,1.0,win,1.0,2.5,-147.0,draftkings,0.0,5.0,2.1
+2026,15,Week 15 Sunday,Adam Trautman,receptions,1.5,1.5,lean,-0.28,-0.4,57,-4.9,61,-29,UNDER,draftkings -180,2026-12-24T08:26:24,3.0,loss,0.97,1.5,-180.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Jaylen Waddle,receptions,3.5,3.8,—,-0.1,-0.2,52,6.1,46,-6,UNDER,draftkings +104,2026-12-24T08:26:24,3.0,win,1.15,3.5,104.0,draftkings,0.0,5.0,3.3
+2026,15,Week 15 Sunday,Michael Mayer,rec yds,23.0,34.0,—,0.15,3.5,54,3.6,50,15,OVER,draftkings -111,2026-12-24T08:26:24,18.0,loss,0.79,22.5,-113.0,fanduel,1.0,5.0,26.5
+2026,15,Week 15 Sunday,Adam Trautman,rec yds,7.5,15.1,—,0.15,2.7,53,3.6,50,36,OVER,draftkings -111,2026-12-24T08:26:24,53.0,win,0.97,6.5,-113.0,fanduel,2.0,5.0,10.2
+2026,15,Week 15 Sunday,Pat Bryant,rec yds,45.0,46.1,—,-0.14,-4.5,53,3.2,50,-10,UNDER,fanduel -113,2026-12-24T08:26:24,84.0,loss,1.12,46.5,-114.0,draftkings,3.0,5.0,40.5
+2026,15,Week 15 Sunday,Jaylen Waddle,rec yds,45.0,47.3,—,-0.11,-3.4,53,2.4,50,-8,UNDER,fanduel -113,2026-12-24T08:26:24,14.0,win,1.15,45.5,-113.0,fanduel,1.0,5.0,41.6
+2026,15,Week 15 Sunday,Evan Engram,rec yds,19.0,22.5,—,-0.07,-1.5,52,1.8,50,-8,UNDER,draftkings -110,2026-12-24T08:26:24,30.0,loss,1.08,19.5,-110.0,draftkings,1.0,5.0,17.5
+2026,15,Week 15 Sunday,Bo Nix,pass yds,233.5,231.5,—,-0.06,-4.3,51,1.4,50,-2,UNDER,draftkings -111,2026-12-24T08:26:24,326.0,loss,1.13,233.5,-111.0,draftkings,0.0,5.0,229.2
+2026,15,Week 15 Sunday,Courtland Sutton,rec yds,23.0,30.8,—,0.04,1.0,51,1.1,50,4,OVER,draftkings -111,2026-12-24T08:26:24,26.0,win,1.0,22.5,-113.0,fanduel,1.0,5.0,24.0
+2026,15,Week 15 Sunday,Jonah Coleman,rec yds,8.5,15.6,—,0.11,2.1,53,0.6,52,25,OVER,draftkings -117,2026-12-24T08:26:24,34.0,win,1.0,8.5,-117.0,draftkings,0.0,5.0,10.6
+2026,15,Week 15 Sunday,Mike Washington Jr.,rush yds,26.0,34.2,—,-0.05,-1.2,50,0.3,50,-4,UNDER,draftkings -109,2026-12-24T08:26:24,64.0,loss,1.13,26.5,-109.0,draftkings,1.0,5.0,24.8
+2026,15,Week 15 Sunday,Bo Nix,rush yds,8.5,9.4,—,-0.09,-1.7,50,0.2,50,-20,UNDER,draftkings -111,2026-12-24T08:26:24,0.0,win,1.13,8.5,-111.0,draftkings,0.0,5.0,6.8
+2026,15,Week 15 Sunday,RJ Harvey,rec yds,27.5,35.1,—,-0.01,-0.2,50,-0.2,50,-1,UNDER,fanduel -113,2026-12-24T08:26:24,39.0,loss,0.83,28.5,-116.0,draftkings,2.0,5.0,27.3
+2026,15,Week 15 Sunday,Fernando Mendoza,rush yds,17.5,15.8,—,-0.27,-6.1,50,-0.3,50,-35,UNDER,fanduel -113,2026-12-24T08:26:24,70.0,loss,1.06,17.5,-113.0,fanduel,0.0,5.0,11.4
+2026,15,Week 15 Sunday,RJ Harvey,rush yds,18.5,20.7,—,-0.16,-3.6,50,-0.6,51,-19,UNDER,fanduel -113,2026-12-24T08:26:24,18.0,win,0.83,18.5,-113.0,fanduel,0.0,5.0,14.9
+2026,15,Week 15 Sunday,Ashton Jeanty,receptions,3.5,4.1,—,0.05,0.1,51,-0.9,52,3,OVER,draftkings -120,2026-12-24T08:26:24,4.0,win,1.02,3.5,-120.0,draftkings,0.0,5.0,3.6
+2026,15,Week 15 Sunday,Tre Tucker,receptions,2.5,2.7,—,-0.05,-0.1,51,-2.5,54,-3,UNDER,draftkings -131,2026-12-24T08:26:24,2.0,win,0.93,2.5,-131.0,draftkings,0.0,5.0,2.4
+2026,15,Week 15 Sunday,Amon-Ra St. Brown,receptions,7.0,6.1,strong,-0.58,-1.6,63,16.0,47,-23,UNDER,fanduel +128,2026-12-24T08:26:24,3.0,win,1.06,7.5,-130.0,draftkings,1.0,5.0,5.4
+2026,15,Week 15 Sunday,Jahmyr Gibbs,rush yds,86.0,133.7,strong,0.86,35.0,63,13.0,50,41,OVER,fanduel -113,2026-12-24T08:26:24,133.0,win,0.79,83.5,-113.0,fanduel,5.0,5.0,121.0
+2026,15,Week 15 Sunday,Aaron Jones,receptions,2.5,2.1,strong,-0.56,-1.0,63,5.3,57,-40,UNDER,fanduel -154,2026-12-24T08:26:24,4.0,loss,0.87,2.5,-154.0,fanduel,0.0,5.0,1.5
+2026,15,Week 15 Sunday,Kirk Cousins,pass TD,1.5,1.5,solid,-0.32,-0.4,57,18.3,39,-25,UNDER,draftkings +141,2026-12-24T08:26:24,3.0,loss,1.09,1.5,141.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Jahmyr Gibbs,receptions,3.5,2.9,solid,-0.46,-0.9,61,12.7,48,-27,UNDER,draftkings +101,2026-12-24T08:26:24,3.0,win,0.79,3.5,101.0,draftkings,0.0,5.0,2.6
+2026,15,Week 15 Sunday,Justin Jefferson,receptions,7.5,7.2,solid,-0.41,-1.2,60,10.1,49,-16,UNDER,draftkings -108,2026-12-24T08:26:24,8.0,loss,1.14,7.5,-108.0,draftkings,0.0,5.0,6.3
+2026,15,Week 15 Sunday,T.J. Hockenson,receptions,4.5,4.0,solid,-0.45,-1.0,60,9.7,51,-23,UNDER,fanduel -114,2026-12-24T08:26:24,6.0,loss,1.15,4.5,-114.0,fanduel,0.0,5.0,3.5
+2026,15,Week 15 Sunday,Jared Goff,pass TD,1.5,1.4,solid,-0.35,-0.4,58,2.2,56,-27,UNDER,draftkings -143,2026-12-24T08:26:24,0.0,win,0.85,1.5,-143.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Sunday,Jordan Mason,receptions,0.5,1.3,solid,0.32,0.4,57,0.6,57,84,OVER,fanduel -148,2026-12-24T08:26:24,1.0,win,1.01,0.5,-148.0,fanduel,0.0,5.0,0.9
+2026,15,Week 15 Sunday,Isaac TeSlaa,receptions,1.5,1.3,solid,-0.36,-0.6,58,-4.7,63,-37,UNDER,draftkings -199,2026-12-24T08:26:24,1.0,win,0.88,1.5,-199.0,draftkings,0.0,5.0,0.9
+2026,15,Week 15 Sunday,Cody White,rec yds,2.0,10.3,lean,0.3,5.0,57,15.8,41,251,OVER,draftkings +133,2026-12-24T08:26:24,16.0,win,0.68,0.5,133.0,draftkings,3.0,5.0,7.0
+2026,15,Week 15 Sunday,Sam LaPorta,receptions,3.5,3.3,lean,-0.28,-0.6,57,8.2,48,-16,UNDER,draftkings -105,2026-12-24T08:26:24,5.0,loss,1.11,3.5,-105.0,draftkings,0.0,5.0,2.9
+2026,15,Week 15 Sunday,Jameson Williams,receptions,3.5,3.5,lean,-0.22,-0.4,55,6.5,49,-13,UNDER,draftkings -104,2026-12-24T08:26:24,6.0,loss,1.01,3.5,-104.0,draftkings,0.0,5.0,3.1
+2026,15,Week 15 Sunday,Sam LaPorta,rec yds,37.0,38.2,lean,-0.25,-7.2,56,6.1,50,-19,UNDER,draftkings -111,2026-12-24T08:26:24,13.0,win,1.11,37.5,-111.0,draftkings,1.0,5.0,29.8
+2026,15,Week 15 Sunday,Amon-Ra St. Brown,rec yds,77.0,75.9,lean,-0.25,-10.3,56,5.8,50,-13,UNDER,draftkings -112,2026-12-24T08:26:24,34.0,win,1.06,78.5,-112.0,draftkings,3.0,5.0,66.7
+2026,15,Week 15 Sunday,Justin Jefferson,rec yds,90.0,90.1,lean,-0.23,-10.8,56,5.6,50,-12,UNDER,draftkings -111,2026-12-24T08:26:24,54.0,win,1.14,91.5,-111.0,draftkings,3.0,5.0,79.2
+2026,15,Week 15 Sunday,Jordan Mason,rec yds,2.0,7.6,lean,0.19,3.2,54,5.4,49,158,OVER,fanduel -102,2026-12-24T08:26:24,2.0,push,1.01,1.5,-114.0,draftkings,1.0,5.0,5.2
+2026,15,Week 15 Sunday,Jordan Addison,rec yds,45.5,44.5,lean,-0.2,-6.3,55,5.0,50,-14,UNDER,draftkings -110,2026-12-24T08:26:24,91.0,loss,1.14,46.5,-110.0,draftkings,2.0,5.0,39.2
+2026,15,Week 15 Sunday,T.J. Hockenson,rec yds,44.0,43.4,lean,-0.19,-5.9,55,4.6,50,-13,UNDER,draftkings -111,2026-12-24T08:26:24,32.0,win,1.15,44.5,-111.0,draftkings,1.0,5.0,38.1
+2026,15,Week 15 Sunday,Jordan Addison,receptions,3.5,3.5,lean,-0.21,-0.4,55,3.8,51,-12,UNDER,draftkings -120,2026-12-24T08:26:24,7.0,loss,1.14,3.5,-120.0,draftkings,0.0,5.0,3.1
+2026,15,Week 15 Sunday,Ben Yurosek,receptions,0.5,1.1,lean,0.23,0.3,55,-8.1,64,61,OVER,fanduel -205,2026-12-24T08:26:24,1.0,win,0.81,0.5,-205.0,fanduel,0.0,5.0,0.8
+2026,15,Week 15 Sunday,Jahmyr Gibbs,rec yds,26.0,28.6,—,-0.15,-3.7,54,3.8,50,-14,UNDER,draftkings -110,2026-12-24T08:26:24,19.0,win,0.79,26.5,-110.0,draftkings,1.0,5.0,22.3
+2026,15,Week 15 Sunday,Aaron Jones,rec yds,14.5,17.6,—,-0.12,-2.6,53,2.4,51,-18,UNDER,fanduel -113,2026-12-24T08:26:24,21.0,loss,0.87,14.5,-113.0,fanduel,0.0,5.0,11.9
+2026,15,Week 15 Sunday,Isaac TeSlaa,rec yds,11.5,19.1,—,0.08,1.5,52,2.3,50,13,OVER,draftkings -108,2026-12-24T08:26:24,8.0,loss,0.88,11.5,-108.0,draftkings,0.0,5.0,13.0
+2026,15,Week 15 Sunday,Jared Goff,pass yds,245.0,260.4,—,0.09,6.9,52,2.2,50,3,OVER,draftkings -112,2026-12-24T08:26:24,167.0,loss,0.85,243.5,-113.0,fanduel,3.0,5.0,251.9
+2026,15,Week 15 Sunday,Jameson Williams,rec yds,49.0,58.0,—,0.06,2.0,51,1.7,50,4,OVER,draftkings -110,2026-12-24T08:26:24,78.0,win,1.01,48.5,-113.0,fanduel,1.0,5.0,51.0
+2026,15,Week 15 Sunday,Jacob Saylors,rush yds,3.5,3.8,—,-0.04,-0.8,50,1.7,48,-21,UNDER,draftkings -103,2026-12-24T08:26:24,3.0,win,2.62,3.5,-103.0,draftkings,0.0,5.0,2.7
+2026,15,Week 15 Sunday,Ben Yurosek,rec yds,7.0,11.5,—,0.04,0.8,51,1.1,50,12,OVER,draftkings -112,2026-12-24T08:26:24,20.0,win,0.81,6.5,-112.0,draftkings,1.0,5.0,7.8
+2026,15,Week 15 Sunday,Kirk Cousins,pass yds,254.0,261.4,—,-0.02,-1.2,50,0.4,50,0,UNDER,draftkings -112,2026-12-24T08:26:24,262.0,loss,1.09,255.5,-112.0,draftkings,3.0,5.0,252.8
+2026,15,Week 15 Sunday,Jordan Mason,rush yds,43.0,47.9,—,0.01,0.4,50,0.3,50,1,OVER,draftkings -109,2026-12-24T08:26:24,26.0,loss,1.01,42.5,-113.0,fanduel,1.0,5.0,43.4
+2026,15,Week 15 Sunday,Aaron Jones,rush yds,35.0,39.6,—,-0.23,-6.3,50,0.2,50,-18,UNDER,draftkings -110,2026-12-24T08:26:24,32.0,win,0.87,35.5,-110.0,draftkings,1.0,5.0,28.7
+2026,15,Week 15 Sunday,Jared Goff,rush yds,2.5,5.8,—,0.09,1.6,50,-0.1,50,66,OVER,draftkings -113,2026-12-24T08:26:24,-1.0,loss,0.85,2.5,-113.0,draftkings,0.0,5.0,4.1
+2026,15,Week 15 Sunday,Kirk Cousins,rush yds,0.5,1.8,—,0.04,0.8,50,-1.8,52,160,OVER,draftkings -115,2026-12-24T08:26:24,3.0,win,1.09,0.5,-115.0,draftkings,0.0,5.0,1.3
+2026,15,Week 15 Monday,Tommy DeVito,pass yds,160.0,190.6,strong,0.66,52.8,65,14.8,50,33,OVER,draftkings -112,2026-12-24T08:26:24,255.0,win,1.15,159.5,-113.0,fanduel,1.0,5.0,212.8
+2026,15,Week 15 Monday,Rhamondre Stevenson,receptions,3.5,2.8,strong,-0.5,-1.0,62,8.9,53,-29,UNDER,draftkings -120,2026-12-24T08:26:24,4.0,loss,0.9,3.5,-120.0,draftkings,0.0,5.0,2.5
+2026,15,Week 15 Monday,DeMario Douglas,receptions,2.5,2.2,strong,-0.54,-1.0,62,6.5,56,-38,UNDER,draftkings -144,2026-12-24T08:26:24,2.0,win,1.12,2.5,-144.0,draftkings,0.0,5.0,1.5
+2026,15,Week 15 Monday,Josh Downs,receptions,4.5,3.6,strong,-0.61,-1.4,64,4.7,59,-31,UNDER,draftkings -161,2026-12-24T08:26:24,1.0,win,1.14,4.5,-161.0,draftkings,0.0,5.0,3.1
+2026,15,Week 15 Monday,Tommy DeVito,pass TD,0.5,0.9,solid,0.45,0.5,60,9.3,51,93,OVER,draftkings -115,2026-12-24T08:26:24,2.0,win,1.15,0.5,-115.0,draftkings,0.0,5.0,1.0
+2026,15,Week 15 Monday,Romeo Doubs,rec yds,25.5,40.3,solid,0.4,9.9,59,9.0,50,39,OVER,fanduel -113,2026-12-24T08:26:24,27.0,win,0.85,24.5,-115.0,draftkings,2.0,5.0,35.4
+2026,15,Week 15 Monday,Rhamondre Stevenson,rec yds,20.5,19.7,solid,-0.31,-7.1,57,6.8,50,-35,UNDER,fanduel -113,2026-12-24T08:26:24,43.0,loss,0.9,20.5,-113.0,fanduel,0.0,5.0,13.4
+2026,15,Week 15 Monday,Emmett Johnson,receptions,1.5,1.5,lean,-0.28,-0.4,57,12.0,44,-29,UNDER,draftkings +117,2026-12-24T08:26:24,0.0,win,0.63,1.5,117.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Monday,Noah Gray,rec yds,11.0,21.6,lean,0.29,5.9,57,6.8,50,53,OVER,draftkings -113,2026-12-24T08:26:24,10.0,loss,0.82,10.5,-113.0,fanduel,1.0,5.0,16.9
+2026,15,Week 15 Monday,Xavier Worthy,rec yds,15.0,26.0,lean,0.25,5.3,56,6.4,49,35,OVER,draftkings -107,2026-12-24T08:26:24,10.0,loss,0.87,14.5,-113.0,fanduel,1.0,5.0,20.3
+2026,15,Week 15 Monday,Patrick Mahomes,pass TD,1.5,1.6,lean,-0.24,-0.3,56,6.0,50,-18,UNDER,draftkings -109,2026-12-24T08:26:24,0.0,win,1.06,1.5,-109.0,draftkings,0.0,5.0,1.2
+2026,15,Week 15 Monday,Emmett Johnson,rec yds,15.5,15.5,lean,-0.23,-4.9,55,5.4,50,-32,UNDER,draftkings -113,2026-12-24T08:26:24,0.0,win,0.63,15.5,-113.0,draftkings,0.0,5.0,10.6
+2026,15,Week 15 Monday,Patrick Mahomes,pass yds,230.0,255.2,lean,0.22,16.8,55,5.1,50,7,OVER,draftkings -113,2026-12-24T08:26:24,109.0,loss,1.06,228.5,-113.0,fanduel,3.0,5.0,246.8
+2026,15,Week 15 Monday,Romeo Doubs,receptions,2.5,2.3,lean,-0.26,-0.5,56,3.2,53,-19,UNDER,draftkings -130,2026-12-24T08:26:24,3.0,loss,0.85,2.5,-130.0,draftkings,0.0,5.0,2.0
+2026,15,Week 15 Monday,Cyrus Allen,receptions,1.5,1.5,lean,-0.27,-0.4,56,2.0,54,-28,UNDER,draftkings -134,2026-12-24T08:26:24,1.0,win,1.06,1.5,-134.0,draftkings,0.0,5.0,1.1
+2026,15,Week 15 Monday,Mack Hollins,receptions,2.5,3.4,lean,0.26,0.5,56,0.9,55,19,OVER,draftkings -143,2026-12-24T08:26:24,5.0,win,0.82,2.5,-143.0,draftkings,0.0,5.0,3.0
+2026,15,Week 15 Monday,Hunter Henry,receptions,2.5,3.3,lean,0.23,0.4,55,0.6,55,16,OVER,draftkings -137,2026-12-24T08:26:24,5.0,win,0.84,2.5,-137.0,draftkings,0.0,5.0,2.9
+2026,15,Week 15 Monday,Travis Kelce,receptions,3.5,4.4,lean,0.18,0.4,54,-0.2,54,10,OVER,fanduel -130,2026-12-24T08:26:24,5.0,win,1.05,3.5,-130.0,fanduel,0.0,5.0,3.9
+2026,15,Week 15 Monday,Eli Raridon,receptions,1.5,2.1,—,-0.01,-0.0,50,11.0,39,-1,UNDER,fanduel +140,2026-12-24T08:26:24,3.0,loss,0.79,1.5,140.0,fanduel,0.0,5.0,1.5
+2026,15,Week 15 Monday,Kenneth Walker III,receptions,2.5,2.7,—,-0.05,-0.1,51,4.5,47,-3,UNDER,draftkings +111,2026-12-24T08:26:24,1.0,win,0.98,2.5,111.0,draftkings,0.0,5.0,2.4
+2026,15,Week 15 Monday,Josh Downs,rec yds,42.5,43.2,—,-0.15,-4.6,54,3.8,50,-11,UNDER,draftkings -110,2026-12-24T08:26:24,6.0,win,1.14,43.5,-110.0,draftkings,2.0,5.0,37.9
+2026,15,Week 15 Monday,Eli Raridon,rec yds,18.5,27.4,—,0.13,2.9,53,3.1,50,16,OVER,draftkings -112,2026-12-24T08:26:24,75.0,win,0.79,18.5,-112.0,draftkings,0.0,5.0,21.4
+2026,15,Week 15 Monday,Kenneth Walker III,rec yds,17.0,20.7,—,-0.13,-2.9,53,3.1,50,-17,UNDER,draftkings -113,2026-12-24T08:26:24,5.0,win,0.98,17.5,-113.0,draftkings,1.0,5.0,14.1
+2026,15,Week 15 Monday,Rashee Rice,rec yds,35.0,43.6,—,0.12,3.4,53,2.7,50,10,OVER,fanduel -113,2026-12-24T08:26:24,7.0,loss,1.14,34.5,-113.0,fanduel,1.0,5.0,38.4
+2026,15,Week 15 Monday,Travis Kelce,rec yds,43.5,53.4,—,0.11,3.4,53,2.6,50,8,OVER,draftkings -112,2026-12-24T08:26:24,62.0,win,1.05,42.5,-113.0,fanduel,2.0,5.0,46.9
+2026,15,Week 15 Monday,Mack Hollins,rec yds,27.5,38.3,—,0.09,2.3,52,2.1,50,8,OVER,draftkings -113,2026-12-24T08:26:24,33.0,win,0.82,27.5,-113.0,draftkings,0.0,5.0,29.8
+2026,15,Week 15 Monday,Cyrus Allen,rec yds,19.5,22.6,—,-0.08,-1.9,52,2.0,50,-10,UNDER,draftkings -112,2026-12-24T08:26:24,9.0,win,1.06,19.5,-112.0,draftkings,0.0,5.0,17.6
+2026,15,Week 15 Monday,Hunter Henry,rec yds,27.0,35.9,—,0.04,0.9,51,1.0,50,3,OVER,draftkings -111,2026-12-24T08:26:24,40.0,win,0.84,26.5,-111.0,draftkings,1.0,5.0,27.9
+2026,15,Week 15 Monday,Corey Kiner,rush yds,18.0,28.1,—,0.1,2.4,50,0.3,50,13,OVER,draftkings -109,2026-12-24T08:26:24,22.0,win,0.92,17.5,-113.0,fanduel,1.0,5.0,20.4
+2026,15,Week 15 Monday,DeMario Douglas,rec yds,22.5,29.2,—,0.01,0.3,50,0.2,50,1,OVER,draftkings -113,2026-12-24T08:26:24,25.0,win,1.12,22.5,-113.0,draftkings,0.0,5.0,22.8
+2026,15,Week 15 Monday,Kenneth Walker III,rush yds,88.0,88.0,—,-0.2,-8.4,50,0.1,50,-10,UNDER,draftkings -111,2026-12-24T08:26:24,113.0,loss,0.98,88.5,-111.0,draftkings,1.0,5.0,79.6
+2026,15,Week 15 Monday,Rhamondre Stevenson,rush yds,52.5,48.0,—,-0.29,-9.1,50,0.0,50,-17,UNDER,draftkings -113,2026-12-24T08:26:24,81.0,loss,0.9,52.5,-113.0,draftkings,0.0,5.0,43.4
+2026,15,Week 15 Monday,Tommy DeVito,rush yds,16.0,13.3,—,-0.29,-6.4,50,-0.4,51,-40,UNDER,fanduel -113,2026-12-24T08:26:24,2.0,win,1.15,16.5,-119.0,draftkings,1.0,5.0,9.6
+2026,15,Week 15 Monday,Emmett Johnson,rush yds,16.5,26.2,—,0.11,2.5,50,-0.5,51,15,OVER,fanduel -113,2026-12-24T08:26:24,19.0,win,0.63,16.5,-113.0,fanduel,0.0,5.0,19.0
+2026,15,Week 15 Monday,Patrick Mahomes,rush yds,7.0,12.8,—,0.12,2.3,50,-0.8,51,32,OVER,fanduel -113,2026-12-24T08:26:24,21.0,win,1.06,6.5,-120.0,draftkings,1.0,5.0,9.3
+2026,15,Week 15 Monday,Rashee Rice,receptions,3.5,3.8,—,-0.09,-0.2,52,-4.8,57,-5,UNDER,draftkings -148,2026-12-24T08:26:24,2.0,win,1.14,3.5,-148.0,draftkings,0.0,5.0,3.3
+2026,15,Week 15 Monday,Noah Gray,receptions,1.5,2.0,—,-0.02,-0.0,51,-5.4,56,-2,UNDER,draftkings -136,2026-12-24T08:26:24,2.0,loss,0.82,1.5,-136.0,draftkings,0.0,5.0,1.5
+2026,15,Week 15 Monday,Xavier Worthy,receptions,1.5,1.8,—,-0.12,-0.2,53,-7.7,61,-12,UNDER,draftkings -174,2026-12-24T08:26:24,1.0,win,0.87,1.5,-174.0,draftkings,0.0,5.0,1.3
